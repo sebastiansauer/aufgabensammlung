@@ -16,5 +16,8 @@
 #   Rscript klausuren/klausur_forms.R klausuren/probeklausur-2026-ws.txt --open
 # Als Moodle-XML (Datei landet in klausuren/moodle/):
 #   Rscript klausuren/klausur_moodle.R klausuren/probeklausur-2026-ws.txt
+# Als gedruckte Klausur mit Scanbogen (exams2nops) und Lösungen,
+# reproduzierbar über --seed (Dateien landen in klausuren/pdf/<liste>/):
+#   Rscript klausuren/klausur_pdf.R klausuren/probeklausur-2026-ws.txt --n=2 --seed=1
 
 posts/kolmogorov-axiome-schoice/kolmogorov-axiome-schoice.Rmd

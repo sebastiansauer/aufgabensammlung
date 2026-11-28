@@ -1,0 +1,52 @@
+%% klausur-unicode.sty -- Unicode-Zeichen aus den Aufgaben für pdflatex.
+%% Wird von klausuren/klausur_pdf.R geladen (usepackage, TEXINPUTS).
+%% Neue Zeichen, an denen pdflatex scheitert ("Unicode character ...
+%% not set up for use with LaTeX"), hier ergänzen.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{klausur-unicode}[2026/11/28 Unicode-Zeichen fuer Klausur-PDFs]
+
+%% Leerzeichen
+\DeclareUnicodeCharacter{202F}{\,}           % schmales geschütztes Leerzeichen
+\DeclareUnicodeCharacter{00A0}{~}            % geschütztes Leerzeichen
+
+%% Tiefgestellte Ziffern (z. B. H₀)
+\DeclareUnicodeCharacter{2080}{\ensuremath{_0}}
+\DeclareUnicodeCharacter{2081}{\ensuremath{_1}}
+\DeclareUnicodeCharacter{2082}{\ensuremath{_2}}
+\DeclareUnicodeCharacter{2083}{\ensuremath{_3}}
+\DeclareUnicodeCharacter{2084}{\ensuremath{_4}}
+\DeclareUnicodeCharacter{2085}{\ensuremath{_5}}
+\DeclareUnicodeCharacter{2086}{\ensuremath{_6}}
+\DeclareUnicodeCharacter{2087}{\ensuremath{_7}}
+\DeclareUnicodeCharacter{2088}{\ensuremath{_8}}
+\DeclareUnicodeCharacter{2089}{\ensuremath{_9}}
+
+%% Mathematische Zeichen und griechische Buchstaben im Fließtext
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\DeclareUnicodeCharacter{2260}{\ensuremath{\neq}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\leq}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\geq}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{2190}{\ensuremath{\leftarrow}}
+\DeclareUnicodeCharacter{2194}{\ensuremath{\leftrightarrow}}
+\DeclareUnicodeCharacter{21D2}{\ensuremath{\Rightarrow}}
+\DeclareUnicodeCharacter{2200}{\ensuremath{\forall}}
+\DeclareUnicodeCharacter{2203}{\ensuremath{\exists}}
+\DeclareUnicodeCharacter{221A}{\ensuremath{\surd}}
+\DeclareUnicodeCharacter{00B1}{\ensuremath{\pm}}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+\DeclareUnicodeCharacter{03B1}{\ensuremath{\alpha}}
+\DeclareUnicodeCharacter{03B2}{\ensuremath{\beta}}
+\DeclareUnicodeCharacter{03BB}{\ensuremath{\lambda}}
+\DeclareUnicodeCharacter{03BC}{\ensuremath{\mu}}
+\DeclareUnicodeCharacter{03C0}{\ensuremath{\pi}}
+\DeclareUnicodeCharacter{03C1}{\ensuremath{\rho}}
+\DeclareUnicodeCharacter{03C3}{\ensuremath{\sigma}}
+
+%% Emojis und Variantenwähler: im PDF weglassen
+\DeclareUnicodeCharacter{FE0F}{}
+\DeclareUnicodeCharacter{26C8}{}
+\DeclareUnicodeCharacter{1F6D1}{}
+
+\endinput
