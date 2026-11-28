@@ -230,9 +230,7 @@ Zusätzlich habe ich per Skript bei allen schoice-Aufgaben die Länge der richti
 - `exzessiv1`: Die Lösung ist leer, Option 5 ist grammatisch kaputt.
 - `einsamkeit-modellierung`: „verringert die Einsamkeit“ statt vermutlich „erhöht“.
 - `exp2`, `exp2-schoice`: λ = 1 ist fest, gefragt wird aber „je größer λ“.
-- `ttest-aussagen`: `schoice` mit drei Einsen in `exsolution`, eine Option steht doppelt.
 - `typ-fehler-r-04`: Die angeblich fehlerhafte Syntax läuft fehlerfrei.
-- `verteilungen-quiz-03-b`: `exsolution: 001‚` ist kaputt (vermutlich `0001`).
 - `verteilungen-quiz-09`: `exsolution: 01`, laut Lösung aber `10`. Die Lösungs-Answerlist fehlt.
 - `wertzuweisen_mc`: Mehrere Optionen sind syntaktisch korrekt.
 - `vorhersageintervall1`: Die Beschreibungen von KI und Vorhersageintervall sind vertauscht, außerdem `mean(147)`.
