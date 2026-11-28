@@ -43,7 +43,7 @@ All `schoice` exercises in `posts/` are meant to be readable by the `exams` pack
 
 Every exercise names itself at the end of its solution with a line ``Aufgabenname: `<name>` ``. In R/exams files it must sit *before* the solution's `Answerlist`/`Solutionlist` (or the chunk calling `answerlist()`), since exams appends any text after the list to the last item; otherwise it goes right before `Meta-information`. In `## Lösung` files it goes before the `---` / `Categories:` footer.
 
-`exsolution` must be a 0/1 string with exactly one `1` and as many digits as options, or inline R such as `` `r mchoice2string(x, single = TRUE)` ``. Beware: a YAML round trip turned values like `0100` into `64` (octal) or `00001` into `1`; that is why `ex*` fields no longer live in the YAML header.
+`exsolution` must be a 0/1 string with as many digits as options, or inline R such as `` `r mchoice2string(x, single = TRUE)` ``. Normally it holds exactly one `1`. Exception: a pool exercise may mark several options `1` if `exshuffle` is a number (how many options to show); R/exams then draws exactly one correct option and `exshuffle − 1` incorrect ones per variant (examples: `ttest-aussagen`, `falsifik1`, `falsifik2`). Several `1`s with `exshuffle: TRUE`/`FALSE` are a bug. Every option not marked `1` must really be false, since any of them may be shown next to the drawn correct one. Beware: a YAML round trip turned values like `0100` into `64` (octal) or `00001` into `1`; that is why `ex*` fields no longer live in the YAML header.
 
 Check an exercise with `exams::xexams(file, driver = list(sweave = list(quiet = TRUE), read = NULL))`.
 
