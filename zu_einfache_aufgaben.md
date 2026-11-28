@@ -231,7 +231,6 @@ Zusätzlich habe ich per Skript bei allen schoice-Aufgaben die Länge der richti
 - `einsamkeit-modellierung`: „verringert die Einsamkeit“ statt vermutlich „erhöht“.
 - `exp2`, `exp2-schoice`: λ = 1 ist fest, gefragt wird aber „je größer λ“.
 - `typ-fehler-r-04`: Die angeblich fehlerhafte Syntax läuft fehlerfrei.
-- `verteilungen-quiz-09`: `exsolution: 01`, laut Lösung aber `10`. Die Lösungs-Answerlist fehlt.
 - `wertzuweisen_mc`: Mehrere Optionen sind syntaktisch korrekt.
 - `vorhersageintervall1`: Die Beschreibungen von KI und Vorhersageintervall sind vertauscht, außerdem `mean(147)`.
 - `viz-geom-point5`: Die Lösung verweist auf „Diagramm E“.
