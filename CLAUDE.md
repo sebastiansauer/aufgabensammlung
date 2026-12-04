@@ -106,7 +106,7 @@ The `exsolution` binary string corresponds 1:1 to the order of options in the An
 
 ## File format notes
 
-- Both `.qmd` (Quarto) and `.rmd` (R Markdown) formats are used; treat them identically
+- Both `.qmd` (Quarto) and `.rmd` (R Markdown) formats are used; treat them identically. Extensions are always lower case: name new R Markdown exercises `.rmd`, never `.Rmd` (191 `.Rmd` files were renamed in December 2026)
 - R code chunks use either `` ```{r} `` style or Quarto `#| option:` style for chunk options
 - Some exercises use inline R (`` `r expr` ``) to embed computed values in text
 - The `prada` package (github: sebastiansauer/prada) provides helpers like `bayesbox()`
