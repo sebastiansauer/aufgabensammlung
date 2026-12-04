@@ -30,7 +30,7 @@ bath42	posts/bath42/bath42.qmd	zeigen		46	Lösungsweg mit dbinom/bayesbox in R; 
 bayes-r2-dyn	posts/bayes-r2-dyn/bayes-r2-dyn.rmd	aus			Dynamischer Generator; Lösungscode (mod, r2_bayes) bleibt via explizitem echo=TRUE.
 bayes-theorem1	posts/bayes-theorem1/bayes-theorem1.qmd	aus			Zufallsparameter per sample; Rechenweg hat schon explizit echo=TRUE.
 bayes2	posts/bayes2/bayes2.qmd	zeigen			Bayes-Rechenweg Schritt für Schritt in R zum Nachmachen.
-bayesbox-zeilenzahl-num	posts/bayesbox-zeilenzahl-num/bayesbox-zeilenzahl-num.Rmd	aus			Nur Hilfsrechnung 101^4; Rechnung steht schon im Text.
+bayesbox-zeilenzahl-num	posts/bayesbox-zeilenzahl-num/bayesbox-zeilenzahl-num.rmd	aus			Nur Hilfsrechnung 101^4; Rechnung steht schon im Text.
 bayesbox	posts/bayesbox/index.qmd	zeigen			Bayesbox-Code ist Teil der Angabe und des Lösungswegs.
 bayesbox2	posts/bayesbox2/index.qmd	zeigen			Bayesbox-Code ist Teil der Angabe; Tabellen schon echo=FALSE.
 bayesbox3	posts/bayesbox3/index.qmd	zeigen			Bayesbox-Code ist Teil der Angabe; Tabellen schon echo=FALSE.
@@ -85,7 +85,7 @@ diamonds-histogram-rcode	posts/diamonds-histogram-rcode/diamonds-histogram-rcode
 diamonds-nullhyp-mws	posts/diamonds-nullhyp-mws/diamonds-nullhyp-mws.rmd	zeigen			Lösung zeigt bewusst den Modellaufruf („Probieren geht über Studieren“) zum Nachmachen.
 diamonds-tidymodels01	posts/diamonds-tidymodels01/diamonds-tidymodels01.rmd	zeigen			Tidymodels-Analyse; Code ist die Lösung.
 display-logist1	posts/display-logist1/display-logist1.rmd	zeigen			Lösung ist R-Code zum Erzeugen der Diagramme (teils explizit echo=TRUE).
-distros-schoice	posts/distros-schoice/distros-schoice.Rmd	aus			Plot-Generator für Verteilungsdiagramme; nur die Abbildungen zählen.
+distros-schoice	posts/distros-schoice/distros-schoice.rmd	aus			Plot-Generator für Verteilungsdiagramme; nur die Abbildungen zählen.
 distros	posts/distros/index.qmd	aus			Plot-Generator für Verteilungsdiagramme; nur die Abbildungen zählen.
 dplyr-mtcars01	posts/dplyr-mtcars01/index.qmd	zeigen			dplyr-Aufgabe am Rechner; Code ist die Lösung.
 dplyr-uebersetzen	posts/dplyr-uebersetzen/dplyr-uebersetzen.rmd	zeigen			Code ist Gegenstand der Frage (R-Sequenz übersetzen).
@@ -95,7 +95,7 @@ einsamkeit-modellierung	posts/einsamkeit-modellierung/index.qmd	zeigen		57,120,1
 emojis1	posts/emojis1/emojis1.qmd	zeigen			Textmining-Aufgabe am Rechner; Code ist die Lösung.
 eti-hdi	posts/eti-hdi/index.qmd	zeigen			Bayesbox-Rechenweg und eti/hdi-Aufrufe zum Nachmachen.
 euro-bayes	posts/euro-bayes/euro-bayes.rmd	zeigen			Bayesbox-Rechenweg in R zum Nachmachen.
-exp-priori-lambda-koerpergroesse-num	posts/exp-priori-lambda-koerpergroesse-num/exp-priori-lambda-koerpergroesse-num.Rmd	kein Code sichtbar			Generator-Chunk ist include=FALSE; Rest Inline-R.
+exp-priori-lambda-koerpergroesse-num	posts/exp-priori-lambda-koerpergroesse-num/exp-priori-lambda-koerpergroesse-num.rmd	kein Code sichtbar			Generator-Chunk ist include=FALSE; Rest Inline-R.
 experimente	posts/experimente/experimente.rmd	aus			Generator der Antwortoptionen; Code verrät die Lösung (solutions-Vektor).
 expgruppe-vs-kontrollgruppe	posts/expgruppe-vs-kontrollgruppe/expgruppe-vs-kontrollgruppe.rmd	aus			Generator der Antwortoptionen; Code verrät die Lösung (solutions-Vektor).
 fallstudie-excel-r	posts/fallstudie-excel-r/fallstudie-excel-r.qmd	zeigen			R-Analyse als Vergleich zu Excel; Code ist Inhalt.
@@ -113,16 +113,16 @@ flights-delay	posts/flights-delay/index.qmd	zeigen			Fallstudie lm/Wrangling; Co
 flights-geom_point-geom-lm	posts/flights-geom_point-geom-lm/flights-geom_point-geom-lm.rmd	aus			Frage: „Welcher R-Code erzeugt das Diagramm?“ Der Plot-Chunk zeigt genau diesen Code und verrät die Lösung. Die Code-Optionen kommen als Ausgabe (d$snippets_w_id), nicht als Echo.
 flights-yacsda-eda	posts/flights-yacsda-eda/index.qmd	zeigen			EDA-Fallstudie; Code ist der Inhalt.
 fofrage-regrformel	posts/fofrage-regrformel/index.qmd	aus			Nur Datenansicht (glimpse); Lösung ist Formel im Text.
-fofrage-regrformel2-schoice	posts/fofrage-regrformel2-schoice/fofrage-regrformel2-schoice.Rmd	zeigen			Frage zeigt bewusst die Modellaufrufe (eval: false), weil nach der Regressionsformel gefragt wird; Setup-Chunk ist include=FALSE, Tabellen-Chunk echo=FALSE.
+fofrage-regrformel2-schoice	posts/fofrage-regrformel2-schoice/fofrage-regrformel2-schoice.rmd	zeigen			Frage zeigt bewusst die Modellaufrufe (eval: false), weil nach der Regressionsformel gefragt wird; Setup-Chunk ist include=FALSE, Tabellen-Chunk echo=FALSE.
 fofrage-regrformel2	posts/fofrage-regrformel2/index.qmd	zeigen			Modellaufrufe m1–m4 sind Teil der Angabe; ohne sie keine Zuordnung möglich.
 fun1	posts/fun1/index.qmd	zeigen			Funktion schreiben; Code ist die Lösung.
 funs-is-binary	posts/funs-is-binary/funs-is-binary.rmd	zeigen			Funktion schreiben; Code ist die Lösung.
 funs-na-n	posts/funs-na-n/funs-na-n.rmd	zeigen			Funktion schreiben; Code ist die Lösung.
 gem-wskt1	posts/gem-wskt1/gem-wskt1.rmd	aus			Dynamische Aufgabe: Zufallsparameter, Tabelle (gt), Plot; nur Technik.
-gem-wskt2-schoice	posts/gem-wskt2-schoice/gem-wskt2-schoice.Rmd	kein Code sichtbar			Chunks explizit echo=FALSE bzw. include=FALSE.
-gem-wskt4-schoice	posts/gem-wskt4-schoice/gem-wskt4-schoice.Rmd	aus			Paper-Aufgabe; intersect-Hilfsaufruf, Text erklärt die Lösung vollständig.
+gem-wskt2-schoice	posts/gem-wskt2-schoice/gem-wskt2-schoice.rmd	kein Code sichtbar			Chunks explizit echo=FALSE bzw. include=FALSE.
+gem-wskt4-schoice	posts/gem-wskt4-schoice/gem-wskt4-schoice.rmd	aus			Paper-Aufgabe; intersect-Hilfsaufruf, Text erklärt die Lösung vollständig.
 gem-wskt4	posts/gem-wskt4/index.qmd	aus			Paper-Aufgabe; intersect-Hilfsaufruf, Text erklärt die Lösung vollständig.
-genial-schoice	posts/genial-schoice/genial-schoice.Rmd	aus			Nur Ausgabe vorab berechneter Werte; Baumdiagramm-Generator.
+genial-schoice	posts/genial-schoice/genial-schoice.rmd	aus			Nur Ausgabe vorab berechneter Werte; Baumdiagramm-Generator.
 genial	posts/genial/index.qmd	zeigen		108	Schrittweiser Bayes-Rechenweg in R (Zähler, Nenner); Mermaid-Baum ist Technik.
 germeval-sent-wordvec-elasticnet	posts/germeval-sent-wordvec-elasticnet/germeval-sent-wordvec-elasticnet.qmd	zeigen			Tidymodels-Textmining; Code ist die Lösung.
 germeval-sent-wordvec-glm	posts/germeval-sent-wordvec-glm/germeval-sent-wordvec-glm.qmd	zeigen			Tidymodels-Textmining; Code ist die Lösung.
@@ -149,11 +149,11 @@ glm-linear-transf	posts/glm-linear-transf/glm-linear-transf.rmd	zeigen			Bayes-M
 globus-bin	posts/globus-bin/index.qmd	zeigen			dbinom-Rechenweg zum Nachmachen; Plotfunktion bereits ausgeblendet.
 globus-bin2	posts/globus-bin2/index.qmd	zeigen			dbinom- und Handrechenweg in R zum Nachmachen.
 globus1	posts/globus1/index.qmd	zeigen			Rechenweg (dbinom, choose, Pfade) zum Nachmachen.
-globus2-schoice	posts/globus2-schoice/globus2-schoice.Rmd	zeigen			Rechenweg (dbinom, choose, Pfade) zum Nachmachen; Text verweist auf den Code.
+globus2-schoice	posts/globus2-schoice/globus2-schoice.rmd	zeigen			Rechenweg (dbinom, choose, Pfade) zum Nachmachen; Text verweist auf den Code.
 globus2	posts/globus2/index.qmd	zeigen			Rechenweg (dbinom, choose, Pfade) zum Nachmachen; Text verweist auf den Code.
 globus3	posts/globus3/index.qmd	zeigen			Rechenweg (dbinom, choose, Pfade) zum Nachmachen; Text verweist auf den Code.
 griech-buchstaben-inferenz	posts/griech-buchstaben-inferenz/griech-buchstaben-inferenz.rmd	aus			Code erzeugt nur Tabellen (tribble).
-griech-buchstaben-schoice	posts/griech-buchstaben-schoice/griech-buchstaben-schoice.Rmd	aus			Code erzeugt nur Tabellen (tribble).
+griech-buchstaben-schoice	posts/griech-buchstaben-schoice/griech-buchstaben-schoice.rmd	aus			Code erzeugt nur Tabellen (tribble).
 griech-buchstaben	posts/griech-buchstaben/griech-buchstaben.rmd	aus			Code erzeugt nur Tabellen (tribble).
 groesse01	posts/groesse01/groesse01.qmd	zeigen			Bayesbox am Rechner aufbauen; Code ist die Lösung.
 groesse02	posts/groesse02/groesse02.qmd	zeigen			Bayesbox am Rechner aufbauen; Code ist die Lösung.
@@ -183,7 +183,7 @@ ims-kap-04-05	posts/ims-kap-04-05/ims-kap-04-05.rmd	aus			Datenaufbereitung und 
 ims-kap-04-06	posts/ims-kap-04-06/ims-kap-04-06.rmd	aus			Plot-Code in der Frage ist Technik; Syntax steht in der Lösung bereits mit echo=TRUE.
 inferenz-fuer-alle	posts/inferenz-fuer-alle/inferenz-fuer-alle.rmd	kein Code sichtbar			Nur ein Optionen-Chunk mit include=FALSE.
 interpret-koeff-lm	posts/interpret-koeff-lm/interpret-koeff-lm.rmd	zeigen			Modellaufruf ist Teil der Angabe; gefragt wird nach seiner Ausgabe.
-interpret-koeff-schoice	posts/interpret-koeff-schoice/interpret-koeff-schoice.Rmd	zeigen			Modellaufruf ist Teil der Angabe; Parametertabelle bereits mit echo=FALSE.
+interpret-koeff-schoice	posts/interpret-koeff-schoice/interpret-koeff-schoice.rmd	zeigen			Modellaufruf ist Teil der Angabe; Parametertabelle bereits mit echo=FALSE.
 interpret-koeff	posts/interpret-koeff/interpret-koeff.rmd	zeigen			Modellaufruf ist Teil der Angabe; gefragt wird nach seiner Ausgabe.
 iq-studentis	posts/iq-studentis/iq-studentis.rmd	zeigen			Prior-Prädiktiv-Simulation in R ist Inhalt der Aufgabe.
 iq01	posts/iq01/iq01.qmd	zeigen			Simulationsaufgabe; der Simulationscode ist der Lösungsweg.
@@ -202,7 +202,7 @@ iq10	posts/iq10/iq10.qmd	zeigen			Bayes-Gitter per Simulation; Code ist der Lös
 joins	posts/joins/joins.rmd	aus			Zufallsauswahl der Join-Diagramme und include_graphics sind Generator-Technik.
 k-coins-k-hits	posts/k-coins-k-hits/k-coins-k-hits.qmd	aus			Zufallsparameter und Ausgabe von p, k sind Technik; Rechenzeile hat bereits echo=TRUE.
 k-coins-nicht-k-hits	posts/k-coins-nicht-k-hits/k-coins-nicht-k-hits.rmd	aus			Zufallsparameter und Ausgabe von p, k sind Technik; Rechenzeile hat bereits echo=TRUE.
-kaefer1-schoice	posts/kaefer1-schoice/kaefer1-schoice.Rmd	zeigen			Angabewerte stehen nur als R-Zuweisungen da; bayesbox ist der Rechenweg.
+kaefer1-schoice	posts/kaefer1-schoice/kaefer1-schoice.rmd	zeigen			Angabewerte stehen nur als R-Zuweisungen da; bayesbox ist der Rechenweg.
 kaefer1	posts/kaefer1/kaefer1.qmd	zeigen		91	Angabewerte als R-Zuweisungen und bayesbox-Lösung; nur hart gesetztes sol ausblenden.
 kaefer2	posts/kaefer2/kaefer2.qmd	zeigen			Angabewerte als R-Zuweisungen; bayesbox-Aufruf ist der Lösungsweg.
 kausal-bedrooms1	posts/kausal-bedrooms1/kausal-bedrooms1.rmd	zeigen			Rechneraufgabe: Regressionen für direkten und totalen Effekt sind die Lösung.
@@ -228,12 +228,12 @@ kausal26	posts/kausal26/kausal26.rmd	aus			DAG-Generator; Fragechunks berechnen 
 kausal27	posts/kausal27/kausal27.rmd	aus			DAG-Generator; Fragechunks berechnen das Adjustment-Set und verraten die Lösung.
 kausal28	posts/kausal28/kausal28.rmd	aus			DAG-Generator; Fragechunks berechnen das Adjustment-Set und verraten die Lösung.
 kausal29	posts/kausal29/kausal29.rmd	aus			Hilfsaufrufe wie adjustmentSets und paths ausblenden; DAG-Definition hat bereits echo=TRUE.
-kekse01-schoice	posts/kekse01-schoice/kekse01-schoice.Rmd	aus			Paper-Aufgabe; Bayesbox-Tabelle als Ausgabe genügt, wie in kekse01.
+kekse01-schoice	posts/kekse01-schoice/kekse01-schoice.rmd	aus			Paper-Aufgabe; Bayesbox-Tabelle als Ausgabe genügt, wie in kekse01.
 kekse01	posts/kekse01/kekse01.rmd	aus			Bayesbox-Code ist vom Autor bereits ausgeblendet; Tabelle genügt.
 kekse02	posts/kekse02/kekse02.qmd	aus			Plot-Code ist Technik; Bayes-Gitter hat bereits echo=TRUE.
 kekse03	posts/kekse03/index.qmd	aus			Bayesbox bereits ausgeblendet; ggbarplot-Code ist Technik.
 klausur-raten	posts/klausur-raten/klausur-raten.qmd	aus			Zufallsparameter per sample() stehen vor der Aufgabe. Lösungschunk dbinom() hat schon echo=TRUE und bleibt sichtbar; binomial_plot-Aufruf und sol_tol sind Technik.
-klausuren-bestehen-schoice	posts/klausuren-bestehen-schoice/klausuren-bestehen-schoice.Rmd	zeigen			Rechenweg in R ist der Lösungsinhalt, wie in klausuren-bestehen.
+klausuren-bestehen-schoice	posts/klausuren-bestehen-schoice/klausuren-bestehen-schoice.rmd	zeigen			Rechenweg in R ist der Lösungsinhalt, wie in klausuren-bestehen.
 klausuren-bestehen	posts/klausuren-bestehen/klausuren-bestehen.qmd	zeigen			Rechenwege in R (Gegenwahrscheinlichkeit, Additionssatz) sind der Lösungsinhalt.
 knn-ames01	posts/knn-ames01/knn-ames01.qmd	zeigen			tidymodels-Analyse ist der Inhalt der Aufgabe.
 kollision-eignung	posts/kollision-eignung/kollision-eignung.qmd	zeigen			Simulation und stan_glm-Modelle sind der Lösungsweg.

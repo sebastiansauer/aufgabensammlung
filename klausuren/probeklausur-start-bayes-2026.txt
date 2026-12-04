@@ -10,43 +10,43 @@
 # wo das Buch die Aufgabe (bzw. ihre Nicht-schoice-Variante) verlinkt.
 
 # 0200-zielarten
-# posts/regr-spezialfaelle-schoice/regr-spezialfaelle-schoice.Rmd
-# posts/zielarten-stat-schoice/zielarten-stat-schoice.Rmd
-posts/mediator-vs-confounder-schoice/mediator-vs-confounder-schoice.Rmd
+# posts/regr-spezialfaelle-schoice/regr-spezialfaelle-schoice.rmd
+# posts/zielarten-stat-schoice/zielarten-stat-schoice.rmd
+posts/mediator-vs-confounder-schoice/mediator-vs-confounder-schoice.rmd
 
 # 0250-inferenz
-posts/frequentismus-bayes-unterschied-schoice/frequentismus-bayes-unterschied-schoice.Rmd
-# posts/nullhyp-korrelation-schoice/nullhyp-korrelation-schoice.Rmd
+posts/frequentismus-bayes-unterschied-schoice/frequentismus-bayes-unterschied-schoice.rmd
+# posts/nullhyp-korrelation-schoice/nullhyp-korrelation-schoice.rmd
 posts/interpret-ci2/index.qmd
-posts/ungewissheit-beta-sigma-schoice/ungewissheit-beta-sigma-schoice.Rmd
+posts/ungewissheit-beta-sigma-schoice/ungewissheit-beta-sigma-schoice.rmd
 
 # 0300-Wskt
-posts/disjunkte-ereignisse-schoice/disjunkte-ereignisse-schoice.Rmd
-posts/kolmogorov-axiome-schoice/kolmogorov-axiome-schoice.Rmd
-posts/stetige-zv-dichte-schoice/stetige-zv-dichte-schoice.Rmd
+posts/disjunkte-ereignisse-schoice/disjunkte-ereignisse-schoice.rmd
+posts/kolmogorov-axiome-schoice/kolmogorov-axiome-schoice.rmd
+posts/stetige-zv-dichte-schoice/stetige-zv-dichte-schoice.rmd
 
 # 0350-wskt2
-posts/additionssatz-disjunkt-bedingung-schoice/additionssatz-disjunkt-bedingung-schoice.Rmd
-posts/bed-wskt-symmetrie-aussagen-schoice/bed-wskt-symmetrie-aussagen-schoice.Rmd  # im Buch nicht verlinkt; Kapitel nach Inhalt
-posts/bedingte-wskt-tabelle-schoice/bedingte-wskt-tabelle-schoice.Rmd
-posts/multiplikationssatz-ohne-zuruecklegen-schoice/multiplikationssatz-ohne-zuruecklegen-schoice.Rmd
-posts/totale-wahrscheinlichkeit-maschinen-schoice/totale-wahrscheinlichkeit-maschinen-schoice.Rmd
+posts/additionssatz-disjunkt-bedingung-schoice/additionssatz-disjunkt-bedingung-schoice.rmd
+posts/bed-wskt-symmetrie-aussagen-schoice/bed-wskt-symmetrie-aussagen-schoice.rmd  # im Buch nicht verlinkt; Kapitel nach Inhalt
+posts/bedingte-wskt-tabelle-schoice/bedingte-wskt-tabelle-schoice.rmd
+posts/multiplikationssatz-ohne-zuruecklegen-schoice/multiplikationssatz-ohne-zuruecklegen-schoice.rmd
+posts/totale-wahrscheinlichkeit-maschinen-schoice/totale-wahrscheinlichkeit-maschinen-schoice.rmd
 
 # 0400-Verteilungen
-posts/binomialkoeffizient-ausschuss-schoice/binomialkoeffizient-ausschuss-schoice.Rmd
-posts/binomialverteilung-callcenter-schoice/binomialverteilung-callcenter-schoice.Rmd
-posts/binomialverteilung-symmetrie-schoice/binomialverteilung-symmetrie-schoice.Rmd
+posts/binomialkoeffizient-ausschuss-schoice/binomialkoeffizient-ausschuss-schoice.rmd
+posts/binomialverteilung-callcenter-schoice/binomialverteilung-callcenter-schoice.rmd
+posts/binomialverteilung-symmetrie-schoice/binomialverteilung-symmetrie-schoice.rmd
 
 # 0500-Globusversuch
-posts/evidenz-funktion-schoice/evidenz-funktion-schoice.Rmd
-posts/likelihood-globusversuch-berechnung-schoice/likelihood-globusversuch-berechnung-schoice.Rmd
-posts/bayes-theorem-maschinen-schoice/bayes-theorem-maschinen-schoice.Rmd
-posts/bayesbox-standardisierung-schoice/bayesbox-standardisierung-schoice.Rmd
+posts/evidenz-funktion-schoice/evidenz-funktion-schoice.rmd
+posts/likelihood-globusversuch-berechnung-schoice/likelihood-globusversuch-berechnung-schoice.rmd
+posts/bayes-theorem-maschinen-schoice/bayes-theorem-maschinen-schoice.rmd
+posts/bayesbox-standardisierung-schoice/bayesbox-standardisierung-schoice.rmd
 
 # 0600-Post
-posts/post-stichprobe-luecke-schoice/post-stichprobe-luecke-schoice.Rmd  # im Buch nicht verlinkt; Kapitel nach Inhalt
-posts/post-wskt-kleiner-schoice/post-wskt-kleiner-schoice.Rmd
-posts/post-frage-p-vs-q-schoice/post-frage-p-vs-q-schoice.Rmd
-posts/eti-p-vs-q-schoice/eti-p-vs-q-schoice.Rmd  # im Buch nicht verlinkt; Kapitel nach Inhalt
-posts/quantil-90-interpretation-schoice/quantil-90-interpretation-schoice.Rmd
-posts/pi-vs-hdi-schiefe-schoice/pi-vs-hdi-schiefe-schoice.Rmd
+posts/post-stichprobe-luecke-schoice/post-stichprobe-luecke-schoice.rmd  # im Buch nicht verlinkt; Kapitel nach Inhalt
+posts/post-wskt-kleiner-schoice/post-wskt-kleiner-schoice.rmd
+posts/post-frage-p-vs-q-schoice/post-frage-p-vs-q-schoice.rmd
+posts/eti-p-vs-q-schoice/eti-p-vs-q-schoice.rmd  # im Buch nicht verlinkt; Kapitel nach Inhalt
+posts/quantil-90-interpretation-schoice/quantil-90-interpretation-schoice.rmd
+posts/pi-vs-hdi-schiefe-schoice/pi-vs-hdi-schiefe-schoice.rmd

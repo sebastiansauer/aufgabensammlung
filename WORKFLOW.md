@@ -53,8 +53,8 @@ quarto render                                  # ganzes Projekt, dauert lange
   Die `*_cache`-Ordner sind gitignored und können gefahrlos gelöscht werden.
 - Ein Gesamt-Render **bricht beim ersten Fehler ab**. Für viele Dateien ist es deutlich schneller,
   getrennte Arbeitskopien des Projekts mit je einem Teil der Aufgaben parallel zu rendern.
-- Die Renderliste in `07/_quarto.yml` muss `*.qmd`, `*.rmd` **und** `*.Rmd` enthalten,
-  sonst fehlen Aufgaben mit großer Endung.
+- Die Renderliste in `07/_quarto.yml` muss `*.qmd` und `*.rmd` enthalten. Seit Dezember 2026
+  haben alle Aufgaben die kleine Endung `.rmd`; `*.Rmd` in der Liste schadet nicht.
 
 ## 5. Committen und pushen
 
