@@ -1212,3 +1212,5 @@ cohens_d_berechnen	posts/cohens_d_berechnen/cohens_d_berechnen.rmd	schoice	nein	
 cles_interpretation	posts/cles_interpretation/cles_interpretation.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd	ja		
 cles_paare_zaehlen	posts/cles_paare_zaehlen/cles_paare_zaehlen.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd	ja		
 balkendiagramm-verteilung	posts/balkendiagramm-verteilung/balkendiagramm-verteilung.rmd	string	nein	nein		vis, eda, ggplot, string, computer	040-verbildlichen.qmd	ja		
+exponentialverteilung-mittelwert-schoice	posts/exponentialverteilung-mittelwert-schoice/exponentialverteilung-mittelwert-schoice.rmd	schoice	nein	nein		verteilungen, paper	keines	ja		
+maechtigkeit-anzahl-kopf-schoice	posts/maechtigkeit-anzahl-kopf-schoice/maechtigkeit-anzahl-kopf-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	ja		
