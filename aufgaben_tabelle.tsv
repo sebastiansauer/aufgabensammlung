@@ -1211,3 +1211,4 @@ diagramm_gestaltung	posts/diagramm_gestaltung/diagramm_gestaltung.rmd	schoice	ne
 cohens_d_berechnen	posts/cohens_d_berechnen/cohens_d_berechnen.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd	ja		
 cles_interpretation	posts/cles_interpretation/cles_interpretation.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd	ja		
 cles_paare_zaehlen	posts/cles_paare_zaehlen/cles_paare_zaehlen.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd	ja		
+balkendiagramm-verteilung	posts/balkendiagramm-verteilung/balkendiagramm-verteilung.rmd	string	nein	nein		vis, eda, ggplot, string, computer	040-verbildlichen.qmd	ja		
