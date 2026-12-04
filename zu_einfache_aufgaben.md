@@ -201,7 +201,7 @@ Mit Alltagslogik oder über die Form der Optionen weitgehend lösbar, aber nicht
 
 ## Systematisches Muster
 
-Viele `*-schoice.Rmd`-Dateien (die mit „Warum die Distraktoren falsch sind“) haben die richtige Option auf Position 1. Sie ist meist deutlich die längste und als einzige abwägend formuliert. Die Distraktoren sind absolut formuliert („immer“, „niemals“, „exakt dasselbe“, „automatisch“). Mit `exshuffle` hilft die Position nicht mehr, die Länge und Formulierung aber schon.
+Viele `*-schoice.rmd`-Dateien (früher `.Rmd`) (die mit „Warum die Distraktoren falsch sind“) haben die richtige Option auf Position 1. Sie ist meist deutlich die längste und als einzige abwägend formuliert. Die Distraktoren sind absolut formuliert („immer“, „niemals“, „exakt dasselbe“, „automatisch“). Mit `exshuffle` hilft die Position nicht mehr, die Länge und Formulierung aber schon.
 Diese Fälle stehen oben unter „Trivial wegen der Form der Optionen“.
 
 Zusätzlich habe ich per Skript bei allen schoice-Aufgaben die Länge der richtigen Option mit der des längsten Distraktors verglichen:

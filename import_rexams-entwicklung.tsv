@@ -6,15 +6,15 @@ algebra/zweihochx.rmd	importiert	posts/zweihochx/zweihochx.rmd		num	OK
 algebra/zweihochzehn.rmd	importiert	posts/zweihochzehn/zweihochzehn.rmd		num	OK
 bayes/anteil-apple.rmd	dublette	posts/anteil-apple/anteil-apple.rmd	gleicher Name		
 bayes/anteil-automatik-mtcars.rmd	importiert	posts/anteil-automatik-mtcars/anteil-automatik-mtcars.rmd		string	OK
-bayes/bayes-ziel1.rmd	dublette	posts/bayes-ziel1-schoice/bayes-ziel1-schoice.Rmd	gleicher Name		
+bayes/bayes-ziel1.rmd	dublette	posts/bayes-ziel1-schoice/bayes-ziel1-schoice.rmd	gleicher Name		
 bayes/bayes2.qmd	dublette	posts/bayes2/bayes2.qmd	gleicher Name		
-bayes/bayesmod-bestimmen01.rmd	dublette	posts/bayesmod-bestimmen01-schoice/bayesmod-bestimmen01-schoice.Rmd	gleicher Name		
+bayes/bayesmod-bestimmen01.rmd	dublette	posts/bayesmod-bestimmen01-schoice/bayesmod-bestimmen01-schoice.rmd	gleicher Name		
 bayes/bayesmod-bestimmen02.rmd	dublette	posts/bayesmod-bestimmen02/bayesmod-bestimmen02.rmd	gleicher Name		
 bayes/bed-post-wskt1.rmd	dublette	posts/bed-post-wskt1/bed-post-wskt1.rmd	gleicher Name		
 bayes/dating01.rmd	importiert	posts/dating01/dating01.rmd		string	OK
 bayes/diamonds-nullhyp-mws.rmd	dublette	posts/diamonds-nullhyp-mws/diamonds-nullhyp-mws.rmd	gleicher Name		
 bayes/dyn/bayes-r2-dyn.rmd	importiert	posts/bayes-r2-dyn/bayes-r2-dyn.rmd		?	ERROR: es gibt kein Paket namens 'config'
-bayes/dyn/bayes-ziel1a.rmd	dublette	posts/bayes-ziel1-schoice/bayes-ziel1-schoice.Rmd	identischer Fragetext		
+bayes/dyn/bayes-ziel1a.rmd	dublette	posts/bayes-ziel1-schoice/bayes-ziel1-schoice.rmd	identischer Fragetext		
 bayes/dyn/bed-post-wskt2.rmd	importiert	posts/bed-post-wskt2/bed-post-wskt2.rmd		?	ERROR: Objekt 'teaching_data' nicht gefunden
 bayes/dyn/modelldef.rmd	importiert	posts/modelldef/modelldef.rmd		schoice	OK
 bayes/dyn/modelldef2.rmd	importiert	posts/modelldef2/modelldef2.rmd		schoice	OK
@@ -58,7 +58,7 @@ bayes/groesse02.qmd	dublette	posts/groesse02/groesse02.qmd	gleicher Name
 bayes/iq-studentis.rmd	dublette	posts/iq-studentis/iq-studentis.rmd	gleicher Name		
 bayes/kaefer1.qmd	dublette	posts/kaefer1/kaefer1.qmd	gleicher Name		
 bayes/kaefer2.qmd	dublette	posts/kaefer2/kaefer2.qmd	gleicher Name		
-bayes/kekse01.rmd	dublette	posts/kekse01-schoice/kekse01-schoice.Rmd	gleicher Name		
+bayes/kekse01.rmd	dublette	posts/kekse01-schoice/kekse01-schoice.rmd	gleicher Name		
 bayes/kekse02.rmd	dublette	posts/kekse02/kekse02.qmd	gleicher Name		
 bayes/kung-height.rmd	dublette	posts/kung-height/kung-height.rmd	gleicher Name		
 bayes/likelihood-identifizieren.rmd	dublette	posts/likelihood-identifizieren/likelihood-identifizieren.rmd	gleicher Name		
@@ -245,7 +245,7 @@ hypothesen-testen/hyp-women-03.rmd	importiert	posts/hyp-women-03/hyp-women-03.rm
 hypothesen-testen/hyp-women-04.rmd	importiert	posts/hyp-women-04/hyp-women-04.rmd		?	ERROR: Failed at retrieving data :( Please provide original model or data   through the `data` argument
 hypothesen-testen/hyp-women-05.rmd	importiert	posts/hyp-women-05/hyp-women-05.rmd		?	ERROR: ℹ In argument: `qs = quantile(value, probs = c(0.025, 0.975))`. Caused by error: ! `qs` must be size 1, not 2. ℹ To return more or less than 1 row per group, use `reframe()`.
 hypothesen-testen/hyp-women-06.rmd	importiert	posts/hyp-women-06/hyp-women-06.rmd		num	OK
-inferenz/anova-skalenniveau.rmd	dublette	posts/anova-skalenniveau-schoice/anova-skalenniveau-schoice.Rmd	gleicher Name		
+inferenz/anova-skalenniveau.rmd	dublette	posts/anova-skalenniveau-schoice/anova-skalenniveau-schoice.rmd	gleicher Name		
 inferenz/dyn/ttest-aussagen.rmd	importiert	posts/ttest-aussagen/ttest-aussagen.rmd		schoice	OK
 inferenz/griech-buchstaben-inferenz.rmd	dublette	posts/griech-buchstaben-inferenz/griech-buchstaben-inferenz.rmd	gleicher Name		
 inferenz/inferenz-fuer-alle.rmd	dublette	posts/inferenz-fuer-alle/inferenz-fuer-alle.rmd	gleicher Name		
