@@ -150,7 +150,7 @@ dag-bedingte-unabhaengigkeit-pruefen-schoice	posts/dag-bedingte-unabhaengigkeit-
 dag-graph	posts/dag-graph/dag-graph.qmd	string	nein	nein		fopro, researchdesign, causal, string, paper	keines	ja		
 dashboard-tools	posts/dashboard-tools/dashboard-tools.rmd	schoice	nein	nein		paper, todo	keines	ja		
 dashboards	posts/dashboards/dashboards.rmd	schoice	nein	nein		paper, todo	keines	ja		
-datenstrukturgrad	posts/datenstrukturgrad/datenstrukturgrad.rmd	string	ja	nein		paper, todo	010-rahmen.qmd	ja		
+datenstrukturgrad	posts_buggy/datenstrukturgrad/datenstrukturgrad.rmd	string	ja	ja	Fragment: Frage und Musterlösung passen nicht zur Aufgabenform (extype string, Lösung nur ein Beispiel, ohne Fachinhalt prüfbar)	paper, todo	010-rahmen.qmd	nein	buggy (Fragment)	
 datentypen_coercion	posts/datentypen_coercion/datentypen_coercion.rmd	schoice	nein	nein		R, schoice, quiz, paper	020-R.qmd	ja		
 datenvis-moderndive-1	posts/datenvis-moderndive-1/datenvis-moderndive-1.rmd	string	nein	nein		paper, todo	020-R.qmd	ja		
 datenvis-moderndive-barplot1	posts/datenvis-moderndive-barplot1/datenvis-moderndive-barplot1.rmd	string	nein	nein		null	040-verbildlichen.qmd	ja		
