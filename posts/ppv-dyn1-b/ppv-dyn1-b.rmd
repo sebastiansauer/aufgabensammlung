@@ -5,6 +5,7 @@ categories:
 - bayes
 - ppv
 - regression
+- dyn
 execute:
   echo: false
 ---

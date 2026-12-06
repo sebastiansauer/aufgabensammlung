@@ -4,6 +4,7 @@ categories:
 - imdb
 - schoice
 - paper
+- dyn
 date: '2023-11-16'
 slug: movie-sentiment1
 title: movie-sentiment1
