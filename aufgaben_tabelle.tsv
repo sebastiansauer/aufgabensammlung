@@ -837,9 +837,9 @@ rope-regr	posts/rope-regr/rope-regr.rmd	num	nein	nein		bayes, regression, rope, 
 rope1	posts/rope1/rope1.rmd	string	nein	nein		rope, bayes, paper	keines	ja		
 rope2	posts/rope2/rope2.rmd	schoice	nein	nein		rope, bayes, regression, exam-22, mtcars, quiz	keines	ja		
 rope2a	posts/rope2a/index.rmd	schoice	nein	nein		rope, bayes, regression, exam-22, mtcars, quiz	keines	ja		
-rope3	posts/rope3/rope3.rmd	schoice	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data :( Please provide original model or data   through the `data` argument	rope, bayes, quiz	keines	ja		
+rope3	posts/rope3/rope3.rmd	schoice	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data :( Please provide original model or data   through the `data` argument	rope, bayes, quiz, computer	keines	ja		
 rope3a	posts/rope3a/index.rmd	schoice	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data :( Please provide original model or data   through the `data` argument	rope, bayes, regression, quiz, paper	keines	ja		
-rope4	posts/rope4/rope4.rmd	schoice	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data :( Please provide original model or data   through the `data` argument	rope, bayes, quiz	keines	ja		
+rope4	posts/rope4/rope4.rmd	schoice	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data :( Please provide original model or data   through the `data` argument	rope, bayes, quiz, computer	keines	ja		
 rowmeans-groupby-summarise	posts/rowmeans-groupby-summarise/index.qmd	string	nein	nein		tidyverse, datawrangling	050-zusammenfassen.qmd	ja		
 rquadrat	posts/rquadrat/rquadrat.rmd	schoice	ja	nein		paper, todo	080-regression1.qmd	ja		
 rstanarm-standard-prior-rechnung-schoice	posts/rstanarm-standard-prior-rechnung-schoice/rstanarm-standard-prior-rechnung-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
