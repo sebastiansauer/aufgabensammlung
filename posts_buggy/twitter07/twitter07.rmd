@@ -7,6 +7,7 @@ categories:
 - textmining
 - twitter
 - programming
+- computer
 date: '2022-11-19'
 slug: twitter07
 title: twitter07
@@ -132,4 +133,5 @@ Categories:
 - textmining
 - twitter
 - programming
+- computer
 

@@ -89,10 +89,10 @@ bestehen_ohne_lernen	posts/bestehen_ohne_lernen/index.qmd	(fehlt)	nein	nein		pro
 beta1-interpretation-schoice	posts/beta1-interpretation-schoice/beta1-interpretation-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 bfi10	posts/bfi10/index.qmd	string	nein	nein		bayes, normal-distribution, distributions, bayesbox, paper	keines	ja		
 bigdata3v	posts/bigdata3v/bigdata3v.rmd	string	ja	nein		paper, todo	keines	ja		
-bike01	posts/bike01/bike01.rmd	num	nein	nein		statlearning, tidymodels, num	keines	ja		
-bike02	posts/bike02/bike02.rmd	num	nein	nein		statlearning, tidymodels, num	keines	ja		
-bike03	posts/bike03/bike03.rmd	num	nein	nein		statlearning, tidymodels, num	keines	ja		
-bike04	posts/bike04/bike04.rmd	num	nein	nein		statlearning, tidymodels, num	keines	ja		
+bike01	posts/bike01/bike01.rmd	num	nein	nein		statlearning, tidymodels, num, computer	keines	ja		
+bike02	posts/bike02/bike02.rmd	num	nein	nein		statlearning, tidymodels, num, computer	keines	ja		
+bike03	posts/bike03/bike03.rmd	num	nein	nein		statlearning, tidymodels, num, computer	keines	ja		
+bike04	posts/bike04/bike04.rmd	num	nein	nein		statlearning, tidymodels, num, computer	keines	ja		
 bike05	posts/bike05/index.qmd	(fehlt)	nein	nein		probability	090-regression2.qmd	ja		
 bike06	posts/bike06/index.qmd	(fehlt)	nein	nein		regression, bayes	090-regression2.qmd	ja		
 bin2dec	posts/bin2dec/bin2dec.rmd	string	ja	nein		paper, todo	keines	ja		
@@ -141,8 +141,8 @@ corrplot	posts/corrplot/corrplot.rmd	schoice	nein	ja	"R/exams, R-Code-Fehler (im
 count-emoji	posts/count-emoji/count-emoji.rmd	string	nein	nein		textmining, nlp, string	keines	ja		
 count-emoji-emo	posts/count-emoji-emo/count-emoji-emo.qmd	string	nein	nein		textmining, nlp, emoji, string	keines	ja		
 count-emojis	posts/count-emojis/count-emojis.qmd	string	nein	nein		textmining, tidymodels, count, germeval, emoji, string	keines	ja		
-count-lexicon	posts/count-lexicon/count-lexicon.qmd	string	nein	nein		textmining, nlp, regex, string	keines	ja		
-count-words01	posts/count-words01/count-words01.qmd	string	nein	nein		textmining, tidymodels, count, germeval, string	keines	ja		
+count-lexicon	posts/count-lexicon/count-lexicon.qmd	string	nein	nein		textmining, nlp, regex, string, computer	keines	ja		
+count-words01	posts/count-words01/count-words01.qmd	string	nein	nein		textmining, tidymodels, count, germeval, string, computer	keines	ja		
 count_nominal	posts/count_nominal/count_nominal.rmd	schoice	nein	nein		datawrangling, schoice, quiz, paper	030-aufbereiten.qmd	ja		
 cv1	posts/cv1/cv1.rmd	schoice	nein	nein		statlearning, 2023, schoice, quiz, paper, trivial	keines	ja		trivial
 dag-aequivalenzklasse-schoice	posts/dag-aequivalenzklasse-schoice/dag-aequivalenzklasse-schoice.rmd	schoice	nein	nein		kausalinferenz, paper, trivial	keines	ja		trivial
@@ -177,7 +177,7 @@ diamonds-histogram-rcode	posts/diamonds-histogram-rcode/diamonds-histogram-rcode
 diamonds-histogramm-vergleich	posts/diamonds-histogramm-vergleich/diamonds-histogramm-vergleich.rmd	schoice	nein	nein		vis, 2023, schoice, paper, quiz	040-verbildlichen.qmd	ja		
 diamonds-histogramm-vergleich2	posts/diamonds-histogramm-vergleich2/diamonds-histogramm-vergleich2.rmd	schoice	nein	nein		vis, 2023, schoice, paper, quiz	040-verbildlichen.qmd	ja		
 diamonds-nullhyp-mws	posts/diamonds-nullhyp-mws/diamonds-nullhyp-mws.rmd	schoice	nein	nein		bayes, regression, nullhypothesis, paper	keines	ja		
-diamonds-tidymodels01	posts/diamonds-tidymodels01/diamonds-tidymodels01.rmd	string	nein	nein		ds1, tidymodels, statlearning, string	keines	ja		
+diamonds-tidymodels01	posts/diamonds-tidymodels01/diamonds-tidymodels01.rmd	string	nein	nein		ds1, tidymodels, statlearning, string, computer	keines	ja		
 disjunkt-impliziert-nicht-unabhaengig-schoice	posts/disjunkt-impliziert-nicht-unabhaengig-schoice/disjunkt-impliziert-nicht-unabhaengig-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper, trivial	keines	ja		trivial
 disjunkte-ereignisse-schoice	posts/disjunkte-ereignisse-schoice/disjunkte-ereignisse-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	ja		
 display-logist1	posts/display-logist1/display-logist1.rmd	string	nein	nein		paper, todo	keines	ja		
@@ -195,7 +195,7 @@ durch3-durch5	posts/durch3-durch5/durch3-durch5.rmd	string	nein	nein		R, challen
 effectsize-groups	posts/effectsize-groups/effectsize-groups.rmd	string	nein	nein		null	keines	nein	Render-Test: Error in `d_to_cles()`: ! konnte Funktion "d_to_cles" nicht finden	
 effekt-definition-nicht-kausal-schoice	posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.rmd	schoice	nein	nein		statistik-grundlagen, paper, trivial	010-rahmen.qmd	ja		trivial
 einhoerner-fliegen	posts/einhoerner-fliegen/index.qmd	(fehlt)	nein	nein		probability, paper	keines	ja		
-einsamkeit-modellierung	posts/einsamkeit-modellierung/index.qmd	string	nein	nein		bayes, regression, fopro, yacsda	keines	ja		
+einsamkeit-modellierung	posts/einsamkeit-modellierung/index.qmd	string	nein	nein		bayes, regression, fopro, yacsda, computer	keines	ja		
 elementarereignis-muenzwurf-schoice	posts/elementarereignis-muenzwurf-schoice/elementarereignis-muenzwurf-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	ja		
 emojis1	posts/emojis1/emojis1.qmd	string	nein	nein		emoji, textmining, string	keines	ja		
 empiriker-induktiv	posts/empiriker-induktiv/empiriker-induktiv.rmd	string	nein	nein		paper, todo	keines	ja		
@@ -224,7 +224,7 @@ exponentialverteilung-median-schoice	posts/exponentialverteilung-median-schoice/
 exzessiv-korrelation	posts/exzessiv-korrelation/exzessiv-korrelation.rmd	num	nein	nein		null	keines	ja		
 exzessiv-samplesize	posts/exzessiv-samplesize/exzessiv-samplesize.rmd	num	nein	nein		null	keines	ja		
 exzessiv1	posts/exzessiv1/exzessiv1.rmd	mchoice	nein	nein		null	keines	ja		
-fallstudie-excel-r	posts/fallstudie-excel-r/fallstudie-excel-r.qmd	string	nein	nein		eda, datawrangling, string	050-zusammenfassen.qmd	ja		
+fallstudie-excel-r	posts/fallstudie-excel-r/fallstudie-excel-r.qmd	string	nein	nein		eda, datawrangling, string, computer	050-zusammenfassen.qmd	ja		
 falsifik1	posts/falsifik1/falsifik1.rmd	schoice	nein	nein		paper, todo	keines	ja		
 falsifik2	posts/falsifik2/falsifik2.rmd	schoice	nein	nein		paper, todo	keines	ja		
 fat-tails-artikel	posts/fat-tails-artikel/fat-tails-artikel.rmd	string	nein	nein		probability, distributions, fat-tails	keines	ja		
@@ -249,8 +249,8 @@ flex-vs-nichtflex-methode3	posts/flex-vs-nichtflex-methode3/flex-vs-nichtflex-me
 flights-delay	posts/flights-delay/index.qmd	string	nein	nein		lm, regression, interaction, yacsda	090-regression2.qmd	ja		
 flights-delay-simplified	posts/flights-delay-simplified/index.qmd	string	nein	nein		lm, regression, interaction, yacsda	090-regression2.qmd	ja		
 flights-geom_point-geom-lm	posts/flights-geom_point-geom-lm/flights-geom_point-geom-lm.rmd	schoice	ja	nein		paper, todo	040-verbildlichen.qmd	ja		
-flights-geovis	posts_buggy/flights-geovis/flights-geovis.rmd	mchoice	nein	ja	Ordner posts_buggy	STUB	040-verbildlichen.qmd	nein	buggy (Ordner posts_buggy)	
-flights-yacsda-eda	posts/flights-yacsda-eda/index.qmd	string	ja	nein		eda, yacsda, variability, association	070-zusammenhaenge.qmd	ja		
+flights-geovis	posts_buggy/flights-geovis/flights-geovis.rmd	mchoice	nein	ja	Ordner posts_buggy	STUB, computer	040-verbildlichen.qmd	nein	buggy (Ordner posts_buggy)	
+flights-yacsda-eda	posts/flights-yacsda-eda/index.qmd	string	ja	nein		eda, yacsda, variability, association, computer	070-zusammenhaenge.qmd	ja		
 fofrage-regrformel	posts/fofrage-regrformel/index.qmd	string	nein	nein		bayes, regression, paper	090-regression2.qmd	ja		
 fofrage-regrformel-schoice	posts/fofrage-regrformel-schoice/fofrage-regrformel-schoice.rmd	schoice	nein	nein		paper, todo	090-regression2.qmd	ja		
 fofrage-regrformel2	posts/fofrage-regrformel2/index.qmd	string	nein	nein		bayes, regression, paper	090-regression2.qmd	ja		
@@ -382,7 +382,7 @@ kaefer1	posts/kaefer1/kaefer1.qmd	num	nein	nein		R, bayes, bayesbox, num, paper	
 kaefer1-schoice	posts/kaefer1-schoice/kaefer1-schoice.rmd	schoice	nein	nein		paper, todo	keines	ja		
 kaefer2	posts/kaefer2/kaefer2.qmd	num	nein	nein		R, bayes, bayesbox, num, qm2, qm2-pruefung2023, paper	keines	ja		
 kausal	posts/kausal/kausal.qmd	string	ja	nein		causal, paper	keines	ja		
-kausal-bedrooms1	posts/kausal-bedrooms1/kausal-bedrooms1.rmd	string	nein	nein		dag, causal	keines	ja		
+kausal-bedrooms1	posts/kausal-bedrooms1/kausal-bedrooms1.rmd	string	nein	nein		dag, causal, computer	keines	ja		
 kausal-einfach	posts/kausal-einfach/kausal-einfach.rmd	schoice	nein	nein		dag, causal, quiz, paper, trivial	keines	ja		trivial
 kausal-simu1	posts/kausal-simu1/kausal-simu1.rmd	string	ja	nein		null	keines	ja		
 kausal01	posts/kausal01/kausal01.rmd	schoice	nein	nein		dag, causal, exam-22, quiz, paper	keines	ja		
@@ -443,7 +443,7 @@ kovarianz_null	posts/kovarianz_null/kovarianz_null.rmd	schoice	nein	nein		associ
 kovarianz_skalierung	posts/kovarianz_skalierung/kovarianz_skalierung.rmd	schoice	nein	nein		association, schoice, quiz, paper	070-zusammenhaenge.qmd	ja		
 krebs1	posts/krebs1/krebs1.qmd	num	nein	nein		bayes, probability, num, bayesbox, paper	keines	ja		
 kuehne-hypothesen-forschungsfeld-schoice	posts/kuehne-hypothesen-forschungsfeld-schoice/kuehne-hypothesen-forschungsfeld-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	keines	ja		trivial
-kung-height	posts/kung-height/kung-height.rmd	string	nein	nein		bayes, ppv, probability	keines	ja		
+kung-height	posts/kung-height/kung-height.rmd	string	nein	nein		bayes, ppv, probability, computer	keines	ja		
 kung-height2	posts/kung-height2/index.qmd	string	nein	nein		bayes, paper, probability	keines	ja		
 lageparameter-schiefe-post-schoice	posts/lageparameter-schiefe-post-schoice/lageparameter-schiefe-post-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 laplace-vs-frequentistisch-schoice	posts/laplace-vs-frequentistisch-schoice/laplace-vs-frequentistisch-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	ja		
@@ -465,9 +465,9 @@ lm-standardfehler	posts/lm-standardfehler/lm-standardfehler.rmd	schoice	ja	nein	
 lm1	posts/lm1/lm1.rmd	schoice	ja	nein		regression, lm, stats-nutshell, schoice, mtcars, computer, quiz	keines	ja		
 log-in-p	posts/log-in-p/log-in-p.rmd	cloze	ja	nein		null	keines	ja		
 log-in-p2	posts/log-in-p2/log-in-p2.rmd	num	ja	nein		null	keines	ja		
-log-y-regr1	posts/log-y-regr1/log-y-regr1.rmd	num	nein	nein		regression, lm, qm2, stats-nutshell	090-regression2.qmd	ja		
-log-y-regr2	posts/log-y-regr2/log-y-regr2.rmd	num	nein	nein		regression, lm, qm2, stats-nutshell	090-regression2.qmd	ja		
-log-y-regr3	posts/log-y-regr3/log-y-regr3.rmd	schoice	nein	nein		stats-nutshell, qm2, regression, log, quiz	090-regression2.qmd	ja		
+log-y-regr1	posts/log-y-regr1/log-y-regr1.rmd	num	nein	nein		regression, lm, qm2, stats-nutshell, computer	090-regression2.qmd	ja		
+log-y-regr2	posts/log-y-regr2/log-y-regr2.rmd	num	nein	nein		regression, lm, qm2, stats-nutshell, computer	090-regression2.qmd	ja		
+log-y-regr3	posts/log-y-regr3/log-y-regr3.rmd	schoice	nein	nein		stats-nutshell, qm2, regression, log, quiz, computer	090-regression2.qmd	ja		
 log5	posts/log5/log5.rmd	num	nein	nein		paper, todo	keines	ja		
 logigkodier	posts/logigkodier/logigkodier.rmd	schoice	nein	nein		regression, schoice, quiz, paper	090-regression2.qmd	ja		
 logikpruefung1	posts/logikpruefung1/logikpruefung1.rmd	string	nein	nein		R, 2023, computer, paper	020-R.qmd	ja		
@@ -525,7 +525,7 @@ modell_gleichung	posts/modell_gleichung/modell_gleichung.rmd	schoice	nein	nein		
 modelldef	posts/modelldef/modelldef.rmd	schoice	ja	nein		paper, todo	keines	ja		
 modelldef-regrformel	posts/modelldef-regrformel/index.qmd	string	nein	nein		bayes, paper, regression	090-regression2.qmd	ja		
 modelldef2	posts/modelldef2/modelldef2.rmd	schoice	ja	nein		paper, todo	keines	ja		
-modellguete-testset	posts/modellguete-testset/modellguete-testset.rmd	string	nein	nein		regression, performance, rmse, string	090-regression2.qmd	ja		
+modellguete-testset	posts/modellguete-testset/modellguete-testset.rmd	string	nein	nein		regression, performance, rmse, string, computer	090-regression2.qmd	ja		
 modellinterpret-beta	posts/modellinterpret-beta/modellinterpret-beta.rmd	num	ja	nein		bayes, regression, dyn, paper	090-regression2.qmd	ja		
 modellinterpret-breite	posts/modellinterpret-breite/modellinterpret-breite.rmd	num	ja	nein		bayes, regression, dyn	keines	ja		
 modellvergleich_mae	posts/modellvergleich_mae/modellvergleich_mae.rmd	schoice	nein	nein		variability, schoice, quiz, paper, trivial	060-modellguete.qmd	ja		trivial
@@ -575,11 +575,11 @@ na_philosophie	posts/na_philosophie/na_philosophie.rmd	schoice	nein	nein		R, sch
 nachfahre-kontrollieren-schoice	posts/nachfahre-kontrollieren-schoice/nachfahre-kontrollieren-schoice.rmd	schoice	nein	nein		kausalinferenz, paper, trivial	keines	ja		trivial
 nasa01	posts/nasa01/nasa01.rmd	string	nein	nein		data, eda, lagemaße, variability, string, computer	050-zusammenfassen.qmd	ja		
 nasa02	posts/nasa02/nasa02.rmd	string	nein	nein		data, eda, lagemaße, string, computer	070-zusammenhaenge.qmd	ja		
-nasa03	posts/nasa03/nasa03.rmd	string	nein	nein		data, eda, association, string	030-aufbereiten.qmd	ja		
-nasa04	posts/nasa04/nasa04.rmd	string	nein	nein		data, eda, lagemaße, vis, animation, string	040-verbildlichen.qmd	ja		
-nasa05	posts/nasa05/nasa05.rmd	string	nein	nein		data, eda, lagemaße, vis, animation, string	040-verbildlichen.qmd	ja		
-nasa06	posts/nasa06/nasa06.rmd	string	nein	nein		data, eda, lagemaße, string	050-zusammenfassen.qmd	ja		
-nasa07	posts/nasa07/index.rmd	string	nein	nein		data, eda, lagemaße, variability, string	050-zusammenfassen.qmd	ja		
+nasa03	posts/nasa03/nasa03.rmd	string	nein	nein		data, eda, association, string, computer	030-aufbereiten.qmd	ja		
+nasa04	posts/nasa04/nasa04.rmd	string	nein	nein		data, eda, lagemaße, vis, animation, string, computer	040-verbildlichen.qmd	ja		
+nasa05	posts/nasa05/nasa05.rmd	string	nein	nein		data, eda, lagemaße, vis, animation, string, computer	040-verbildlichen.qmd	ja		
+nasa06	posts/nasa06/nasa06.rmd	string	nein	nein		data, eda, lagemaße, string, computer	050-zusammenfassen.qmd	ja		
+nasa07	posts/nasa07/index.rmd	string	nein	nein		data, eda, lagemaße, variability, string, computer	050-zusammenfassen.qmd	ja		
 neg_slope	posts/neg_slope/neg_slope.rmd	schoice	nein	nein		regression, schoice, quiz, paper, trivial	080-regression1.qmd	ja		trivial
 nerd-gelockert	posts/nerd-gelockert/nerd-gelockert.qmd	num	nein	nein		R, probability, num, paper	keines	ja		
 nichtlineare-regr1	posts/nichtlineare-regr1/nichtlineare-regr1.rmd	string	nein	nein		lm, vis, qm2, regression, string, mtcars, computer, paper	090-regression2.qmd	ja		
@@ -602,7 +602,7 @@ nullmodell_r	posts/nullmodell_r/nullmodell_r.rmd	schoice	nein	nein		eda, schoice
 nutzen_modelle	posts/nutzen_modelle/nutzen_modelle.rmd	schoice	nein	nein		rahmen, schoice, quiz, paper, trivial	010-rahmen.qmd	ja		trivial
 nyc_casestudy	posts/nyc_casestudy/nyc_casestudy.rmd	string	ja	nein		ds1, tidymodels, statlearning, string, paper	keines	ja		
 odds1	posts/odds1/odds1.rmd	num	ja	nein		qm2	keines	ja		
-oecd-yacsda	posts/oecd-yacsda/index.qmd	string	nein	nein		eda, datawrangling, vis, yacsda, R	030-aufbereiten.qmd	ja		
+oecd-yacsda	posts/oecd-yacsda/index.qmd	string	nein	nein		eda, datawrangling, vis, yacsda, R, computer	030-aufbereiten.qmd	ja		
 okabe_ito	posts/okabe_ito/okabe_ito.rmd	schoice	nein	nein		vis, schoice, quiz, paper, trivial	040-verbildlichen.qmd	ja		trivial
 ols-minimierung	posts/ols-minimierung/ols-minimierung.rmd	schoice	nein	nein		schoice, quiz, paper	080-regression1.qmd	ja		
 ols_prinzip	posts/ols_prinzip/ols_prinzip.rmd	schoice	nein	nein		regression, schoice, quiz, paper	080-regression1.qmd	ja		
@@ -622,8 +622,8 @@ pd-anteil-post-stichproben-schoice	posts/pd-anteil-post-stichproben-schoice/pd-a
 pd1	posts/pd1/index.qmd	schoice	nein	nein		inference, bayes, paper	keines	ja		
 penguins-interact	posts/penguins-interact/index.qmd	string	nein	nein		bayes, regression, paper, qm2	keines	ja		
 penguins-interact2	posts/penguins-interact2/index.qmd	schoice	nein	nein		bayes, regression, paper, qm2	keines	ja		
-penguins-lm	posts/penguins-lm/index.qmd	string	nein	nein		lm, en, regression, penguins	080-regression1.qmd	ja		
-penguins-lm2	posts/penguins-lm2/index.qmd	string	nein	nein		lm, en, regression, penguins	090-regression2.qmd	ja		
+penguins-lm	posts/penguins-lm/index.qmd	string	nein	nein		lm, en, regression, penguins, computer	080-regression1.qmd	ja		
+penguins-lm2	posts/penguins-lm2/index.qmd	string	nein	nein		lm, en, regression, penguins, computer	090-regression2.qmd	ja		
 penguins-postbreite	posts/penguins-postbreite/index.qmd	schoice	nein	nein		bayes, regression, paper	keines	ja		
 penguins-punktschaetzer1	posts/penguins-punktschaetzer1/penguins-punktschaetzer1.rmd	num	nein	nein		null	090-regression2.qmd	nein	Render-Test: Fehler beim Rendern	
 penguins-regr02	posts/penguins-regr02/penguins-regr02.rmd	string	nein	nein		lm, bayes, rope, string, computer	keines	ja		
@@ -634,31 +634,31 @@ penguins-relationen	posts/penguins-relationen/index.qmd	(fehlt)	nein	nein		proba
 penguins-relationen2	posts/penguins-relationen2/index.qmd	(fehlt)	nein	nein		probability	keines	ja		
 penguins-rope	posts/penguins-rope/index.qmd	string	nein	nein		regression, bayes, rope, paper	keines	ja		
 penguins-simpson	posts/penguins-simpson/index.qmd	string	nein	nein		lm, bayes, regression, causal	keines	ja		
-penguins-stan-01	posts/penguins-stan-01/penguins-stan-01.rmd	string	nein	nein		bayes, regression, string, qm2, qm2-pruefung2023	keines	ja		
+penguins-stan-01	posts/penguins-stan-01/penguins-stan-01.rmd	string	nein	nein		bayes, regression, string, qm2, qm2-pruefung2023, computer	keines	ja		
 penguins-stan-01a	posts/penguins-stan-01a/index.rmd	string	nein	nein		bayes, regression, string, qm2, paper	keines	ja		
-penguins-stan-02	posts/penguins-stan-02/penguins-stan-02.rmd	num	nein	nein		bayes, regression, exam-22	keines	ja		
+penguins-stan-02	posts/penguins-stan-02/penguins-stan-02.rmd	num	nein	nein		bayes, regression, exam-22, computer	keines	ja		
 penguins-stan-02a	posts/penguins-stan-02a/index.rmd	num	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data (easystats/insight)	bayes, regression, paper	keines	nein	buggy (R/exams-Check)	
-penguins-stan-03	posts/penguins-stan-03/penguins-stan-03.rmd	num	nein	nein		bayes, regression, exam-22	keines	ja		
-penguins-stan-04	posts/penguins-stan-04/penguins-stan-04.rmd	num	nein	nein		bayes, regression, exam-22	keines	ja		
+penguins-stan-03	posts/penguins-stan-03/penguins-stan-03.rmd	num	nein	nein		bayes, regression, exam-22, computer	keines	ja		
+penguins-stan-04	posts/penguins-stan-04/penguins-stan-04.rmd	num	nein	nein		bayes, regression, exam-22, computer	keines	ja		
 penguins-stan-04a	posts/penguins-stan-04a/index.rmd	num	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data (easystats/insight)	bayes, regression, computer	keines	nein	buggy (R/exams-Check)	
-penguins-stan-05	posts/penguins-stan-05/penguins-stan-05.rmd	num	nein	nein		bayes, regression, exam-22, qm2, qm2-pruefung2023	keines	ja		
+penguins-stan-05	posts/penguins-stan-05/penguins-stan-05.rmd	num	nein	nein		bayes, regression, exam-22, qm2, qm2-pruefung2023, computer	keines	ja		
 penguins-stan-05a	posts/penguins-stan-05a/index.qmd	num	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data (easystats/insight)	bayes, regression, paper	keines	nein	buggy (R/exams-Check)	
 penguins-stan-06	posts/penguins-stan-06/index.qmd	string	nein	nein		bayes, regression, string, qm2, paper	keines	ja		
-penguins-vis-bodymass1	posts/penguins-vis-bodymass1/index.qmd	string	nein	nein		vis	070-zusammenhaenge.qmd	ja		
-penguins-vis-bodymass2	posts/penguins-vis-bodymass2/index.qmd	string	nein	nein		vis	070-zusammenhaenge.qmd	ja		
+penguins-vis-bodymass1	posts/penguins-vis-bodymass1/index.qmd	string	nein	nein		vis, computer	070-zusammenhaenge.qmd	ja		
+penguins-vis-bodymass2	posts/penguins-vis-bodymass2/index.qmd	string	nein	nein		vis, computer	070-zusammenhaenge.qmd	ja		
 penguins-weight	posts/penguins-weight/index.qmd	num	nein	nein		bayes, post, paper	keines	ja		
 pfad	posts/pfad/pfad.rmd	string	nein	nein		R, datawrangling, qm1, qm2, string, data, import	020-R.qmd	ja		
 pfade_reproduzierbarkeit	posts/pfade_reproduzierbarkeit/pfade_reproduzierbarkeit.rmd	schoice	nein	nein		R, schoice, quiz, paper, trivial	020-R.qmd	ja		trivial
 pfeife	posts/pfeife/pfeife.rmd	schoice	nein	nein		paper, todo, trivial	030-aufbereiten.qmd	ja		trivial
 pi-vs-hdi-schiefe-schoice	posts/pi-vs-hdi-schiefe-schoice/pi-vs-hdi-schiefe-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 pigs1	posts/pigs1/pigs1.rmd	string	nein	nein		null	keines	ja		
-pigs2	posts/pigs2/pigs2.rmd	num	nein	nein		bayes, qm2, qm2-pruefung2023, regression, exam-22	keines	ja		
+pigs2	posts/pigs2/pigs2.rmd	num	nein	nein		bayes, qm2, qm2-pruefung2023, regression, exam-22, computer	keines	ja		
 pigs3	posts/pigs3/pigs3.rmd	string	nein	nein		null	keines	nein	Render-Test: Error: ! Objekt 'data_url' nicht gefunden	
 pipe_vorteil	posts/pipe_vorteil/pipe_vorteil.rmd	schoice	nein	nein		datawrangling, schoice, quiz, paper	030-aufbereiten.qmd	ja		
 plot_wahl	posts/plot_wahl/plot_wahl.rmd	schoice	nein	nein		vis, schoice, quiz, paper	040-verbildlichen.qmd	ja		
 popper-falsifikation-schoice	posts/popper-falsifikation-schoice/popper-falsifikation-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	keines	ja		trivial
 populationsinferenz-definition-schoice	posts/populationsinferenz-definition-schoice/populationsinferenz-definition-schoice.rmd	schoice	nein	nein		inferenz, paper, trivial	010-rahmen.qmd	ja		trivial
-popup01	posts/popup01/popup01.rmd	string	nein	nein		eda, datawrangling	030-aufbereiten.qmd	nein	Render-Test: Error in `mutate()`: ℹ In argument: `v001 = na_if(v001, "")`.	
+popup01	posts/popup01/popup01.rmd	string	nein	nein		eda, datawrangling, computer	030-aufbereiten.qmd	nein	Render-Test: Error in `mutate()`: ℹ In argument: `v001 = na_if(v001, "")`.	
 post-befragen1	posts/post-befragen1/post-befragen1.rmd	schoice	nein	nein		regression, bayes, post, qm2-pruefung2023, quiz, paper	keines	ja		
 post-bei-uniformer-priori-schoice	posts/post-bei-uniformer-priori-schoice/post-bei-uniformer-priori-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 post-effekt-1sd	posts/post-effekt-1sd/post-effekt-1sd.rmd	num	ja	nein		bayes, regression, dyn, prediction	keines	nein	Render-Test: teachertools::teaching_df() findet teaching_data nicht (Daten per Netz)	
@@ -673,18 +673,18 @@ post-wskt-intervall-schoice	posts/post-wskt-intervall-schoice/post-wskt-interval
 post-wskt-kleiner-schoice	posts/post-wskt-kleiner-schoice/post-wskt-kleiner-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 post1	posts_buggy/post1/post1.rmd	schoice	nein	ja	Ordner posts_buggy	null	040-verbildlichen.qmd	nein	buggy (Ordner posts_buggy)	
 post2	posts/post2/post2.rmd	cloze	ja	nein		null	keines	nein	Render-Test: Error: ! Objekt 'wrong_answers' nicht gefunden	
-post2-breite-postint	posts/post2-breite-postint/post2-breite-postint.rmd	num	ja	nein		bayes, dyn, regression	keines	ja		
+post2-breite-postint	posts/post2-breite-postint/post2-breite-postint.rmd	num	ja	nein		bayes, dyn, regression, computer	keines	ja		
 post2-glm	posts/post2-glm/post2-glm.rmd	cloze	ja	nein		qm2	keines	nein	Render-Test: Fehler beim Rendern	
-post2-md-post	posts/post2-md-post/post2-md-post.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'chains' nicht gefunden	bayes, regression	keines	nein	buggy (R/exams-Check)	
+post2-md-post	posts/post2-md-post/post2-md-post.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'chains' nicht gefunden	bayes, regression, computer	keines	nein	buggy (R/exams-Check)	
 post2-r2	posts/post2-r2/post2-r2.rmd	num	nein	nein		null	keines	nein	Render-Test: teachertools::teaching_df() findet teaching_data nicht (Daten per Netz)	
 post2-rope	posts/post2-rope/post2-rope.rmd	num	nein	nein		null	keines	ja		
 post3	posts/post3/post3.rmd	cloze	nein	nein		null	keines	ja		
 post3a	posts/post3a/post3a.rmd	num	ja	nein		null	keines	ja		
 post3b	posts/post3b/post3b.rmd	schoice	ja	nein		null	keines	ja		
-post3c	posts/post3c/post3c.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'question_chosen' nicht gefunden	qm2	keines	nein	buggy (R/exams-Check)	
+post3c	posts/post3c/post3c.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'question_chosen' nicht gefunden	qm2, computer	keines	nein	buggy (R/exams-Check)	
 post4	posts/post4/post4.rmd	cloze	nein	nein		null	keines	nein	Render-Test: Error in `post_interval()`: ! konnte Funktion "post_interval" nicht finden	
 post5	posts/post5/post5.rmd	num	nein	nein		null	keines	ja		
-post5a	posts/post5a/post5a.rmd	num	ja	nein		qm2	keines	nein	Render-Test: Objekt 'd_path' nicht gefunden (Zeile 92)	
+post5a	posts/post5a/post5a.rmd	num	ja	nein		qm2, computer	keines	nein	Render-Test: Objekt 'd_path' nicht gefunden (Zeile 92)	
 posterior_interval	posts/posterior_interval/posterior_interval.rmd	schoice	nein	nein		bayes, regression, post, quiz, paper	keines	ja		
 postvert-regr-01	posts/postvert-regr-01/postvert-regr-01.rmd	schoice	nein	nein		regression, bayes, post, paper, quiz	keines	ja		
 postvert-vis-zwielicht	posts/postvert-vis-zwielicht/postvert-vis-zwielicht.qmd	string	ja	nein		2023, vis, bayes, post, string	keines	ja		
@@ -697,8 +697,8 @@ ppv-mixtur-treffer-schoice	posts/ppv-mixtur-treffer-schoice/ppv-mixtur-treffer-s
 ppv-mtcars1	posts/ppv-mtcars1/ppv-mtcars1.rmd	num	nein	nein		bayes, ppv, regression, num, mtcars	keines	ja		
 ppv-post-verwechslung-schoice	posts/ppv-post-verwechslung-schoice/ppv-post-verwechslung-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	keines	ja		trivial
 ppv-vs-post-parameterwerte-schoice	posts/ppv-vs-post-parameterwerte-schoice/ppv-vs-post-parameterwerte-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	keines	ja		trivial
-ppv01-kung	posts/ppv01-kung/ppv01-kung.rmd	string	nein	nein		probability, bayes, ppv	keines	nein	Render-Test: Error: ! Objekt 'm1' nicht gefunden	
-ppv02-kung	posts/ppv02-kung/ppv02-kung.rmd	string	nein	nein		probability, bayes, ppv	keines	nein	Render-Test: Error: ! Objekt 'm1' nicht gefunden	
+ppv01-kung	posts/ppv01-kung/ppv01-kung.rmd	string	nein	nein		probability, bayes, ppv, computer	keines	nein	Render-Test: Error: ! Objekt 'm1' nicht gefunden	
+ppv02-kung	posts/ppv02-kung/ppv02-kung.rmd	string	nein	nein		probability, bayes, ppv, computer	keines	nein	Render-Test: Error: ! Objekt 'm1' nicht gefunden	
 ppv1	posts/ppv1/ppv1.rmd	cloze	ja	nein		null	keines	nein	Render-Test: Fehler beim Rendern	
 ppv1a	posts/ppv1a/ppv1a.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'd_path' nicht gefunden	null	keines	nein	buggy (R/exams-Check)	
 ppv1a-mtcars	posts/ppv1a-mtcars/ppv1a-mtcars.rmd	schoice	nein	nein		bayes, regression, exam-22, mtcars, quiz	keines	ja		
@@ -714,7 +714,7 @@ praesi-versuchsdesign	posts/praesi-versuchsdesign/praesi-versuchsdesign.rmd	stri
 praxis_datenjudo	posts/praxis_datenjudo/praxis_datenjudo.rmd	schoice	nein	nein		datawrangling, schoice, quiz, paper, trivial	030-aufbereiten.qmd	ja		trivial
 praxisprobleme1	posts/praxisprobleme1/praxisprobleme1.rmd	string	nein	nein		null	030-aufbereiten.qmd	ja		
 predict_r	posts/predict_r/predict_r.rmd	schoice	nein	nein		regression, schoice, quiz, paper	080-regression1.qmd	ja		
-predictioncontest1	posts/predictioncontest1/predictioncontest1.rmd	string	nein	nein		R, ds1, string	090-regression2.qmd	ja		
+predictioncontest1	posts/predictioncontest1/predictioncontest1.rmd	string	nein	nein		R, ds1, string, computer	090-regression2.qmd	ja		
 prior-wahl-beta1-vergleich-schoice	posts/prior-wahl-beta1-vergleich-schoice/prior-wahl-beta1-vergleich-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	keines	ja		trivial
 priori-streuung	posts/priori-streuung/priori-streuung.rmd	schoice	nein	nein		probability, simulation, distributions, bayes, qm2, qm2-pruefung2023, quiz, paper	keines	ja		
 priori-vs-posterior-praediktiv-schoice	posts/priori-vs-posterior-praediktiv-schoice/priori-vs-posterior-praediktiv-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
@@ -872,7 +872,7 @@ sd_vs_varianz	posts/sd_vs_varianz/sd_vs_varianz.rmd	schoice	nein	nein		variabili
 select	posts/select/select.rmd	schoice	nein	nein		paper, todo	030-aufbereiten.qmd	ja		
 select-b	posts/select-b/select-b.rmd	schoice	nein	nein		paper, todo, trivial	030-aufbereiten.qmd	ja		trivial
 select_anwendung	posts/select_anwendung/select_anwendung.rmd	schoice	nein	nein		datawrangling, schoice, quiz, paper	030-aufbereiten.qmd	ja		
-sentiws2	posts/sentiws2/sentiws2.qmd	string	nein	nein		textmining, tokenizer, string	keines	ja		
+sentiws2	posts/sentiws2/sentiws2.qmd	string	nein	nein		textmining, tokenizer, string, computer	keines	ja		
 shrinkage1	posts/shrinkage1/shrinkage1.rmd	schoice	nein	nein		schoice, quiz, paper	keines	ja		
 sicherheit	posts/sicherheit/sicherheit.qmd	num	nein	nein		R, probability, num, paper	keines	ja		
 sicherheit2	posts/sicherheit2/sicherheit2.qmd	num	nein	nein		R, probability, num	keines	ja		
@@ -918,7 +918,7 @@ stichprobenziehen1	posts/stichprobenziehen1/stichprobenziehen1.rmd	string	nein	n
 stipro-bayesbox01	posts/stipro-bayesbox01/stipro-bayesbox01.qmd	num	nein	nein		R, bayes, bayes-grid, probability	keines	ja		
 stipro-bayesbox02	posts/stipro-bayesbox02/stipro-bayesbox02.qmd	num	nein	nein		R, bayes, bayes-grid, probability	keines	ja		
 stipro-beschreiben	posts/stipro-beschreiben/stipro-beschreiben.rmd	string	nein	nein		null	010-rahmen.qmd	ja		
-stiprovert-life-exp	posts/stiprovert-life-exp/stiprovert-life-exp.rmd	string	nein	nein		simulation, inference	keines	ja		
+stiprovert-life-exp	posts/stiprovert-life-exp/stiprovert-life-exp.rmd	string	nein	nein		simulation, inference, computer	keines	ja		
 stochastisch-vs-kausal-unabhaengig-schoice	posts/stochastisch-vs-kausal-unabhaengig-schoice/stochastisch-vs-kausal-unabhaengig-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper, trivial	keines	ja		trivial
 streudiagramm	posts/streudiagramm/streudiagramm.rmd	schoice	ja	nein		vis, 2023, schoice, quiz, paper	070-zusammenhaenge.qmd	ja		
 streuung-histogramm	posts/streuung-histogramm/streuung-histogramm.rmd	schoice	ja	nein		eda, variability, dyn, schoice, paper	050-zusammenfassen.qmd	ja		
@@ -968,7 +968,7 @@ tidymodels-penguins07	posts/tidymodels-penguins07/tidymodels-penguins07.qmd	num	
 tidymodels-poly01	posts/tidymodels-poly01/tidymodels-poly01.rmd	num	nein	nein		R, statlearning, tidymodels, num	keines	ja		
 tidymodels-poly02	posts/tidymodels-poly02/tidymodels-poly02.qmd	num	nein	ja	R/exams, R-Code-Fehler: `last_fit()` is not well-defined for a fitted workflow	R, statlearning, tidymodels, num	keines	nein	buggy (R/exams-Check)	
 tidymodels-remove-na	posts/tidymodels-remove-na/tidymodels-remove-na.qmd	string	nein	nein		tidymodels, statlearning, template, string	keines	ja		
-tidymodels-remove-na2	posts/tidymodels-remove-na2/tidymodels-remove-na2.qmd	string	nein	nein		tidymodels, statlearning, template, string	keines	ja		
+tidymodels-remove-na2	posts/tidymodels-remove-na2/tidymodels-remove-na2.qmd	string	nein	nein		tidymodels, statlearning, template, string, computer	keines	ja		
 tidymodels-simple1	posts/tidymodels-simple1/tidymodels-simple1.rmd	num	nein	nein		R, tidymodels, lm, simple	080-regression1.qmd	ja		
 tidymodels-simple2	posts/tidymodels-simple2/tidymodels-simple2.rmd	num	nein	nein		R, tidymodels, lm, statlearning, penalty, simple, lasso	keines	nein	Render-Test: Fehler beim Rendern	
 tidymodels-simple3	posts/tidymodels-simple3/tidymodels-simple3.rmd	num	nein	nein		tidymodels, lm, statlearning, simple, bayes	keines	nein	Render-Test: Error in `generics::tidy()`: ! `x` seems to be outputted from the rstanarm package.	
@@ -990,13 +990,13 @@ tidymodels_workflowset01	posts/tidymodels_workflowset01/tidymodels_workflowset01
 tidytext	posts/tidytext/tidytext.qmd	schoice	nein	nein		tidymodels, quiz, paper	keines	ja		
 titanic_casestudy	posts/titanic_casestudy/titanic_casestudy.rmd	string	nein	nein		string, paper	keines	ja		
 tmdb01	posts/tmdb01/tmdb01.rmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, random-forest, num	keines	ja		
-tmdb02	posts/tmdb02/tmdb02.qmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, trees, num	keines	ja		
-tmdb03	posts/tmdb03/tmdb03.qmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, random-forest, num	keines	ja		
-tmdb04	posts/tmdb04/tmdb04.qmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, random-forest, num	keines	ja		
+tmdb02	posts/tmdb02/tmdb02.qmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, trees, num, computer	keines	ja		
+tmdb03	posts/tmdb03/tmdb03.qmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, random-forest, num, computer	keines	ja		
+tmdb04	posts/tmdb04/tmdb04.qmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, random-forest, num, computer	keines	ja		
 tmdb05	posts/tmdb05/tmdb05.qmd	num	nein	ja	R/exams, R-Code-Fehler: Objekt 'y' nicht gefunden (Lösung wird nie berechnet)	ds1, tidymodels, statlearning, tmdb, random-forest, num	keines	nein	buggy (R/exams-Check)	
 tmdb06	posts/tmdb06/tmdb06.rmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, random-forest, num	keines	ja		
 tmdb07	posts/tmdb07/tmdb07.rmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, num	keines	ja		
-tmdb08	posts/tmdb08/tmdb08.rmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, random-forest, num	keines	ja		
+tmdb08	posts/tmdb08/tmdb08.rmd	num	nein	nein		ds1, tidymodels, statlearning, tmdb, random-forest, num, computer	keines	ja		
 torten_kritik	posts/torten_kritik/torten_kritik.rmd	schoice	nein	nein		vis, schoice, quiz, paper, trivial	040-verbildlichen.qmd	ja		trivial
 totale-wahrscheinlichkeit-maschinen-schoice	posts/totale-wahrscheinlichkeit-maschinen-schoice/totale-wahrscheinlichkeit-maschinen-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	ja		
 totale-wskt1	posts/totale-wskt1/totale-wskt1.qmd	num	nein	nein		R, probability, bayes, num, paper	keines	ja		
@@ -1006,7 +1006,7 @@ ttest-als-regr_var2	posts/ttest-als-regr_var2/ttest-als-regr_var2.rmd	string	nei
 ttest-aussagen	posts/ttest-aussagen/ttest-aussagen.rmd	schoice	nein	nein		paper, todo	keines	ja		
 ttest-skalenniveau	posts/ttest-skalenniveau/ttest-skalenniveau.rmd	schoice	nein	nein		ttest, regression, variable-levels, mtcars, quiz, paper	010-rahmen.qmd	ja		
 tutorium-kausal	posts/tutorium-kausal/index.qmd	string	nein	nein		causal, paper	keines	ja		
-twitter08	posts/twitter08/twitter08.rmd	string	nein	nein		textmining, twitter, programming	keines	nein	Render-Test: Error in `library()`: ! es gibt kein Paket namens 'academictwitteR'	
+twitter08	posts/twitter08/twitter08.rmd	string	nein	nein		textmining, twitter, programming, computer	keines	nein	Render-Test: Error in `library()`: ! es gibt kein Paket namens 'academictwitteR'	
 twitter1	posts/twitter1/twitter1.rmd	string	ja	nein		paper, todo	keines	ja		
 typ-fehler-r-01	posts/typ-fehler-r-01/typ-fehler-r-01.rmd	string	nein	nein		R, 2023, string, paper	020-R.qmd	ja		
 typ-fehler-r-02	posts/typ-fehler-r-02/typ-fehler-r-02.rmd	schoice	nein	nein		R, 2023, schoice, paper, quiz	020-R.qmd	ja		
@@ -1067,7 +1067,7 @@ vier_oder_acht	posts/vier_oder_acht/index.qmd	schoice	nein	nein		probability, pa
 vis-gapminder	posts/vis-gapminder/vis-gapminder.rmd	string	nein	nein		vis, yacsda, ggquick, gapminder, string, computer	040-verbildlichen.qmd	ja		
 vis-mariokart-variab	posts/vis-mariokart-variab/vis-mariokart-variab.rmd	string	nein	nein		datawrangling, eda, tidyverse, vis, variability, string, computer	040-verbildlichen.qmd	ja		
 vis-mtcars	posts/vis-mtcars/vis-mtcars.rmd	string	nein	nein		vis, yacsda, ggquick, mtcars, string	040-verbildlichen.qmd	ja		
-vis-penguins	posts/vis-penguins/vis-penguins.rmd	string	nein	nein		vis, yacsda, ggquick, penguins, string	040-verbildlichen.qmd	ja		
+vis-penguins	posts/vis-penguins/vis-penguins.rmd	string	nein	nein		vis, yacsda, ggquick, penguins, string, computer	040-verbildlichen.qmd	ja		
 viz-geom-point	posts/viz-geom-point/viz-geom-point.rmd	schoice	nein	nein		paper, todo	040-verbildlichen.qmd	ja		
 viz-geom-point10	posts/viz-geom-point10/viz-geom-point10.rmd	schoice	nein	nein		paper, todo	040-verbildlichen.qmd	ja		
 viz-geom-point2	posts/viz-geom-point2/viz-geom-point2.rmd	schoice	nein	nein		paper, todo	040-verbildlichen.qmd	ja		
@@ -1144,7 +1144,7 @@ wuerfel04	posts/wuerfel04/wuerfel04.rmd	num	nein	nein		probability, dice, simula
 wuerfel05	posts/wuerfel05/wuerfel05.qmd	num	nein	nein		R, probability, num, paper	keines	ja		
 wuerfel06	posts/wuerfel06/wuerfel06.qmd	num	nein	nein		R, probability, num	keines	ja		
 wuerfel06a	posts/wuerfel06a/wuerfel06a.qmd	num	nein	nein		R, probability, bayes	keines	nein	Render-Test: Fehler beim Rendern	
-xlsx-online-import	posts/xlsx-online-import/index.qmd	(fehlt)	nein	nein		data, datawrangling	020-R.qmd	ja		
+xlsx-online-import	posts/xlsx-online-import/index.qmd	(fehlt)	nein	nein		data, datawrangling, computer	020-R.qmd	ja		
 yaml	posts/yaml/yaml.rmd	schoice	nein	nein		paper, todo	keines	ja		
 z-standardisierung-vergleich-schoice	posts/z-standardisierung-vergleich-schoice/z-standardisierung-vergleich-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	090-regression2.qmd	ja		trivial
 z-wert-nicht-norm-verteilt	posts/z-wert-nicht-norm-verteilt/z-wert-nicht-norm-verteilt.rmd	schoice	nein	nein		null	keines	ja		
@@ -1190,12 +1190,12 @@ twitter01	posts_buggy/twitter01/twitter01.rmd	string	nein	ja	Ordner posts_buggy	
 twitter02	posts_buggy/twitter02/twitter02.qmd	string	nein	ja	Ordner posts_buggy	textmining, twitter	keines	nein	buggy (R/exams-Check)	
 twitter03	posts_buggy/twitter03/twitter03.qmd	string	nein	ja	Ordner posts_buggy	textmining, twitter	keines	nein	buggy (R/exams-Check)	
 twitter04	posts_buggy/twitter04/twitter04.qmd	string	nein	ja	Ordner posts_buggy	textmining, twitter	keines	nein	buggy (R/exams-Check)	
-twitter05	posts_buggy/twitter05/twitter05.qmd	string	nein	ja	Ordner posts_buggy	textmining, twitter	keines	nein	buggy (R/exams-Check)	
-twitter06	posts_buggy/twitter06/twitter06.rmd	string	nein	ja	Ordner posts_buggy	textmining, twitter, programming	keines	nein	buggy (R/exams-Check)	
-twitter07	posts_buggy/twitter07/twitter07.rmd	string	nein	ja	Ordner posts_buggy	textmining, twitter, programming	keines	nein	buggy (R/exams-Check)	
+twitter05	posts_buggy/twitter05/twitter05.qmd	string	nein	ja	Ordner posts_buggy	textmining, twitter, computer	keines	nein	buggy (R/exams-Check)	
+twitter06	posts_buggy/twitter06/twitter06.rmd	string	nein	ja	Ordner posts_buggy	textmining, twitter, programming, computer	keines	nein	buggy (R/exams-Check)	
+twitter07	posts_buggy/twitter07/twitter07.rmd	string	nein	ja	Ordner posts_buggy	textmining, twitter, programming, computer	keines	nein	buggy (R/exams-Check)	
 wildemojis	posts_buggy/wildemojis/wildemojis.qmd	string	nein	ja	Ordner posts_buggy	emojis, nlp, textmining, germeval	keines	nein	buggy (R/exams-Check)	
 randomdag1	posts_buggy/randomdag1/randomdag1.buggy		nein	ja	Ordner posts_buggy; nur .buggy-Datei, kein Rmd/qmd		keines	nein	buggy (Ordner posts_buggy)	
-fallstudie-umfrage-aufraeumen	posts/fallstudie-umfrage-aufraeumen/fallstudie-umfrage-aufraeumen.qmd	string	nein	nein		datawrangling, eda, string	030-aufbereiten.qmd	ja		
+fallstudie-umfrage-aufraeumen	posts/fallstudie-umfrage-aufraeumen/fallstudie-umfrage-aufraeumen.qmd	string	nein	nein		datawrangling, eda, string, computer	030-aufbereiten.qmd	ja		
 anscombe-kennwerte-schoice	posts/anscombe-kennwerte-schoice/anscombe-kennwerte-schoice.rmd	schoice	nein	nein		vis, association, regression, schoice, paper	040-verbildlichen.qmd	ja		
 anscombe-panel-schoice	posts/anscombe-panel-schoice/anscombe-panel-schoice.rmd	schoice	ja	nein		vis, association, regression, schoice, paper	070-zusammenhaenge.qmd	ja		
 anscombe-r-einzelpunkt-schoice	posts/anscombe-r-einzelpunkt-schoice/anscombe-r-einzelpunkt-schoice.rmd	schoice	nein	nein		vis, association, schoice, paper	070-zusammenhaenge.qmd	ja		

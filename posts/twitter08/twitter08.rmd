@@ -5,6 +5,7 @@ categories:
 - textmining
 - twitter
 - programming
+- computer
 ---
 
 Question

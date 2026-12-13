@@ -5,6 +5,7 @@ categories:
 - bayes
 - regression
 - dyn
+- computer
 execute:
   echo: false
 ---

@@ -5,6 +5,7 @@ categories:
 - probability
 - bayes
 - ppv
+- computer
 ---
 
 ```{r libs, include = FALSE}

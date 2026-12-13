@@ -6,6 +6,7 @@ expoints: 1
 categories:
 - textmining
 - twitter
+- computer
 date: '2022-10-28'
 slug: twitter05
 title: twitter05
@@ -150,4 +151,5 @@ Categories:
 
 - textmining
 - twitter
+- computer
 
