@@ -2,7 +2,7 @@
 categories:
 - bayes
 - regression
-- paper
+- computer
 
 date: '2024-12-10'
 title: penguins-stan-04a

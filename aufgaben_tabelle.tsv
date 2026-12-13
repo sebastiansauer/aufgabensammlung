@@ -640,7 +640,7 @@ penguins-stan-02	posts/penguins-stan-02/penguins-stan-02.rmd	num	nein	nein		baye
 penguins-stan-02a	posts/penguins-stan-02a/index.rmd	num	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data (easystats/insight)	bayes, regression, paper	keines	nein	buggy (R/exams-Check)	
 penguins-stan-03	posts/penguins-stan-03/penguins-stan-03.rmd	num	nein	nein		bayes, regression, exam-22	keines	ja		
 penguins-stan-04	posts/penguins-stan-04/penguins-stan-04.rmd	num	nein	nein		bayes, regression, exam-22	keines	ja		
-penguins-stan-04a	posts/penguins-stan-04a/index.rmd	num	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data (easystats/insight)	bayes, regression, paper	keines	nein	buggy (R/exams-Check)	
+penguins-stan-04a	posts/penguins-stan-04a/index.rmd	num	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data (easystats/insight)	bayes, regression, computer	keines	nein	buggy (R/exams-Check)	
 penguins-stan-05	posts/penguins-stan-05/penguins-stan-05.rmd	num	nein	nein		bayes, regression, exam-22, qm2, qm2-pruefung2023	keines	ja		
 penguins-stan-05a	posts/penguins-stan-05a/index.qmd	num	nein	ja	R/exams, R-Code-Fehler: Failed at retrieving data (easystats/insight)	bayes, regression, paper	keines	nein	buggy (R/exams-Check)	
 penguins-stan-06	posts/penguins-stan-06/index.qmd	string	nein	nein		bayes, regression, string, qm2, paper	keines	ja		
@@ -770,7 +770,7 @@ regr-bayes-interpret	posts/regr-bayes-interpret/regr-bayes-interpret.rmd	string	
 regr-bayes-interpret02	posts/regr-bayes-interpret02/regr-bayes-interpret02.rmd	string	nein	nein		bayes, regression, mtcars	keines	ja		
 regr-bayes-interpret02a	posts/regr-bayes-interpret02a/regr-bayes-interpret02a.qmd	string	nein	nein		bayes, regression, mtcars, paper	keines	ja		
 regr-bayes-interpret03	posts/regr-bayes-interpret03/regr-bayes-interpret03.rmd	string	nein	nein		bayes, regression, qm2, mtcars	keines	ja		
-regr-bayes-interpret03a	posts/regr-bayes-interpret03a/regr-bayes-interpret03a.qmd	string	nein	nein		bayes, regression, qm2, mtcars, paper	keines	ja		
+regr-bayes-interpret03a	posts/regr-bayes-interpret03a/regr-bayes-interpret03a.qmd	string	nein	nein		bayes, regression, qm2, mtcars, computer	keines	ja		
 regr-spezialfaelle-schoice	posts/regr-spezialfaelle-schoice/regr-spezialfaelle-schoice.rmd	schoice	nein	nein		regression, paper	090-regression2.qmd	ja		
 regr-tree01	posts/regr-tree01/regr-tree01.rmd	string	nein	nein		statlearning, trees, tidymodels, string, mtcars	keines	ja		
 regr-tree02	posts/regr-tree02/regr-tree02.rmd	string	nein	nein		statlearning, trees, tidymodels, mtcars, string	keines	ja		
