@@ -43,7 +43,7 @@ aussagen-infstat	posts/aussagen-infstat/index.qmd	string	nein	nein		inference, e
 aussagen-infstat-schoice	posts/aussagen-infstat-schoice/aussagen-infstat-schoice.rmd	schoice	nein	nein		inference, exam24, schoice, paper	keines	ja		
 av-uv.de	posts/av-uv.de/av-uv.de.rmd	schoice	ja	nein		basics, design, paper	010-rahmen.qmd	ja		
 balken_normierung	posts/balken_normierung/balken_normierung.rmd	schoice	nein	nein		vis, schoice, quiz, paper, trivial	040-verbildlichen.qmd	ja		trivial
-bangladesh1	posts/bangladesh1/bangladesh1.rmd	cloze	nein	nein		null	keines	nein	Render-Test: Error in `post_predict()`: ! konnte Funktion "post_predict" nicht finden	
+bangladesh1	posts/bangladesh1/bangladesh1.rmd	cloze	nein	nein		computer	keines	nein	Render-Test: Error in `post_predict()`: ! konnte Funktion "post_predict" nicht finden	
 bangladesh2	posts/bangladesh2/bangladesh2.rmd	string	nein	nein		paper, todo	keines	ja		
 bath42	posts/bath42/bath42.qmd	num	nein	nein		quiz, probability, bayes, num, qm2, qm2-pruefung2023	keines	ja		
 baumdiagramm-genau-zwei-treffer-schoice	posts/baumdiagramm-genau-zwei-treffer-schoice/baumdiagramm-genau-zwei-treffer-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	ja		
@@ -153,12 +153,12 @@ dashboards	posts/dashboards/dashboards.rmd	schoice	nein	nein		paper, todo	keines
 datenstrukturgrad	posts_buggy/datenstrukturgrad/datenstrukturgrad.rmd	string	ja	ja	Fragment: Frage und Musterlösung passen nicht zur Aufgabenform (extype string, Lösung nur ein Beispiel, ohne Fachinhalt prüfbar)	paper, todo	010-rahmen.qmd	nein	buggy (Fragment)	
 datentypen_coercion	posts/datentypen_coercion/datentypen_coercion.rmd	schoice	nein	nein		R, schoice, quiz, paper	020-R.qmd	ja		
 datenvis-moderndive-1	posts/datenvis-moderndive-1/datenvis-moderndive-1.rmd	string	nein	nein		paper, todo	020-R.qmd	ja		
-datenvis-moderndive-barplot1	posts/datenvis-moderndive-barplot1/datenvis-moderndive-barplot1.rmd	string	nein	nein		null	040-verbildlichen.qmd	ja		
-datenvis-moderndive-boxplot1	posts/datenvis-moderndive-boxplot1/datenvis-moderndive-boxplot1.rmd	string	nein	nein		null	040-verbildlichen.qmd	ja		
-datenvis-moderndive-histogramm1	posts/datenvis-moderndive-histogramm1/datenvis-moderndive-histogramm1.rmd	string	nein	nein		null	040-verbildlichen.qmd	ja		
-datenvis-moderndive-scatterplot1	posts/datenvis-moderndive-scatterplot1/datenvis-moderndive-scatterplot1.rmd	string	nein	nein		null	040-verbildlichen.qmd	ja		
-datenvis-moderndive-scatterplot2	posts/datenvis-moderndive-scatterplot2/datenvis-moderndive-scatterplot2.rmd	string	nein	nein		null	040-verbildlichen.qmd	nein	Render-Test: Error: ! Objekt 'gapminder' nicht gefunden	
-dating01	posts/dating01/dating01.rmd	string	nein	nein		null	030-aufbereiten.qmd	ja		
+datenvis-moderndive-barplot1	posts/datenvis-moderndive-barplot1/datenvis-moderndive-barplot1.rmd	string	nein	nein		vis, ggquick, gapminder, string, computer	040-verbildlichen.qmd	ja		
+datenvis-moderndive-boxplot1	posts/datenvis-moderndive-boxplot1/datenvis-moderndive-boxplot1.rmd	string	nein	nein		vis, ggquick, gapminder, string, computer	040-verbildlichen.qmd	ja		
+datenvis-moderndive-histogramm1	posts/datenvis-moderndive-histogramm1/datenvis-moderndive-histogramm1.rmd	string	nein	nein		vis, ggquick, gapminder, string, computer	040-verbildlichen.qmd	ja		
+datenvis-moderndive-scatterplot1	posts/datenvis-moderndive-scatterplot1/datenvis-moderndive-scatterplot1.rmd	string	nein	nein		vis, ggquick, gapminder, log, string, computer	040-verbildlichen.qmd	ja		
+datenvis-moderndive-scatterplot2	posts/datenvis-moderndive-scatterplot2/datenvis-moderndive-scatterplot2.rmd	string	nein	nein		computer	040-verbildlichen.qmd	nein	Render-Test: Error: ! Objekt 'gapminder' nicht gefunden	
+dating01	posts/dating01/dating01.rmd	string	nein	nein		datawrangling, vis, count, string, computer	030-aufbereiten.qmd	ja		
 dbinom-vs-rbinom-schoice	posts/dbinom-vs-rbinom-schoice/dbinom-vs-rbinom-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 deduktion	posts/deduktion/deduktion.rmd	cloze	nein	nein		paper, todo	keines	ja		
 def-nullhyp	posts/def-nullhyp/index.qmd	schoice	nein	nein		inference, paper	keines	ja		
@@ -328,12 +328,12 @@ hintertuer	posts/hintertuer/hintertuer.qmd	string	nein	nein		causal, paper	keine
 hintertuer-definition-schoice	posts/hintertuer-definition-schoice/hintertuer-definition-schoice.rmd	schoice	nein	nein		kausalinferenz, paper, trivial	keines	ja		trivial
 histogramm-in-boxplot	posts/histogramm-in-boxplot/histogramm-in-boxplot.rmd	schoice	ja	nein		vis, 2023, schoice, paper	040-verbildlichen.qmd	ja		
 ho-schema1a	posts/ho-schema1a/ho-schema1a.rmd	schoice	nein	nein		paper, todo	keines	ja		
-hyp-women-01	posts/hyp-women-01/hyp-women-01.rmd	num	nein	nein		null	keines	ja		
-hyp-women-02	posts/hyp-women-02/hyp-women-02.rmd	schoice	nein	ja	R/exams, R-Code-Fehler (importiert): keine Optionen	null	keines	nein	buggy (R/exams-Check)	
-hyp-women-03	posts/hyp-women-03/hyp-women-03.rmd	num	nein	nein		null	keines	ja		
-hyp-women-04	posts/hyp-women-04/hyp-women-04.rmd	num	nein	nein		null	keines	ja		
-hyp-women-05	posts/hyp-women-05/hyp-women-05.rmd	num	nein	nein		null	keines	nein	Render-Test: Error in `summarise()`: ℹ In argument: `qs = quantile(value, probs = c(0.025, 0.975))`.	
-hyp-women-06	posts/hyp-women-06/hyp-women-06.rmd	num	nein	nein		null	keines	ja		
+hyp-women-01	posts/hyp-women-01/hyp-women-01.rmd	num	nein	nein		computer	keines	ja		
+hyp-women-02	posts/hyp-women-02/hyp-women-02.rmd	schoice	nein	ja	R/exams, R-Code-Fehler (importiert): keine Optionen	computer	keines	nein	buggy (R/exams-Check)	
+hyp-women-03	posts/hyp-women-03/hyp-women-03.rmd	num	nein	nein		computer	keines	ja		
+hyp-women-04	posts/hyp-women-04/hyp-women-04.rmd	num	nein	nein		computer	keines	ja		
+hyp-women-05	posts/hyp-women-05/hyp-women-05.rmd	num	nein	nein		computer	keines	nein	Render-Test: Error in `summarise()`: ℹ In argument: `qs = quantile(value, probs = c(0.025, 0.975))`.	
+hyp-women-06	posts/hyp-women-06/hyp-women-06.rmd	num	nein	nein		computer	keines	ja		
 implikation1	posts/implikation1/implikation1.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): kann Verbindung nicht öffnen	paper, todo	keines	nein	buggy (R/exams-Check)	
 implikation1-babynames	posts/implikation1-babynames/implikation1-babynames.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): es gibt kein Paket namens 'babynames'	paper, todo	keines	nein	buggy (R/exams-Check)	
 import-data	posts/import-data/index.qmd	string	nein	nein		mtcars, R, data	020-R.qmd	ja		
@@ -651,9 +651,9 @@ pfad	posts/pfad/pfad.rmd	string	nein	nein		R, datawrangling, qm1, qm2, string, d
 pfade_reproduzierbarkeit	posts/pfade_reproduzierbarkeit/pfade_reproduzierbarkeit.rmd	schoice	nein	nein		R, schoice, quiz, paper, trivial	020-R.qmd	ja		trivial
 pfeife	posts/pfeife/pfeife.rmd	schoice	nein	nein		paper, todo, trivial	030-aufbereiten.qmd	ja		trivial
 pi-vs-hdi-schiefe-schoice	posts/pi-vs-hdi-schiefe-schoice/pi-vs-hdi-schiefe-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
-pigs1	posts/pigs1/pigs1.rmd	string	nein	nein		null	keines	ja		
+pigs1	posts/pigs1/pigs1.rmd	string	nein	nein		computer	keines	ja		
 pigs2	posts/pigs2/pigs2.rmd	num	nein	nein		bayes, qm2, qm2-pruefung2023, regression, exam-22, computer	keines	ja		
-pigs3	posts/pigs3/pigs3.rmd	string	nein	nein		null	keines	nein	Render-Test: Error: ! Objekt 'data_url' nicht gefunden	
+pigs3	posts/pigs3/pigs3.rmd	string	nein	nein		computer	keines	nein	Render-Test: Error: ! Objekt 'data_url' nicht gefunden	
 pipe_vorteil	posts/pipe_vorteil/pipe_vorteil.rmd	schoice	nein	nein		datawrangling, schoice, quiz, paper	030-aufbereiten.qmd	ja		
 plot_wahl	posts/plot_wahl/plot_wahl.rmd	schoice	nein	nein		vis, schoice, quiz, paper	040-verbildlichen.qmd	ja		
 popper-falsifikation-schoice	posts/popper-falsifikation-schoice/popper-falsifikation-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	keines	ja		trivial
@@ -671,18 +671,18 @@ post-verteilung-vollstaendig-zusammenfassen-schoice	posts/post-verteilung-vollst
 post-wskt-achsenabschnitt-schoice	posts/post-wskt-achsenabschnitt-schoice/post-wskt-achsenabschnitt-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 post-wskt-intervall-schoice	posts/post-wskt-intervall-schoice/post-wskt-intervall-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 post-wskt-kleiner-schoice	posts/post-wskt-kleiner-schoice/post-wskt-kleiner-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
-post1	posts_buggy/post1/post1.rmd	schoice	nein	ja	Ordner posts_buggy	null	040-verbildlichen.qmd	nein	buggy (Ordner posts_buggy)	
-post2	posts/post2/post2.rmd	cloze	ja	nein		null	keines	nein	Render-Test: Error: ! Objekt 'wrong_answers' nicht gefunden	
+post1	posts_buggy/post1/post1.rmd	schoice	nein	ja	Ordner posts_buggy	computer	040-verbildlichen.qmd	nein	buggy (Ordner posts_buggy)	
+post2	posts/post2/post2.rmd	cloze	ja	nein		todo, dyn, computer	keines	nein	Render-Test: Error: ! Objekt 'wrong_answers' nicht gefunden	
 post2-breite-postint	posts/post2-breite-postint/post2-breite-postint.rmd	num	ja	nein		bayes, dyn, regression, computer	keines	ja		
 post2-glm	posts/post2-glm/post2-glm.rmd	cloze	ja	nein		qm2	keines	nein	Render-Test: Fehler beim Rendern	
 post2-md-post	posts/post2-md-post/post2-md-post.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'chains' nicht gefunden	bayes, regression, computer	keines	nein	buggy (R/exams-Check)	
 post2-r2	posts/post2-r2/post2-r2.rmd	num	nein	nein		null	keines	nein	Render-Test: teachertools::teaching_df() findet teaching_data nicht (Daten per Netz)	
 post2-rope	posts/post2-rope/post2-rope.rmd	num	nein	nein		null	keines	ja		
-post3	posts/post3/post3.rmd	cloze	nein	nein		null	keines	ja		
-post3a	posts/post3a/post3a.rmd	num	ja	nein		null	keines	ja		
-post3b	posts/post3b/post3b.rmd	schoice	ja	nein		null	keines	ja		
+post3	posts/post3/post3.rmd	cloze	nein	nein		computer	keines	ja		
+post3a	posts/post3a/post3a.rmd	num	ja	nein		todo, dyn, computer	keines	ja		
+post3b	posts/post3b/post3b.rmd	schoice	ja	nein		todo, dyn, computer	keines	ja		
 post3c	posts/post3c/post3c.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'question_chosen' nicht gefunden	qm2, computer	keines	nein	buggy (R/exams-Check)	
-post4	posts/post4/post4.rmd	cloze	nein	nein		null	keines	nein	Render-Test: Error in `post_interval()`: ! konnte Funktion "post_interval" nicht finden	
+post4	posts/post4/post4.rmd	cloze	nein	nein		computer	keines	nein	Render-Test: Error in `post_interval()`: ! konnte Funktion "post_interval" nicht finden	
 post5	posts/post5/post5.rmd	num	nein	nein		null	keines	ja		
 post5a	posts/post5a/post5a.rmd	num	ja	nein		qm2, computer	keines	nein	Render-Test: Objekt 'd_path' nicht gefunden (Zeile 92)	
 posterior_interval	posts/posterior_interval/posterior_interval.rmd	schoice	nein	nein		bayes, regression, post, quiz, paper	keines	ja		
@@ -700,11 +700,11 @@ ppv-vs-post-parameterwerte-schoice	posts/ppv-vs-post-parameterwerte-schoice/ppv-
 ppv01-kung	posts/ppv01-kung/ppv01-kung.rmd	string	nein	nein		probability, bayes, ppv, computer	keines	nein	Render-Test: Error: ! Objekt 'm1' nicht gefunden	
 ppv02-kung	posts/ppv02-kung/ppv02-kung.rmd	string	nein	nein		probability, bayes, ppv, computer	keines	nein	Render-Test: Error: ! Objekt 'm1' nicht gefunden	
 ppv1	posts/ppv1/ppv1.rmd	cloze	ja	nein		null	keines	nein	Render-Test: Fehler beim Rendern	
-ppv1a	posts/ppv1a/ppv1a.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'd_path' nicht gefunden	null	keines	nein	buggy (R/exams-Check)	
+ppv1a	posts/ppv1a/ppv1a.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'd_path' nicht gefunden	todo, dyn, computer	keines	nein	buggy (R/exams-Check)	
 ppv1a-mtcars	posts/ppv1a-mtcars/ppv1a-mtcars.rmd	schoice	nein	nein		bayes, regression, exam-22, mtcars, quiz	keines	ja		
-ppv1c	posts/ppv1c/ppv1c.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'd_path' nicht gefunden	null	keines	nein	buggy (R/exams-Check)	
+ppv1c	posts/ppv1c/ppv1c.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'd_path' nicht gefunden	todo, dyn, computer	keines	nein	buggy (R/exams-Check)	
 ppv2	posts/ppv2/ppv2.rmd	num	ja	nein		null	keines	nein	Render-Test: Fehler beim Rendern	
-ppv2a	posts/ppv2a/ppv2a.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'd_path' nicht gefunden	null	keines	nein	buggy (R/exams-Check)	
+ppv2a	posts/ppv2a/ppv2a.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'd_path' nicht gefunden	todo, dyn, computer	keines	nein	buggy (R/exams-Check)	
 ppv3a-num	posts/ppv3a-num/ppv3a-num.rmd	num	ja	nein		qm2, bayes, ppv, inference, prediction	keines	ja		
 ppv3a-schoice	posts/ppv3a-schoice/ppv3a-schoice.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): Objekt 'preds' nicht gefunden	bayes, ppv, inference, prediction	keines	nein	buggy (R/exams-Check)	
 praedikatenlogik1	posts/praedikatenlogik1/praedikatenlogik1.rmd	string	ja	nein		paper, todo	keines	ja		
