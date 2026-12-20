@@ -32,7 +32,7 @@ knitr::opts_chunk$set(fig.pos = 'H',
 Question
 ========
 
-```{r results = "hide"}
+```{r results = "hide", echo = FALSE}
 profs_names <- c("Wörzig", "Süß", "Salzig", "Bitter")
 profs <- c(0:3)
 names(profs) <- profs_names
