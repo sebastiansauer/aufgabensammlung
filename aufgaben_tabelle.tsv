@@ -1215,3 +1215,12 @@ balkendiagramm-verteilung	posts/balkendiagramm-verteilung/balkendiagramm-verteil
 exponentialverteilung-mittelwert-schoice	posts/exponentialverteilung-mittelwert-schoice/exponentialverteilung-mittelwert-schoice.rmd	schoice	nein	nein		verteilungen, paper	keines	ja		
 maechtigkeit-anzahl-kopf-schoice	posts/maechtigkeit-anzahl-kopf-schoice/maechtigkeit-anzahl-kopf-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	ja		
 breite-priori-logit-skala-schoice	posts/breite-priori-logit-skala-schoice/breite-priori-logit-skala-schoice.rmd	schoice	nein	nein		regression, bayes, paper	keines	ja		
+allgemeines-vs-verallgemeinertes-lm-schoice	posts/allgemeines-vs-verallgemeinertes-lm-schoice/allgemeines-vs-verallgemeinertes-lm-schoice.rmd	schoice	nein	nein		regression, paper	keines	ja		
+glm-linkfunktion-aufgabe-schoice	posts/glm-linkfunktion-aufgabe-schoice/glm-linkfunktion-aufgabe-schoice.rmd	schoice	nein	nein		regression, paper	keines	ja		
+logist-regr-anzahl-parameter-schoice	posts/logist-regr-anzahl-parameter-schoice/logist-regr-anzahl-parameter-schoice.rmd	schoice	nein	nein		regression, paper	keines	ja		
+logit-grenzwert-berechnen-schoice	posts/logit-grenzwert-berechnen-schoice/logit-grenzwert-berechnen-schoice.rmd	schoice	nein	nein		regression, paper	keines	ja		
+logit-in-wahrscheinlichkeit-schoice	posts/logit-in-wahrscheinlichkeit-schoice/logit-in-wahrscheinlichkeit-schoice.rmd	schoice	nein	nein		regression	keines	ja		
+odds-logit-umrechnen-schoice	posts/odds-logit-umrechnen-schoice/odds-logit-umrechnen-schoice.rmd	schoice	nein	nein		regression	keines	ja		
+odds-ratio-interpretation-schoice	posts/odds-ratio-interpretation-schoice/odds-ratio-interpretation-schoice.rmd	schoice	nein	nein		regression, paper	keines	ja		
+odds-verdoppeln-wahrscheinlichkeit-schoice	posts/odds-verdoppeln-wahrscheinlichkeit-schoice/odds-verdoppeln-wahrscheinlichkeit-schoice.rmd	schoice	nein	nein		regression, paper	keines	ja		
+trefferquote-nullmodell-schoice	posts/trefferquote-nullmodell-schoice/trefferquote-nullmodell-schoice.rmd	schoice	nein	nein		regression, paper	keines	ja		

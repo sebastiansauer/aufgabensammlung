@@ -21,7 +21,7 @@ Answerlist
 
 Solution
 ========
-Das Kapitel stellt die Interpretation als "Falsch 😈" vs. "Richtig 👼" gegenüber: Falsch wäre zu sagen, der Unterschied zwischen `vs=0` und `vs=1` betrage generell $-0.11$. Richtig ist: Dieser Unterschied gilt nur *für den Fall* `hp=0` -- bei einem Interaktionsmodell mit unzentrierten Prädiktoren bezieht sich der Haupteffekt-Koeffizient einer Variablen immer auf den Zustand, in dem die andere (interagierende) Variable gleich Null ist. Richtig ist also die Option, nach der der Unterschied von ca. $-0.11$ nur für `hp=0` gilt.
+Das Kapitel stellt die Interpretation als "Falsch 😈" vs. "Richtig 👼" gegenüber: Falsch wäre zu sagen, der Unterschied zwischen `vs=0` und `vs=1` betrage generell $-0.11$. Richtig ist: Dieser Unterschied gilt nur *für den Fall* `hp=0` -- bei einem Interaktionsmodell mit unzentrierten Prädiktoren bezieht sich der Haupteffekt-Koeffizient einer Variablen immer auf den Zustand, in dem die andere (interagierende) Variable gleich null ist. Richtig ist also die Option, nach der der Unterschied von ca. $-0.11$ nur für `hp=0` gilt.
 
 Warum die Distraktoren falsch sind:
 
