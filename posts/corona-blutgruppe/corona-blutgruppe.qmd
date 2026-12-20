@@ -49,6 +49,7 @@ Hinweise:
 
 - Geben Sie nur ein einziges Wort ein.
 - Verwenden Sie nur Kleinbuchstaben.
+- Schreiben Sie Umlaute aus (ä als ae, ö als oe, ü als ue).
 
 
 
@@ -57,11 +58,11 @@ Solution
 
 
 ```{r echo = FALSE}
-sol <- "unabhängig"
+sol <- "unabhaengig"
 ```
 
 
-Die Lösung lautet: `r sol`. 
+Die Lösung lautet: `r sol` (unabhängig). 
 
 $S$ und $A$ sind unabhängig: 
 Offenbar ist die Wahrscheinlichkeit eines schweren Verlaufs gleich groß unabhängig davon, 
