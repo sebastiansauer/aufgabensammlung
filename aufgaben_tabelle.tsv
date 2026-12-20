@@ -664,6 +664,7 @@ post-bei-uniformer-priori-schoice	posts/post-bei-uniformer-priori-schoice/post-b
 post-effekt-1sd	posts/post-effekt-1sd/post-effekt-1sd.rmd	num	ja	nein		bayes, regression, dyn, prediction	keines	nein	Render-Test: teachertools::teaching_df() findet teaching_data nicht (Daten per Netz)	
 post-frage-p-vs-q-schoice	posts/post-frage-p-vs-q-schoice/post-frage-p-vs-q-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 post-groesse	posts/post-groesse/post-groesse.qmd	string	nein	nein		bayes, qm2, post	keines	ja		
+post-proportional-priori-schoice	posts/post-proportional-priori-schoice/post-proportional-priori-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 post-stichprobe-anteil-ablesen-schoice	posts/post-stichprobe-anteil-ablesen-schoice/post-stichprobe-anteil-ablesen-schoice.rmd	schoice	ja	nein		bayes, probability, paper	keines	ja		
 post-stichprobe-aussagen-pruefen-schoice	posts/post-stichprobe-aussagen-pruefen-schoice/post-stichprobe-aussagen-pruefen-schoice.rmd	schoice	ja	nein		bayes, probability, paper	keines	ja		
 post-stichprobe-luecke-schoice	posts/post-stichprobe-luecke-schoice/post-stichprobe-luecke-schoice.rmd	schoice	nein	nein		bayes, R, paper	keines	ja		
