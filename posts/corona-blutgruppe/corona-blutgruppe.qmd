@@ -43,7 +43,12 @@ Sei $Pr(S|A) = 0.01$ und sei $Pr(S|A^C) = 0.01$.
 
 Was kann man auf dieser Basis zur Abhängigkeit der Ereignisse $S$ und $A$ sagen?
 
-Geben Sie ein *Adjektiv* an, dass diesen Sachverhalt kennzeichnet!
+Geben Sie ein *Adjektiv* an, das diesen Sachverhalt kennzeichnet!
+
+Hinweise:
+
+- Geben Sie nur ein einziges Wort ein.
+- Verwenden Sie nur Kleinbuchstaben.
 
 
 

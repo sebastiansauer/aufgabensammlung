@@ -45,7 +45,7 @@ av-uv.de	posts/av-uv.de/av-uv.de.rmd	schoice	ja	nein		basics, design, paper	010-
 balken_normierung	posts/balken_normierung/balken_normierung.rmd	schoice	nein	nein		vis, schoice, quiz, paper, trivial	040-verbildlichen.qmd	ja		trivial
 bangladesh1	posts/bangladesh1/bangladesh1.rmd	cloze	nein	nein		computer	keines	nein	Render-Test: Error in `post_predict()`: ! konnte Funktion "post_predict" nicht finden	
 bangladesh2	posts/bangladesh2/bangladesh2.rmd	string	nein	nein		paper, todo	keines	ja		
-bath42	posts/bath42/bath42.qmd	num	nein	nein		quiz, probability, bayes, num, qm2, qm2-pruefung2023	keines	ja		
+bath42	posts/bath42/bath42.qmd	num	nein	nein		quiz, probability, bayes, num, qm2, qm2-pruefung2023, paper	keines	ja		
 baumdiagramm-genau-zwei-treffer-schoice	posts/baumdiagramm-genau-zwei-treffer-schoice/baumdiagramm-genau-zwei-treffer-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	ja		
 bayes-begriffe-apriori-likelihood-post-schoice	posts/bayes-begriffe-apriori-likelihood-post-schoice/bayes-begriffe-apriori-likelihood-post-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
 bayes-post-aussagen-schoice	posts/bayes-post-aussagen-schoice/bayes-post-aussagen-schoice.rmd	schoice	nein	nein		bayes, paper	keines	ja		
@@ -1214,3 +1214,4 @@ cles_paare_zaehlen	posts/cles_paare_zaehlen/cles_paare_zaehlen.rmd	schoice	nein	
 balkendiagramm-verteilung	posts/balkendiagramm-verteilung/balkendiagramm-verteilung.rmd	string	nein	nein		vis, eda, ggplot, string, computer	040-verbildlichen.qmd	ja		
 exponentialverteilung-mittelwert-schoice	posts/exponentialverteilung-mittelwert-schoice/exponentialverteilung-mittelwert-schoice.rmd	schoice	nein	nein		verteilungen, paper	keines	ja		
 maechtigkeit-anzahl-kopf-schoice	posts/maechtigkeit-anzahl-kopf-schoice/maechtigkeit-anzahl-kopf-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	ja		
+breite-priori-logit-skala-schoice	posts/breite-priori-logit-skala-schoice/breite-priori-logit-skala-schoice.rmd	schoice	nein	nein		regression, bayes, paper	keines	ja		

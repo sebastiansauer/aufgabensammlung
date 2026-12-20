@@ -1,0 +1,59 @@
+# Übungsklausur Start:Bayes! (../start-bayes), 2026 – eher schwierig
+#
+# Stoff: Kapitel 0200 (Zielarten) bis 1070 (logistische Regression),
+# ohne Kausalität (Kapitel 1150/1180, Confounder, Collider, DAG, Adjustierung).
+# 25 Aufgaben: 19 schoice, 4 num, 2 string (kurze, eindeutige Antwort).
+# Hilfsmittel: Papier und Taschenrechner, kein R; R-Ausgaben in den Aufgaben
+# muss man nur lesen.
+# Auswahl: Transfer statt Wiedererkennen, dazu mehrere Rechenschritte oder
+# starke Distraktoren. Keine Aufgabe ist trivial oder buggy, und keine stammt
+# aus probeklausur-start-bayes-2025.txt oder probeklausur-start-bayes-2026.txt.
+# Gedacht für exams2forms im Buch (noch nicht eingebunden). Für exams2nops
+# (klausur_pdf.R) taugt die Liste wegen num/string nicht.
+# Reihenfolge: nach Kapiteln des Buchs; das Kapitel ergibt sich daraus,
+# wo das Buch die Aufgabe verlinkt.
+
+# 0200-zielarten, 0250-inferenz
+posts/regr-spezialfaelle-schoice/regr-spezialfaelle-schoice.rmd
+posts/pwert2/index.qmd
+
+# 0300-Wskt, 0350-wskt2
+posts/laplace-vs-frequentistisch-schoice/laplace-vs-frequentistisch-schoice.rmd
+posts/gem-wskt3/gem-wskt3.qmd  # num
+posts/corona-blutgruppe/corona-blutgruppe.qmd  # string
+
+# 0400-Verteilungen
+posts/alphafehler-inflation2/alphafehler-inflation2.qmd  # num
+posts/binomialverteilung-serverfarm-schoice/binomialverteilung-serverfarm-schoice.rmd
+
+# 0500-Globusversuch
+posts/bayes-post-aussagen-schoice/bayes-post-aussagen-schoice.rmd
+posts/post-bei-uniformer-priori-schoice/post-bei-uniformer-priori-schoice.rmd
+posts/bayesbox-post-berechnung-schoice/bayesbox-post-berechnung-schoice.rmd
+posts/bath42/bath42.qmd  # num
+
+# 0600-Post
+posts/lageparameter-schiefe-post-schoice/lageparameter-schiefe-post-schoice.rmd
+posts/bayesbox-zeilenzahl-schoice/bayesbox-zeilenzahl-schoice.rmd
+
+# 0800-gauss
+posts/exp-prior-95quantil-schoice/exp-prior-95quantil-schoice.rmd
+posts/rstanarm-standard-prior-rechnung-schoice/rstanarm-standard-prior-rechnung-schoice.rmd
+
+# 0900-lineare-modelle
+posts/bed-post-wskt1/bed-post-wskt1.rmd
+posts/likelihood2/likelihood2.rmd
+posts/bayesmod-bestimmen01/bayesmod-bestimmen01.rmd  # string
+
+# 1000-metrische-AV
+posts/vorhersage-interaktion-berechnen-schoice/vorhersage-interaktion-berechnen-schoice.rmd
+posts/vollstandardisiertes-modell-interpretation-schoice/vollstandardisiertes-modell-interpretation-schoice.rmd
+posts/interaktionseffekt1/interaktionseffekt1.rmd
+posts/regression6/regression6.rmd
+
+# 1050-Schaetzen-Testen
+posts/r2_logik/r2_logik.rmd
+
+# 1070-logistische-regression
+posts/odds1/odds1.rmd  # num
+posts/breite-priori-logit-skala-schoice/breite-priori-logit-skala-schoice.rmd  # aus start-bayes/exr importiert

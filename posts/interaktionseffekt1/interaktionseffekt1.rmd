@@ -208,7 +208,7 @@ d_five_options_with_sim_data %>%
 
 
 
-Wählen Sie das Diagramm, in dem *kein* Interaktionseffekt (in der Population) vorhanden ist (bzw. wählen Sie das Diagramm, dass dies am ehesten darstellt).
+Wählen Sie das Diagramm, in dem *kein* Interaktionseffekt (in der Population) vorhanden ist (bzw. wählen Sie das Diagramm, das dies am ehesten darstellt).
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}

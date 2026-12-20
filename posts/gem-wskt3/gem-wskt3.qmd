@@ -72,7 +72,7 @@ Question
 ========
 
 Ein renommiertes Unternehmen sucht ei Kandidati (m/w/d) für eine (hoch dotierte) Führungsposition. Das könnten Sie sein.
-Ein Managementberatungsunternehmung führt ein Assessmentcenter durch,
+Eine Managementberatungsunternehmung führt ein Assessmentcenter durch,
 welches pro Kandidati eine positive bzw. negative Empfehlung ergibt.
 Aus früheren Erfahrungen heraus wissen die Berater, 
 dass die tatsächlich geeigneten Kandidaten (Ereignis $E$ wie *eligible*) mit $`r per * 100`\%$ eine positive Empfehlung für die Stelle ausgesprochen bekommen (Ereignis $R$ wie *recommendation*).
