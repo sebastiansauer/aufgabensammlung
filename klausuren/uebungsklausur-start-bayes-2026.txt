@@ -10,12 +10,16 @@
 # aus probeklausur-start-bayes-2025.txt oder probeklausur-start-bayes-2026.txt.
 # Gedacht für exams2forms im Buch (noch nicht eingebunden). Für exams2nops
 # (klausur_pdf.R) taugt die Liste wegen num/string nicht.
+# Abdeckung: mindestens eine Aufgabe zu jedem {.zentral}-Abschnitt, soweit es
+# dafür eine passende, nicht triviale Aufgabe gibt; kein Stoff aus Vertiefungen.
 # Reihenfolge: nach Kapiteln des Buchs; das Kapitel ergibt sich daraus,
 # wo das Buch die Aufgabe verlinkt.
 
 # 0200-zielarten, 0250-inferenz
 posts/regr-spezialfaelle-schoice/regr-spezialfaelle-schoice.rmd
+posts/zielart-vorhersagen-punkt-bereich-schoice/zielart-vorhersagen-punkt-bereich-schoice.rmd
 posts/pwert2/index.qmd
+posts/ki-interpretation-bayes-freq-schoice/ki-interpretation-bayes-freq-schoice.rmd
 
 # 0300-Wskt, 0350-wskt2
 posts/laplace-vs-frequentistisch-schoice/laplace-vs-frequentistisch-schoice.rmd
@@ -32,28 +36,24 @@ posts/post-bei-uniformer-priori-schoice/post-bei-uniformer-priori-schoice.rmd
 posts/bayesbox-post-berechnung-schoice/bayesbox-post-berechnung-schoice.rmd
 posts/bath42/bath42.qmd  # num
 
-# 0600-Post
-posts/lageparameter-schiefe-post-schoice/lageparameter-schiefe-post-schoice.rmd
-posts/bayesbox-zeilenzahl-schoice/bayesbox-zeilenzahl-schoice.rmd
-
 # 0800-gauss
 posts/exp-prior-95quantil-schoice/exp-prior-95quantil-schoice.rmd
-posts/rstanarm-standard-prior-rechnung-schoice/rstanarm-standard-prior-rechnung-schoice.rmd
 
 # 0900-lineare-modelle
 posts/bed-post-wskt1/bed-post-wskt1.rmd
-posts/likelihood2/likelihood2.rmd
 posts/bayesmod-bestimmen01/bayesmod-bestimmen01.rmd  # string
+posts/pd-anteil-post-stichproben-schoice/pd-anteil-post-stichproben-schoice.rmd
 
 # 1000-metrische-AV
+posts/regr-yb-interpretation-schoice/regr-yb-interpretation-schoice.rmd
 posts/vorhersage-interaktion-berechnen-schoice/vorhersage-interaktion-berechnen-schoice.rmd
-posts/vollstandardisiertes-modell-interpretation-schoice/vollstandardisiertes-modell-interpretation-schoice.rmd
 posts/interaktionseffekt1/interaktionseffekt1.rmd
-posts/regression6/regression6.rmd
 
 # 1050-Schaetzen-Testen
+posts/robo-professor-rope-schoice/robo-professor-rope-schoice.rmd
 posts/r2_logik/r2_logik.rmd
 
 # 1070-logistische-regression
 posts/odds1/odds1.rmd  # num
+posts/odds-verdoppeln-wahrscheinlichkeit-schoice/odds-verdoppeln-wahrscheinlichkeit-schoice.rmd
 posts/breite-priori-logit-skala-schoice/breite-priori-logit-skala-schoice.rmd  # aus start-bayes/exr importiert
