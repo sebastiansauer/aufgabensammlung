@@ -78,10 +78,13 @@ if (apply) {
   quiz_skript <- file.path(blog, "scripts", "make-quiz-posts.R")
   if (file.exists(quiz_skript)) {
     message("Quiz-Posts in datenwerk neu erzeugen ...")
-    status <- withr::with_dir(blog, system2("Rscript", "scripts/make-quiz-posts.R"))
+    # --no-init-file: ohne das renv-.Rprofile des Blogs. Das Skript schreibt nur
+    # Wrapper-Dateien; renv/settings.json kann eine Bibliothek eines anderen
+    # Rechners nennen, an der renv beim Start scheitert.
+    status <- withr::with_dir(blog, system2("Rscript", c("--no-init-file", "scripts/make-quiz-posts.R")))
     if (status != 0) warning("make-quiz-posts.R fehlgeschlagen (Status ", status, ")")
   } else {
-    message("Hinweis: ", quiz_skript, " fehlt (anderer Branch in 07?), Quiz-Posts nicht erzeugt.")
+    message("Hinweis: ", quiz_skript, " fehlt (anderer Branch im Blog?), Quiz-Posts nicht erzeugt.")
   }
 }
 
