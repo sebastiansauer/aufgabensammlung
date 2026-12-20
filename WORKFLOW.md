@@ -1,14 +1,14 @@
 # Workflow: Aufgaben schreiben, pflegen, synchronisieren, rendern
 
 Aufgaben werden **nur in diesem Repo** (`06_aufgabensammlung`) geschrieben und gepflegt.
-`07_datenwerk/posts/` wird daraus erzeugt; Änderungen dort werden beim nächsten Sync überschrieben.
+`datenwerk/posts/` wird daraus erzeugt; Änderungen dort werden beim nächsten Sync überschrieben.
 
 ## Überblick
 
 | Repo | Rolle | Hier arbeitest du |
 |---|---|---|
 | `06_aufgabensammlung` | Master der Aufgaben und der Liste (`aufgaben_tabelle.tsv`) | ja |
-| `07_datenwerk` | Blog; `posts/` wird erzeugt | nein, nur rendern, committen, pushen |
+| `datenwerk` | Blog; `posts/` wird erzeugt | nein, nur rendern, committen, pushen |
 | `02_statistik1-aufgabensammlung` | Buch; bindet dieses Repo als Submodul `exrs` ein | nein, nur Referenz nachziehen |
 
 ## 1. Neue Aufgabe schreiben (in 06)
@@ -37,13 +37,13 @@ Rscript sync_datenwerk.R            # Trockenlauf: zeigt nur die Änderungen
 Rscript sync_datenwerk.R --apply    # führt aus
 ```
 
-Das Skript kopiert die freigegebenen Ordner 1:1 nach `07_datenwerk/posts/`
+Das Skript kopiert die freigegebenen Ordner 1:1 nach `datenwerk/posts/`
 (ohne `_cache` und `_files`) und entfernt dort alles, was nicht mehr freigegeben ist.
 
 ## 4. Rendern (in 07)
 
 ```bash
-cd ~/Dokumente/github/07_datenwerk
+cd ~/Dokumente/github/datenwerk
 quarto render posts/<slug>/<datei> --to html   # eine Aufgabe, zum Testen
 quarto render                                  # ganzes Projekt, dauert lange
 ```
@@ -68,7 +68,7 @@ Die GitHub-Action (CI) ist abgeschaltet: Sie würde alles von Grund auf mit `ren
 und ist damit nicht verlässlich.
 
 ```bash
-cd ~/Dokumente/github/07_datenwerk
+cd ~/Dokumente/github/datenwerk
 quarto render                                      # alles; Fehler prüfen, Exit-Code muss 0 sein
 quarto publish gh-pages --no-render --no-prompt    # veröffentlicht das vorhandene docs/
 ```

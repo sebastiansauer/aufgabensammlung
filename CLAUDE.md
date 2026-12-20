@@ -6,18 +6,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A collection of statistics/data-science exercises (in German) for students. Each exercise lives in its own subfolder under `posts/`, with one `.qmd` or `.rmd` file per exercise.
 
-This repo is the **master collection** of all exercises. The blog [datenwerk](https://sebastiansauer.github.io/datenwerk/) lives in the separate repo `../07_datenwerk` (github: sebastiansauer/datenwerk); its `posts/` folder is **generated** from this repo by `sync_datenwerk.R` and must not be edited by hand. Edit exercises only here. The folder `../02_statistik1-aufgabensammlung/exrs` is a git submodule pointing to this same repository.
+This repo is the **master collection** of all exercises. The blog [datenwerk](https://sebastiansauer.github.io/datenwerk/) lives in the separate repo `../datenwerk` (github: sebastiansauer/datenwerk); its `posts/` folder is **generated** from this repo by `sync_datenwerk.R` and must not be edited by hand. Edit exercises only here. The folder `../02_statistik1-aufgabensammlung/exrs` is a git submodule pointing to this same repository.
 
 ### Syncing to the blog
 
 ```bash
 Rscript sync_datenwerk.R           # dry run: shows what would change
-Rscript sync_datenwerk.R --apply   # copies released exercises to ../07_datenwerk/posts
+Rscript sync_datenwerk.R --apply   # copies released exercises to ../datenwerk/posts
 ```
 
-The script copies every `posts/<slug>/` folder 1:1 (no reformatting, without `*_cache` and `*_files`) unless `aufgaben_tabelle.tsv` marks it with `blog = nein`, and removes from `07_datenwerk/posts` every folder that is not released. Folders without a table row count as released (the script warns). After syncing, commit in `07_datenwerk` separately; nothing is pushed automatically.
+The script copies every `posts/<slug>/` folder 1:1 (no reformatting, without `*_cache` and `*_files`) unless `aufgaben_tabelle.tsv` marks it with `blog = nein`, and removes from `datenwerk/posts` every folder that is not released. Folders without a table row count as released (the script warns). After syncing, commit in `datenwerk` separately; nothing is pushed automatically.
 
-In the blog every exams2forms post keeps the exercise as `_<name>.<ext>` next to a generated wrapper `<name>.qmd`. The sync leaves both alone in rsync and instead compares the exercise here with `_<name>.<ext>` there, copying it only when the content differs (output line `>f quiz-aufgabe ...`). So dry run and `--apply` list only real changes. With `--apply` the script then runs `../07_datenwerk/scripts/make-quiz-posts.R` (if present), which turns new posts into quiz posts and rewrites the wrapper (stand hash) of changed exercises.
+In the blog every exams2forms post keeps the exercise as `_<name>.<ext>` next to a generated wrapper `<name>.qmd`. The sync leaves both alone in rsync and instead compares the exercise here with `_<name>.<ext>` there, copying it only when the content differs (output line `>f quiz-aufgabe ...`). So dry run and `--apply` list only real changes. With `--apply` the script then runs `../datenwerk/scripts/make-quiz-posts.R` (if present), which turns new posts into quiz posts and rewrites the wrapper (stand hash) of changed exercises.
 
 ### Syncing to the book start-bayes
 
@@ -109,7 +109,7 @@ The `exsolution` binary string corresponds 1:1 to the order of options in the An
 
 - `posts/` — one subfolder per exercise, named by exercise slug; contains the `.qmd` or `.rmd` file (sometimes also an `index.qmd`)
 - `posts_buggy/` — 12 exercises with known issues, kept separate
-- `sync_datenwerk.R` — syncs the released exercises into `../07_datenwerk/posts` (see above)
+- `sync_datenwerk.R` — syncs the released exercises into `../datenwerk/posts` (see above)
 - `liste_aufgaben_datenwerk.txt` — flat list of exercise file paths
 - `liste_schoice_aufgaben.txt`, `liste_mchoice_aufgaben.txt` — exercises by `extype`
 - `pruefung_schoice.tsv` — R/exams check report for the schoice exercises
