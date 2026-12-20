@@ -19,7 +19,7 @@ The script copies every `posts/<slug>/` folder 1:1 (no reformatting, without `*_
 
 In the blog every exams2forms post keeps the exercise as `_<name>.<ext>` next to a generated wrapper `<name>.qmd`. The sync leaves both alone in rsync and instead compares the exercise here with `_<name>.<ext>` there, copying it only when the content differs (output line `>f quiz-aufgabe ...`). So dry run and `--apply` list only real changes. With `--apply` the script then runs `../datenwerk/scripts/make-quiz-posts.R` (if present), which turns new posts into quiz posts and rewrites the wrapper (stand hash) of changed exercises.
 
-### Syncing to the book start-bayes
+### Syncing to the book start-bayes (`../04_start-bayes`)
 
 ```bash
 Rscript sync_start_bayes.R          # dry run: lists changed exr files
