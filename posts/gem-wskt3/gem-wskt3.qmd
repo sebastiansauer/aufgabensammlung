@@ -90,7 +90,7 @@ $`r lab_sample`$!
 - $\cap$ meint das logische "Und".
 - Geben Sie Wahrscheinlichkeiten nicht als Prozentzahlen, sondern als Anteile an.
 - Runden Sie auf zwei Dezimalstellen.
-- Achten Sie darauf, das richtige Dezimaltrennzeichen Ihres Systems zu verwenden.
+- Verwenden Sie den Dezimalpunkt (nicht das Komma), z. B. `0.42`.
 
 
 

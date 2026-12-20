@@ -66,7 +66,7 @@ Hinweise:
 Solution
 ========
 
-Da wir apriori indifferent sind, gilt $Pr(\text{Erde}) = Pr(\text{Bath42}) = 0{,}5$; die Priori-Werte kürzen sich in Bayes' Theorem heraus.
+Da wir apriori indifferent sind, gilt $Pr(\text{Erde}) = Pr(\text{Bath42}) = 0.5$; die Priori-Werte kürzen sich in Bayes' Theorem heraus.
 
 Die Likelihoods (Binomialverteilung mit $n = `r n`$, $k = `r k`$):
 
@@ -78,7 +78,7 @@ Der Binomialkoeffizient $\binom{`r n`}{`r k`} = `r choose(n, k)`$ ist in beiden 
 
 $$Pr(\text{Bath42} \mid D) = \frac{L(\text{Bath42})}{L(\text{Erde}) + L(\text{Bath42})} \approx \frac{`r round(lik_bath42, 4)`}{`r round(lik_erde, 4)` + `r round(lik_bath42, 4)`} \approx `r sol`$$
 
-Die Behauptung ist also falsch: Die Daten sprechen eher für die Erde. Bei einem Wasseranteil von 0,9 sind drei Nicht-Treffer in neun Versuchen recht unwahrscheinlich.
+Die Behauptung ist also falsch: Die Daten sprechen eher für die Erde. Bei einem Wasseranteil von 0.9 sind drei Nicht-Treffer in neun Versuchen recht unwahrscheinlich.
 
 Die Lösung lautet `r sol`.
 

@@ -81,7 +81,7 @@ k &\approx `r loesung`
 \end{aligned}
 $$
 
-Mit dem Taschenrechner: $k = \frac{\ln(.99)}{\ln(.9999)} \approx 100{,}5$; da $k$ höchstens so groß sein darf, wird abgerundet.
+Mit dem Taschenrechner: $k = \frac{\ln(.99)}{\ln(.9999)} \approx 100.5$; da $k$ höchstens so groß sein darf, wird abgerundet.
 
 Die Lösung lautet also `r loesung`.
 

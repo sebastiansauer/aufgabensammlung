@@ -23,6 +23,10 @@ In the blog every exams2forms post keeps the exercise as `_<name>.<ext>` next to
 
 Every exercise starts with a YAML header holding at least `title` and `categories`. `categories: null` marks an exercise whose categories still have to be added; if such an exercise also gets `paper`, the marker becomes the category `todo`. The category `paper` means the exercise can be solved with pen and paper only (no R, no calculator, no internet). The category `trivial` marks an exercise that is too easy: solvable without thinking because the answer is in the text, follows from everyday logic, or the correct option gives itself away by length or wording (see `zu_einfache_aufgaben.md`).
 
+## Number format
+
+Decimals use the **decimal point** everywhere, in prose and in math (`0.5`, `$0.5$`, `99.5 %`), never the decimal comma (`0,5`, `0{,}5`); this matches the book `../start-bayes`, R output and what exams2forms accepts in `num` fields. Input hints say so explicitly ("Verwenden Sie den Dezimalpunkt (nicht das Komma), z. B. `0.42`."). Thousands get a narrow no-break space (U+202F, `10 000`; in math `10\,000`), never a dot. Commas between digits remain only where they are not decimals: sets `\{2,4\}`, parameter lists `\mathcal{N}(0,1)`, intervals `[0,1]`, enumerations `0,1,\dots,n`. All exercises were converted in December 2026.
+
 ## Showing or hiding R code (echo)
 
 Show code only where it is the content of the exercise (R/syntax questions, solutions that are a worked R analysis). Hide generator code (random parameters, data setup, tables, plots, DAG definitions, diagram engines like `nomnoml`), also in `paper` exercises whose solution uses a helper call such as `adjustmentSets()`. Code in the question that reveals the answer must always be hidden.
