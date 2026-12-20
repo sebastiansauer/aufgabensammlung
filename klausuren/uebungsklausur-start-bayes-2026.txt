@@ -1,4 +1,4 @@
-# Übungsklausur Start:Bayes! (../start-bayes), 2026 – eher schwierig
+# Übungsklausur Start:Bayes! (../04_start-bayes), 2026 – eher schwierig
 #
 # Stoff: Kapitel 0200 (Zielarten) bis 1070 (logistische Regression),
 # ohne Kausalität (Kapitel 1150/1180, Confounder, Collider, DAG, Adjustierung).

@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # Synchronisiert die Aufgaben, die das Buch Start:Bayes einbindet, aus diesem
-# Repo (Master) nach ../start-bayes/exr.
+# Repo (Master) nach ../04_start-bayes/exr.
 #
 # Welche Aufgaben das Buch hat, bestimmt das Buch selbst: Jeder Ordner
 # exr/<name>/ steht fuer eine Aufgabe, die Kapitel binden exr/<name>/<name>.Rmd
@@ -9,7 +9,7 @@
 #      Aufgaben und Dubletten mit anderem Namen), sonst
 #   2. gleichem Namen: posts/<name>/<name>.rmd|qmd oder posts/<name>/index.qmd.
 # Eine neue Aufgabe kommt ins Buch, indem man den leeren Ordner
-# ../start-bayes/exr/<name>/ anlegt und dieses Skript mit --apply laufen laesst.
+# ../04_start-bayes/exr/<name>/ anlegt und dieses Skript mit --apply laufen laesst.
 #
 # Umformung: YAML-Kopf und fuehrende Leerzeilen entfallen; im Fliesstext (nicht in
 # Code-Chunks, Inline-Code oder Meta-information) setzt buch_typografie() die
@@ -18,12 +18,12 @@
 # Das Skript bricht ab, wenn eine Quelle noch ein Dezimalkomma {,} enthaelt
 # (Konvention: Dezimalpunkt, siehe CLAUDE.md).
 # exr-Ordner ohne Quelle werden gemeldet und nicht angefasst; es wird nichts
-# geloescht. Nach --apply in ../start-bayes separat committen.
+# geloescht. Nach --apply in ../04_start-bayes separat committen.
 #
 # Aufruf:  Rscript sync_start_bayes.R            # Trockenlauf (zeigt nur an)
 #          Rscript sync_start_bayes.R --diff     # Trockenlauf mit Unterschieden
 #          Rscript sync_start_bayes.R --apply    # schreibt die Dateien
-#          --ziel=<ordner>  statt ../start-bayes/exr (z. B. eine Kopie zum Testen)
+#          --ziel=<ordner>  statt ../04_start-bayes/exr (z. B. eine Kopie zum Testen)
 
 args  <- commandArgs(trailingOnly = TRUE)
 apply <- "--apply" %in% args
@@ -33,7 +33,7 @@ skript_dir <- tryCatch(dirname(normalizePath(sub("^--file=", "",
   grep("^--file=", commandArgs(FALSE), value = TRUE)[1]))), error = function(e) ".")
 setwd(skript_dir)
 ziel_arg <- sub("^--ziel=", "", grep("^--ziel=", args, value = TRUE))
-ziel <- normalizePath(if (length(ziel_arg)) ziel_arg else "../start-bayes/exr", mustWork = TRUE)
+ziel <- normalizePath(if (length(ziel_arg)) ziel_arg else "../04_start-bayes/exr", mustWork = TRUE)
 
 imp <- read.delim("import_start-bayes.tsv", quote = "", stringsAsFactors = FALSE)
 imp <- imp[imp$status %in% c("importiert", "dublette") & nzchar(imp$ziel_oder_treffer), ]
