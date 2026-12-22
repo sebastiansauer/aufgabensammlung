@@ -1,0 +1,54 @@
+---
+extype: string
+exsolution: Freitextantwort, siehe die ausführliche Lösung im Text
+exname: skalenniveau-celsius-argument
+expoints: 1
+categories:
+- variable-levels
+- string
+- paper
+date: '2026-12-22'
+slug: skalenniveau-celsius-argument
+title: 'Celsius und Verhältnisskala: Gegenargument'
+---
+
+
+## Aufgabe
+
+Ein Kommilitone behauptet:
+
+> „Temperatur in Grad Celsius ist verhältnisskaliert. Zehn Grad ist doch das Doppelte von fünf Grad – zehn ist ja auch das Doppelte von fünf. Also ist es an einem 10°C-Tag doppelt so warm wie an einem 5°C-Tag.“
+
+Entwickeln Sie ein Gegenargument: Zeigen Sie, warum Celsius *nicht* verhältnisskaliert, sondern nur intervallskaliert ist – und warum die Aussage "10°C ist doppelt so warm wie 5°C" deshalb nicht sinnvoll ist.
+
+
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+## Lösung
+
+Verhältnisaussagen ("doppelt so groß/warm/schwer") sind nur dann sinnvoll, wenn die Skala einen *echten, nicht-willkürlichen Nullpunkt* hat – einen Punkt, an dem die gemessene Eigenschaft tatsächlich *nicht vorhanden* ist. Bei Celsius ist $0\,°C$ aber willkürlich als Gefrierpunkt von Wasser festgelegt; es bedeutet nicht "keine Temperatur", also keine thermische Energie. Damit ist Celsius nur intervallskaliert: Abstände (Differenzen) sind interpretierbar, Verhältnisse nicht.
+
+Der Fehler im Argument lässt sich leicht entlarven, indem man die Skala wechselt. Eine sinnvolle Verhältnisaussage muss unabhängig von der gewählten Maßeinheit gelten – genau das fordert die Definition des Skalenniveaus. Rechnet man $5\,°C$ und $10\,°C$ in Fahrenheit um, ergibt sich $41\,°F$ und $50\,°F$; das Verhältnis ist $50/41 \approx 1.22$, nicht $2$. Rechnet man stattdessen in Kelvin um (der einzigen der drei Skalen mit einem echten Nullpunkt, dem absoluten Temperaturnullpunkt), ergibt sich $278.15\,K$ und $283.15\,K$ – ein Verhältnis von $\approx 1.018$, also praktisch gar keine Verdopplung.
+
+Dass "10 ist das Doppelte von 5" bei Celsius korrekt aussieht, bei Fahrenheit und Kelvin aber nicht, zeigt: Die vermeintliche Verdopplung ist ein Zufallsprodukt der Zahlenwerte auf einer willkürlich verschobenen Skala, keine physikalische Tatsache. Erlaubte Transformationen einer Intervallskala sind affine Transformationen ($y = a + b\cdot x$, mit $b>0$) – solche Transformationen erhalten Differenzen, aber nicht Verhältnisse. Nur bei einer Verhältnisskala (erlaubte Transformation: $y = b\cdot x$, also reine Skalierung ohne Verschiebung des Nullpunkts, wie bei Kelvin) bleiben Verhältnisaussagen über alle zulässigen Maßeinheiten hinweg stabil. Da "doppelt so warm" bei Celsius nicht einmal die Umrechnung in eine andere zulässige Temperaturskala übersteht, ist die Aussage kein sinnvolles Verhältnis, sondern ein Artefakt der Skala.
+
+
+Aufgabenname: `skalenniveau-celsius-argument`
+
+
+---
+
+Categories:
+
+- variable-levels
+- string
+- paper

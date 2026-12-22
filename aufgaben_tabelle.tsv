@@ -1211,3 +1211,6 @@ diagramm_gestaltung	posts/diagramm_gestaltung/diagramm_gestaltung.rmd	schoice	ne
 cohens_d_berechnen	posts/cohens_d_berechnen/cohens_d_berechnen.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd	ja		
 cles_interpretation	posts/cles_interpretation/cles_interpretation.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd	ja		
 cles_paare_zaehlen	posts/cles_paare_zaehlen/cles_paare_zaehlen.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd	ja		
+ziele-erklaeren-argument	posts/ziele-erklaeren-argument/ziele-erklaeren-argument.rmd	string	nein	nein		causal, research-question, string, paper	010-rahmen.qmd	nein	noch nicht für den Blog freigegeben	
+file-drawer-argument	posts/file-drawer-argument/file-drawer-argument.rmd	string	nein	nein		rahmen, research-question, string, paper	010-rahmen.qmd	nein	noch nicht für den Blog freigegeben	
+skalenniveau-celsius-argument	posts/skalenniveau-celsius-argument/skalenniveau-celsius-argument.rmd	string	nein	nein		variable-levels, string, paper	010-rahmen.qmd	nein	noch nicht für den Blog freigegeben	

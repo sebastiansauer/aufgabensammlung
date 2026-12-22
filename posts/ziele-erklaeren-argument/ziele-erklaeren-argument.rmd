@@ -1,0 +1,58 @@
+---
+extype: string
+exsolution: Freitextantwort, siehe die ausführliche Lösung im Text
+exname: ziele-erklaeren-argument
+expoints: 1
+categories:
+- causal
+- research-question
+- string
+- paper
+date: '2026-12-22'
+slug: ziele-erklaeren-argument
+title: 'Erklären ist nicht Vorhersagen: Gegenargument'
+---
+
+
+## Aufgabe
+
+Ihr Kommilitone Paul behauptet:
+
+> „Eigentlich gibt es doch nur *zwei* Ziele der Datenanalyse: beschreiben und vorhersagen. 'Erklären' ist gar kein eigenständiges drittes Ziel – wenn ich weiß, wie X mit Y zusammenhängt, kann ich Y doch direkt vorhersagen. 'Erklären' ist also nur ein anderes Wort für 'gut vorhersagen können'.“
+
+Entwickeln Sie ein Gegenargument: Zeigen Sie an einem eigenen Beispiel, warum sich *Erklären* von *Vorhersagen* unterscheidet und daher ein eigenständiges drittes Ziel der Statistik ist.
+
+
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+## Lösung
+
+Pauls Argument übersieht einen entscheidenden Unterschied: *Vorhersagen* braucht nur einen stabilen statistischen Zusammenhang zwischen X und Y – die Frage "warum" bleibt dabei unbeantwortet. *Erklären* dagegen fragt nach dem *kausalen* Mechanismus: Bewirkt X tatsächlich Y, und was passiert mit Y, wenn ich in X eingreife (interveniere)?
+
+Ein klassisches Gegenbeispiel: Die Anzahl der Storchenpaare in einer Region und die Geburtenrate korrelieren (historisch belegt). Auf Basis dieses Zusammenhangs ließe sich die Geburtenrate sogar leidlich *vorhersagen*, wenn man die Storchenpopulation kennt. Trotzdem würde niemand daraus schließen, dass Störche Babys bringen – der Zusammenhang *erklärt* nichts, er beruht auf einer Drittvariablen (z.$\,$B. dem Urbanisierungsgrad einer Region, der sowohl Storchenlebensräume als auch Geburtenraten beeinflusst).
+
+Ähnlich beim Zusammenhang von Lernzeit und Klausurnote: Aus der Lernzeit vieler Studierender lässt sich ein Vorhersagemodell für die Klausurnote bauen ("Wer 100 Stunden lernt, bekommt meist eine 2.3"), ohne dass klar ist, *ob* und *wie stark* das Lernen die Note *verursacht* – vielleicht lernen ohnehin nur die fleißigen, begabten Studierenden lange, und die Begabung, nicht die Lernzeit, erklärt die gute Note. Um zu erklären, braucht man zusätzliche Informationen (idealerweise ein Experiment mit zufälliger Zuteilung der Lernzeit), um eine reine Vorhersage von einer kausalen Erklärung zu unterscheiden.
+
+Kurz: Ein Modell kann exzellent vorhersagen, ohne etwas zu erklären (Black-Box-Modelle wie neuronale Netze sind das Paradebeispiel), und ein Modell kann etwas erklären, ohne der beste Prädiktor zu sein. Beschreiben, Vorhersagen und Erklären sind daher tatsächlich drei unterscheidbare Ziele – nicht nur zwei.
+
+
+Aufgabenname: `ziele-erklaeren-argument`
+
+
+---
+
+Categories:
+
+- causal
+- research-question
+- string
+- paper
