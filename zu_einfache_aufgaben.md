@@ -211,6 +211,8 @@ Zusätzlich habe ich per Skript bei allen schoice-Aufgaben die Länge der richti
 - Alle Treffer ab 1,5-mal mit mindestens 40 Zeichen habe ich gesichtet. Bis auf 12 standen sie schon in der Liste. Von den 12 sind 8 oben als trivial ergänzt und 2 als Grenzfall. Nicht aufgenommen habe ich `predict_r` (kurze Code-Optionen) und `diamonds-histogramm-vergleich` (man muss das Diagramm lesen), ebenso `nullhyp-korrelation-schoice` (1,46-mal; ρ gegen r braucht Fachwissen).
 - Unterhalb von 1,5-mal gibt es weitere schwächere Fälle, die ich nicht einzeln gesichtet habe, z. B. `mediator-vs-confounder-schoice`, `ppv-mixtur-treffer-schoice`, `ppv-mixtur-keine-treffer-schoice`, `interpret-koeff-schoice` und `regr-spezialfaelle-schoice` (je 1,3- bis 1,4-mal).
 
+**Nachtrag (22. Dezember 2026):** Die Längen sind inzwischen angeglichen (richtige Option gekürzt oder Distraktor verlängert). Von 542 messbaren Aufgaben ist die richtige Option noch bei 71 (13 %) die längste, vorher bei 218 (40 %); per Zufall wären es rund 23 %. Die Zahlen oben und die Begründungen „längste Option“ in den Tabellen beschreiben den Stand davor; die Markierung `trivial` wurde nicht neu bewertet.
+
 ## Nebenbei gefundene Fehler (nicht „zu einfach“)
 
 - `modalitaetsspezifisch`: `exsolution: 100000`, aber die Lösungs-Answerlist markiert Option 4 als „Wahr“.
