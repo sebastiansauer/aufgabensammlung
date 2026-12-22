@@ -1243,5 +1243,5 @@ diagramm-verbessern-streu	posts/diagramm-verbessern-streu/diagramm-verbessern-st
 diagramm-verbessern-linien	posts/diagramm-verbessern-linien/diagramm-verbessern-linien.rmd	string	nein	nein		vis, string, paper	040-verbildlichen.qmd	ja		
 diagramm-verbessern-taeuschung	posts/diagramm-verbessern-taeuschung/diagramm-verbessern-taeuschung.rmd	string	nein	nein		vis, string, paper	040-verbildlichen.qmd	ja		
 diagramm-verbessern-code	posts/diagramm-verbessern-code/diagramm-verbessern-code.rmd	string	nein	nein		vis, R, string, computer	040-verbildlichen.qmd	ja		
-diagramm-verbessern-schraege-labels	posts/diagramm-verbessern-schraege-labels/diagramm-verbessern-schraege-labels.rmd	schoice	nein	nein		vis, schoice, quiz, paper	040-verbildlichen.qmd	ja		
-diagramm-verbessern-restmangel	posts/diagramm-verbessern-restmangel/diagramm-verbessern-restmangel.rmd	schoice	nein	nein		vis, schoice, quiz, paper	040-verbildlichen.qmd	ja		
+diagramm-verbessern-schraege-labels	posts/diagramm-verbessern-schraege-labels/diagramm-verbessern-schraege-labels.rmd	schoice	nein	nein		vis, schoice, quiz, paper, trivial	040-verbildlichen.qmd	ja		trivial
+diagramm-verbessern-restmangel	posts/diagramm-verbessern-restmangel/diagramm-verbessern-restmangel.rmd	schoice	nein	nein		vis, schoice, quiz, paper, trivial	040-verbildlichen.qmd	ja		trivial

@@ -182,6 +182,13 @@ definition_punktmodell	posts/definition_punktmodell/definition_punktmodell.rmd	t
 definition_statistik	posts/definition_statistik/definition_statistik.rmd	normal	-	Die drei Bestimmungsstücke der Definition muss man gelernt haben.
 denkfehler-verifikation	posts/denkfehler-verifikation/denkfehler-verifikation.rmd	normal	-	Ein einzelner logischer Fehlschluss (Bejahung des Konsequens) ist zu erkennen.
 desk-vs-wskt	posts/desk-vs-wskt/index.qmd	normal	-	Entsprechende Fachbegriffe der Wahrscheinlichkeitstheorie muss man gelernt haben.
+diagramm-verbessern-balken	posts/diagramm-verbessern-balken/diagramm-verbessern-balken.rmd	normal	-	Fünf Gestaltungsmängel eines Balkendiagramms benennen, verbessern und Skizze anfertigen; Regeln guter Diagramme nötig.
+diagramm-verbessern-code	posts/diagramm-verbessern-code/diagramm-verbessern-code.rmd	normal	-	ggplot2-Code nach sechs konkreten Vorgaben anpassen; jede einzeln mit einem Standardbefehl lösbar.
+diagramm-verbessern-linien	posts/diagramm-verbessern-linien/diagramm-verbessern-linien.rmd	normal	-	Vier Mängel eines Liniendiagramms benennen und Vorschlag zur Farbwahl beurteilen.
+diagramm-verbessern-restmangel	posts/diagramm-verbessern-restmangel/diagramm-verbessern-restmangel.rmd	trivial	T1	Durch Vergleich der beiden Bilder sieht man, welcher Mangel geblieben ist.
+diagramm-verbessern-schraege-labels	posts/diagramm-verbessern-schraege-labels/diagramm-verbessern-schraege-labels.rmd	trivial	T1	Lesbare Beschriftung ist Alltagslogik; die übrigen Vorschläge machen das Lesen sichtbar schwerer.
+diagramm-verbessern-streu	posts/diagramm-verbessern-streu/diagramm-verbessern-streu.rmd	normal	-	Fünf Mängel eines Streudiagramms benennen, verbessern und nach Wichtigkeit ordnen.
+diagramm-verbessern-taeuschung	posts/diagramm-verbessern-taeuschung/diagramm-verbessern-taeuschung.rmd	normal	W3	Abgeschnittene Achse erkennen, Balkenverhältnis berechnen und Wirkung beurteilen.
 diagramm_gestaltung	posts/diagramm_gestaltung/diagramm_gestaltung.rmd	trivial	T1	Dass 3D-Effekte mit Schatten ein Diagramm nicht lesbarer machen, sagt der Alltagsverstand.
 diamonds-histogram	posts/diamonds-histogram/diamonds-histogram.rmd	normal	-	Facettiertes Histogramm lesen; Skalenniveau und Median müssen bekannt sein.
 diamonds-histogram-rcode	posts/diamonds-histogram-rcode/diamonds-histogram-rcode.rmd	normal	-	Kurze, ähnliche ggplot-Codes sind mit dem gezeigten Diagramm abzugleichen.
