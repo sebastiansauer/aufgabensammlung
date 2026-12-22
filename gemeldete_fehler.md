@@ -6,11 +6,10 @@ Sie sind am 22. Dezember 2026 geprüft und bis auf die unten genannten **behoben
 
 ## Noch offen
 
-Alle neun sind in `aufgaben_tabelle.tsv` als `buggy` markiert. Im Blog bleiben nur `rethink3m5`, `logist-bayes-mtcars1` und `modellinterpret-beta`, weil sie lösbar sind.
+Alle acht sind in `aufgaben_tabelle.tsv` als `buggy` markiert. Im Blog bleiben nur `rethink3m5`, `logist-bayes-mtcars1` und `modellinterpret-beta`, weil sie lösbar sind.
 
 | Aufgabe | Was fehlt |
 |---|---|
-| `papers-qualitaet-einschaetzen` | Die Dateien `newsanchor1.rds` und `papers_query_crossref.rds` fehlen im Repo. |
 | `tidymodels_workflowset01` | Aufgabe und Lösung fehlen. |
 | `smartphone_addict` | Keine Frage, als Lösung nur Platzhaltertext. |
 | `z-wert-nicht-norm-verteilt` | Platzhalter in der Frage; Optionen gehören zu einer anderen Aufgabe. |
@@ -26,3 +25,7 @@ Alle neun sind in `aufgaben_tabelle.tsv` als `buggy` markiert. Im Blog bleiben n
 - `penguins-regr02b`: Nach der ROPE-Regel ist der Effekt vernachlässigbar; die Lösung weist auf die Einheit (1 mm) hin.
 - `sophie-kann-fliegen`, `wertzuweisen_mc`, `tidymodels-penguins06`, `hyp-women-05`: Die Frage wurde umformuliert, damit die Lösung eindeutig ist.
 - `kekse02`, `logist-bayes-mtcars4`, `tmdb05`: jetzt `string` (offene Aufgabe); `bin2dec`, `post3c`: jetzt `num`.
+
+## Kein Fehler
+
+- `papers-qualitaet-einschaetzen`: Die Dateien `newsanchor1.rds` und `papers_query_crossref.rds` liegen nur lokal im Hauptordner und im Blog; Git ignoriert sie. In einem frischen Klon oder Worktree fehlen sie daher.

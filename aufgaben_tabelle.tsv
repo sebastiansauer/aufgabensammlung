@@ -612,7 +612,7 @@ options-print	posts/options-print/options-print.rmd	string	nein	nein		2023, R, t
 or	posts/or/or.rmd	num	nein	nein		null	keines	ja		
 overfitting	posts/overfitting/overfitting.rmd	schoice	nein	nein		regression, schoice, quiz, paper	090-regression2.qmd	ja		
 paper-recherchieren1	posts/paper-recherchieren1/paper-recherchieren1.rmd	schoice	ja	ja	R/exams, R-Code-Fehler (importiert): es gibt kein Paket namens 'rcrossref'	todo, trivial	keines	nein	buggy (R/exams-Check)	trivial
-papers-qualitaet-einschaetzen	posts/papers-qualitaet-einschaetzen/papers-qualitaet-einschaetzen.rmd	schoice	ja	ja	Dateien newsanchor1.rds und papers_query_crossref.rds fehlen	paper, todo, trivial	keines	nein	Datendateien fehlen (siehe gemeldete_fehler.md)	trivial
+papers-qualitaet-einschaetzen	posts/papers-qualitaet-einschaetzen/papers-qualitaet-einschaetzen.rmd	schoice	ja	nein		paper, todo, trivial	keines	ja		trivial
 parameter-genau	posts/parameter-genau/index.qmd	schoice	nein	nein		inference, paper, trivial	keines	ja		trivial
 parameter-statistik	posts/parameter-statistik/parameter-statistik.rmd	schoice	nein	nein		paper, todo	010-rahmen.qmd	ja		
 parse_number	posts/parse_number/parse_number.rmd	schoice	nein	nein		paper, todo	020-R.qmd	ja		
