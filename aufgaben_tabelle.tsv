@@ -1235,3 +1235,6 @@ odds-ratio-gramm-num	posts/odds-ratio-gramm-num/odds-ratio-gramm-num.rmd	num	ja	
 odds-ratio-wskt-aenderung-num	posts/odds-ratio-wskt-aenderung-num/odds-ratio-wskt-aenderung-num.rmd	num	ja	nein		regression, logistic-regression, bayes, num, dyn	keines	ja		
 logist-regr-art-wskt-num	posts/logist-regr-art-wskt-num/logist-regr-art-wskt-num.rmd	num	ja	nein		regression, logistic-regression, bayes, penguins, num, dyn	keines	ja		
 trefferquote-vs-nullmodell-num	posts/trefferquote-vs-nullmodell-num/trefferquote-vs-nullmodell-num.rmd	num	ja	nein		regression, logistic-regression, bayes, num, dyn	keines	ja		
+ziele-erklaeren-argument	posts/ziele-erklaeren-argument/ziele-erklaeren-argument.rmd	string	nein	nein		causal, research-question, string, paper	010-rahmen.qmd	nein	noch nicht für den Blog freigegeben	
+file-drawer-argument	posts/file-drawer-argument/file-drawer-argument.rmd	string	nein	nein		rahmen, research-question, string, paper	010-rahmen.qmd	nein	noch nicht für den Blog freigegeben	
+skalenniveau-celsius-argument	posts/skalenniveau-celsius-argument/skalenniveau-celsius-argument.rmd	string	nein	nein		variable-levels, string, paper	010-rahmen.qmd	nein	noch nicht für den Blog freigegeben	

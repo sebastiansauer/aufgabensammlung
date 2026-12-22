@@ -1,0 +1,56 @@
+---
+extype: string
+exsolution: Freitextantwort, siehe die ausführliche Lösung im Text
+exname: file-drawer-argument
+expoints: 1
+categories:
+- rahmen
+- research-question
+- string
+- paper
+date: '2026-12-22'
+slug: file-drawer-argument
+title: 'File-Drawer-Problem: Gegenargument'
+---
+
+
+## Aufgabe
+
+Eine Kollegin verteidigt das File-Drawer-Problem:
+
+> „Das ist doch keine *Lüge*! Beim File-Drawer-Problem werden ja keine Daten gefälscht – die 19 unspektakulären Variablen wurden schließlich wirklich gemessen, nur eben nicht berichtet. Man kann nicht jede Nebensache publizieren. Solange ich nichts erfinde, sondern nur auswähle, ist das doch redlich.“
+
+Entwickeln Sie ein Gegenargument: Zeigen Sie, warum das Verschweigen unliebsamer Ergebnisse trotzdem eine Form des "Lügens mit Statistik" ist, obwohl keine einzige Zahl erfunden wurde.
+
+
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+## Lösung
+
+Das Argument der Kollegin setzt "Lügen" mit "Daten erfinden" gleich. Aber Täuschung entsteht nicht nur durch falsche Zahlen, sondern auch durch die *selektive Präsentation wahrer* Zahlen, wenn dadurch ein falscher Eindruck von der Befundlage entsteht. Jede einzelne berichtete Zahl kann korrekt sein und die Gesamtdarstellung trotzdem irreführend – das ist der Kern von "Lügen mit Statistik".
+
+Konkret: Testet man 20 Variablen jeweils auf dem üblichen Signifikanzniveau $\alpha = 0.05$, so ist rein durch Zufall (selbst wenn *keine* der Variablen tatsächlich einen Effekt hat) mit ungefähr $1-(1-0.05)^{20} \approx 64\,\%$ Wahrscheinlichkeit mindestens ein "signifikantes" Ergebnis zu erwarten. Ein einzelner "Treffer" unter 20 Variablen ist also genau das, was man auch bei reinem Rauschen erwarten würde – kein Beleg für einen echten Effekt.
+
+Wird nun nur diese eine Variable berichtet und werden die 19 Nullbefunde in der Schublade verschwiegen, entsteht beim Publikum der Eindruck eines soliden, replizierbaren Effekts, obwohl die Befundlage insgesamt für einen Zufallstreffer spricht. Die Leserschaft kann die tatsächliche Unsicherheit nicht mehr einschätzen, weil ihr die Information über die vielen erfolglosen Tests vorenthalten wird. Genau das ist die Definition von Publikationsbias: keine gefälschten Daten, aber eine verzerrte, irreführende Gesamtdarstellung – und damit eine Form des "Lügens mit Statistik", auch ohne eine einzige falsche Zahl.
+
+
+Aufgabenname: `file-drawer-argument`
+
+
+---
+
+Categories:
+
+- rahmen
+- research-question
+- string
+- paper
