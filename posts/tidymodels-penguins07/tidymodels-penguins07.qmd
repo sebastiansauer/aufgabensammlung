@@ -4,6 +4,7 @@ categories:
 - statlearning
 - trees
 - num
+- schwer
 date: '2023-05-17'
 slug: tidymodels-penguins07
 title: tidymodels-penguins07
@@ -39,13 +40,14 @@ Berechnen Sie ein Entscheidungsbaum-Modell mit tidymodels und zwar anhand des pe
 
 Modellgleichung: `body_mass_g ~ bill_length_mm`.
 
-Berichten Sie die RMSE!
+Berichten Sie den RMSE im Test-Sample!
 
 
 
 Hinweise:
 
-- Tuning Sie $Cp$ mit 20 verschiedenen den Werten.
+- Tunen Sie $Cp$ mit 20 verschiedenen Werten.
+- Fixieren Sie die Zufallszahlen auf den Startwert 42.
 - Löschen Sie alle Zeilen mit fehlenden Werten in den Prädiktoren.
 - Beachten Sie die [üblichen Hinweise](https://sebastiansauer.github.io/datenwerk/Hinweise.html).
 - Natürlich gilt: Ceteris paribus. Halten Sie also die Modelle im Übrigen vergleichbar bzw. identisch.
@@ -147,9 +149,17 @@ toc()
 
 
 ```{r}
-bestfit1 <- fit_best(x = wflow_fit)
-lastfit1 <- last_fit(bestfit1, d_split)
+wflow_best <- finalize_workflow(wflow, select_best(wflow_fit, metric = "rmse"))
+lastfit1 <- last_fit(wflow_best, d_split)
 collect_metrics(lastfit1)
+```
+
+```{r}
+sol <- 
+  collect_metrics(lastfit1) %>% 
+  filter(.metric == "rmse") %>% 
+  pull(.estimate)
+sol
 ```
 
 
@@ -163,7 +173,8 @@ Meta-information
 exname: tidymodels-penguins07
 extype: num
 expoints: 1
-exsolution: `r fmt(sol)`
+exsolution: `r exams::fmt(sol)`
+extol: `r exams::fmt(0.05 * sol)`
 exshuffle: false
 
 
@@ -175,4 +186,5 @@ Categories:
 - statlearning
 - trees
 - num
+- schwer
 

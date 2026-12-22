@@ -32,7 +32,7 @@ $z$ ist so definiert: $z = \frac{x_i - \mu}{sd_x}$
 
 
 
-Wie lautet das Perzentil zum dargestellten Quantil?
+Wie lautet das Perzentil (als Anteil) zum dargestellten Quantil?
 
 
 ```{r p-quantile-normvert, message = FALSE, echo = FALSE}
@@ -72,7 +72,7 @@ answerlist(fmt(questions, 3), markup = "markdown")
 Solution
 ========
 
-Das Quantil von $z = `r z`$ ist `r fmt(z_quantile, 3)`.
+Das Perzentil (der Wert der Verteilungsfunktion) zu $z = `r z`$ ist `r fmt(z_perc, 3)`.
 
 
 Aufgabenname: `normvert-perzentile`

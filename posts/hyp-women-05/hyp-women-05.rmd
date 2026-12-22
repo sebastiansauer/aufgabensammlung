@@ -56,8 +56,10 @@ Nehmen Sie an: $c = .10$.
 
 Das Geschlecht soll also mindestens 10% der Gesamtvarianz erklären.
 
-Geben Sie an, ob der Median des (Bayes-)$R^2$-Koeffizienten den Wert $c$ erreicht,
+Prüfen Sie, ob der Median des (Bayes-)$R^2$-Koeffizienten den Wert $c$ erreicht,
 ob also gilt $R^2 \ge c$.
+
+*Geben Sie als Antwort den Median des $R^2$ an!*
 
 
 
@@ -129,7 +131,7 @@ Rechnen wir noch flux die Quantile für 2.5% und 97.5% aus:
 
 ```{r}
 lm2_r2 %>% 
-  summarise(qs = quantile(value, probs = c(.025, .975)))
+  reframe(qs = quantile(value, probs = c(.025, .975)))
 ```
 
 Unser $R^2$ liegt also mit hoher Wahrscheinlichkeit in diesem Bereich (behauptet zumindest unser Golem).

@@ -73,9 +73,8 @@ Hinweise:
 Solution
 ========
 
-```{r eval = FALSE}
+```{r message = FALSE}
 library(rstanarm)
-
 m1 <-
   stan_glm(height ~ 1,
            prior_intercept = normal(0,1),
@@ -93,11 +92,11 @@ describe_posterior(m1)
 ```
 
 
-Mit `check_predictions` oder `check_posterior_predictions` (synonym) bekommen Sie 
+Mit `check_predictions` bekommen Sie 
 eine Visualisierung der PPV ($y_rep$) vs. der beobachteten Verteilung, $y$:
 
 ```{r}
-check_posterior_predictions(m1)
+check_predictions(m1)
 ```
 
 
@@ -108,7 +107,7 @@ Da `posterior_predict` keine brave Tabelle ausgibt,
 bietet es sich an, mit `as_tibble` in einen Tibble (eine brave R-Tabelle) umzuwandeln:
 
 ```{r}
-m1_ppv <- post_predict(m1, newdata = tibble(height = 100:200)) %>% as_tibble()
+m1_ppv <- posterior_predict(m1, newdata = tibble(height = 100:200)) %>% as_tibble()
 m1_ppv
 ```
 

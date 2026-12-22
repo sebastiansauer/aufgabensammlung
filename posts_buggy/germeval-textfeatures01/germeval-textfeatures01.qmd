@@ -10,6 +10,7 @@ categories:
 - sentiment
 - germeval
 - string
+- schwer
 date: '2023-11-16'
 slug: germeval-textfeatures01
 title: germeval-textfeatures01
@@ -245,4 +246,5 @@ Categories:
 - sentimentanalysis
 - germeval
 - string
+- schwer
 

@@ -12,8 +12,7 @@ Welche Aussage zum Korrelationsdiagramm ist korrekt?
 
 
 ```{r pca1, echo = FALSE, message = FALSE, fig.cap = "Streuung" }
-library(here)
-pathToImages <- paste0(here::here(),"/img/")
+exams::include_supplement("corrplot.png", recursive = TRUE)
 knitr::include_graphics("corrplot.png")
 ```
 
@@ -30,7 +29,7 @@ Answerlist
 Solution
 ========
 
-C: Die zweite Hauptkomponente ist unkorreliert zur ersten – und beinhaltet weniger Variation. Sie steht senkrecht zur ersten, und dort streuen die Daten weniger.
+A: Alle Kreise sind blau, also sind alle Korrelationen positiv. Auf der Hauptdiagonalen steht die Korrelation jeder Variablen mit sich selbst, sie beträgt stets 1. Die Korrelation von `size` mit `tip` ist die schwächste.
 
 
 Aufgabenname: `corrplot`

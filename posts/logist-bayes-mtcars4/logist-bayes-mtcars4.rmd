@@ -1,7 +1,9 @@
 ---
 title: logist-bayes-mtcars4
 date: '2026-07-14'
-categories: null
+categories:
+- todo
+- schwer
 ---
 
 ```{r}
@@ -18,7 +20,7 @@ Question
 Betrachten Sie den Datensatz `mtcars`.
 Die Forschungsfrage betreffe den Einfluss vom Spritverbrauch, $x_1$, UV1, 
 sowie von der Zahl der Zylinder (als Faktor-Variable), $x_2$, UV2, 
-auf die Wahrscheinlichkeit, dass es sich um ein Auto mit Automatik-Schaltung, 
+auf die Wahrscheinlichkeit, dass es sich um ein Auto mit manueller Schaltung (`am = 1`), 
 $y$, AV, handelt. 
 Modellieren Sie dabei einen Interaktionseffekt.
 
@@ -232,8 +234,7 @@ Aufgabenname: `logist-bayes-mtcars4`
 
 Meta-information
 ================
-extype: num
+extype: string
 expoints: 1
-exsolution: `r sol`
+exsolution: NA
 exname: logist-bayes-mtcars4
-extol: 0.02

@@ -5,6 +5,7 @@ categories:
 - todo
 - dyn
 - computer
+- schwer
 execute:
   echo: false
 ---

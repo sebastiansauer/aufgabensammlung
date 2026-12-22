@@ -1,7 +1,9 @@
 ---
 title: logist-bayes-mtcars2
 date: '2026-07-14'
-categories: null
+categories:
+- todo
+- schwer
 ---
 
 ```{r}
@@ -35,7 +37,7 @@ Question
 Betrachten Sie den Datensatz `mtcars`.
 Die Forschungsfrage betreffe den Einfluss vom Spritverbrauch, $x$, UV, 
 auf die Wahrscheinlichkeit, 
-dass es sich um ein Auto mit Automatik-Schaltung, $y$, AV, handelt.
+dass es sich um ein Auto mit manueller Schaltung (`am = 1`), $y$, AV, handelt.
 
 
 
@@ -51,7 +53,7 @@ Questionlist
 ------------
 * Wie groß ist die Ungewissheit (95%-PI) für den Koeffizienten $\beta$ in Logits? Geben Sie die Breite an.
 * Wie groß ist die Ungewissheit (95%-PI) für $y$ wenn $x=1$, in Wahrscheinlichkeit? Geben Sie die Breite an.
-* Wie groß ist die Ungewissheit (95%-PI) für den Achsenabschnitt $\beta$ in Logits? Geben Sie die Breite an.
+* Wie groß ist die Ungewissheit (95%-PI) für den Achsenabschnitt $\alpha$ in Logits? Geben Sie die Breite an.
   
   
 Solution
@@ -96,7 +98,7 @@ new <- tibble(mpg_z = 1)
 pred_x1 <- 
   posterior_epred(m1, newdata = new) %>% 
   as_tibble() %>% 
-  summarise(pi95 = quantile(`1`, prob = c(0.025, .975)))
+  reframe(pi95 = quantile(`1`, prob = c(0.025, .975)))
 
 pred_x1
 ```
@@ -132,7 +134,7 @@ m1_post_interval_x1 <-
 
 sol_b2 <- 
   m1_post_interval_x1 %>% 
-  summarise(pi95_logit = quantile(`1`, prob = c(0.025, .975))) %>% 
+  reframe(pi95_logit = quantile(`1`, prob = c(0.025, .975))) %>% 
   mutate(pi95_invlogit = invlogit(pi95_logit)) %>% 
   summarise(pi95_width = diff(pi95_invlogit)) %>% 
   pull(pi95_width) %>% 
@@ -141,17 +143,12 @@ sol_b2 <-
 sol_b2
 ```
 
-c) *Wie groß ist die Ungewissheit (95%-PI) für den Achsenabschnitt $\beta$ in Logits? Geben Sie die Breite an.*
+c) *Wie groß ist die Ungewissheit (95%-PI) für den Achsenabschnitt $\alpha$ in Logits? Geben Sie die Breite an.*
 
 ```{r}
-new <- tibble(mpg_z = 0)
-
-pred_x0 <- 
-  posterior_epred(m1, newdata = new) %>% 
-  as_tibble() %>% 
-  summarise(pi95 = quantile(`1`, prob = c(0.025, .975)))
-
-pred_x0
+m1_post_interval_alpha <-
+  posterior_interval(m1, prob = .95, pars = "(Intercept)")
+m1_post_interval_alpha
 ```
 
 
@@ -159,15 +156,9 @@ Jetzt kennen wir die Intervallgrenzen des 95%-PI.
 Die Breite errechnet sich als Differenz der beiden Werte:
 
 ```{r}
-sol_c <-
-  pred_x0 %>% 
-  summarise(pi95_width = diff(pi95) %>% round(2)) 
-
+sol_c <- m1_post_interval_alpha[2] - m1_post_interval_alpha[1]
+sol_c <- sol_c %>% round(2)
 sol_c
-```
-
-```{r}
-sol_c <- sol_c %>% pull(pi95_width)
 ```
 
 
@@ -188,4 +179,4 @@ expoints: 1
 exsolution: `r sol_a`|`r sol_b`|`r sol_c`
 exclozetype: num|num|num
 exname: logist-bayes-mtcars2
-extol: 0.02
+extol: 0.2|0.05|0.2

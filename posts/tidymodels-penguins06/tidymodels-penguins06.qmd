@@ -4,6 +4,7 @@ categories:
 - statlearning
 - schoice
 - quiz
+- schwer
 date: '2023-05-17'
 slug: tidymodels-penguins06
 title: tidymodels-penguins06
@@ -47,13 +48,15 @@ Modellgleichung: `body_mass_g ~ bill_length_mm`.
 
 Vergleichen Sie die Testfehlerhöhe im Test-Sample in folgenden zwei Szenarien:
 
-1. Train-Test-Aufspaltung, 10 Mal wiederholt
+1. 2-fache Kreuzvalidierung, 10 Mal wiederholt, über den ganzen Datensatz ($v=2, r=10$)
 2. 10-fache Kreuzvalidierung (im Train-Sample) ($v=10, r= 1$)
 
 
 Hinweise:
 
-- Tuning Sie - nur im 2. Szenario - $k$ mit den Werten 5, 10, 15.
+- Tunen Sie $k$ in beiden Szenarien mit den Werten 5, 10, 15.
+- Berechnen Sie mit dem jeweils besten $k$ den RMSE im selben Test-Sample.
+- Fixieren Sie die Zufallszahlen auf den Startwert 42.
 - Löschen Sie alle Zeilen mit fehlenden Werten in den Prädiktoren.
 - Beachten Sie die [üblichen Hinweise](https://sebastiansauer.github.io/datenwerk/Hinweise.html).
 - Natürlich gilt: Ceteris paribus. Halten Sie also die Modelle im Übrigen vergleichbar bzw. identisch.
@@ -159,8 +162,8 @@ d_resamples <-
 
 
 ```{r}
-bestfit1 <- fit_best(x = d_resamples)
-lastfit1 <- last_fit(bestfit1, d_split)
+wflow_best1 <- finalize_workflow(wflow, select_best(d_resamples, metric = "rmse"))
+lastfit1 <- last_fit(wflow_best1, d_split)
 collect_metrics(lastfit1)
 ```
 
@@ -196,10 +199,13 @@ d_resamples2 <-
 
 
 ```{r}
-bestfit2 <- fit_best(x = d_resamples2)
-lastfit2 <- last_fit(bestfit2, d_split)
+wflow_best2 <- finalize_workflow(wflow, select_best(d_resamples2, metric = "rmse"))
+lastfit2 <- last_fit(wflow_best2, d_split)
 collect_metrics(lastfit2)
 ```
+
+In beiden Szenarien schneidet $k=15$ am besten ab. Es wird also beide Male das gleiche Modell am gleichen Train-Sample berechnet und am gleichen Test-Sample geprüft.
+Daher ist der Vorhersagefehler gleich.
 
 
 Aufgabenname: `tidymodels-penguins06`
@@ -212,7 +218,7 @@ Meta-information
 exname: tidymodels-penguins06
 extype: schoice
 expoints: 1
-exsolution: `r fmt(sol)`
+exsolution: 0010
 exshuffle: FALSE
 
 
@@ -223,4 +229,5 @@ Categories:
 - tidymodels
 - statlearning
 - schoice
+- schwer
 

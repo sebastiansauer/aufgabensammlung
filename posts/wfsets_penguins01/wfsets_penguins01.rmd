@@ -5,6 +5,7 @@ categories:
 - tidymodels
 - num
 - wfsets
+- schwer
 date: '2023-05-17'
 slug: wfsets_penguins01
 title: wfsets_penguins01
@@ -44,6 +45,10 @@ Berechnen Sie die Vorhersagegüte (RMSE) für folgende Lernalgorithmen:
 
 Modellgleichung: `body_mass_g ~ bill_length_mm, data = d_train`.
 
+Berichten Sie den RMSE des besten Modells im Test-Sample.
+
+Fixieren Sie die Zufallszahlen auf den Startwert 42.
+
 Nutzen Sie minimale Vorverarbeitung.
 
 
@@ -71,6 +76,7 @@ d <-
 
 
 ```{r}
+set.seed(42)
 d_split <- initial_split(d)
 d_train <- training(d_split)
 d_test <- testing(d_split)
@@ -187,6 +193,14 @@ fit_final <-
 collect_metrics(fit_final)
 ```
 
+```{r}
+sol <- 
+  collect_metrics(fit_final) %>% 
+  filter(.metric == "rmse") %>% 
+  pull(.estimate)
+sol
+```
+
 
 Aufgabenname: `wfsets_penguins01`
 
@@ -198,7 +212,8 @@ Meta-information
 exname: wfsets_penguins01
 extype: num
 expoints: 1
-exsolution: `r if (exists("sol")) fmt(sol)`
+exsolution: `r exams::fmt(sol)`
+extol: `r exams::fmt(0.05 * sol)`
 exshuffle: false
 
 
@@ -210,4 +225,5 @@ Categories:
 - statlearning
 - tidymodels
 - num
+- schwer
 

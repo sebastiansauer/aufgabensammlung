@@ -1,0 +1,1240 @@
+name	pfad	stufe	kriterien	grund
+_kausal11	posts_buggy/_kausal11/_kausal11.rmd	schwer	S1	Im zufälligen DAG alle Pfade finden, auf Offenheit prüfen und minimale Menge bestimmen.
+abh-ereignisse	posts/abh-ereignisse/abh-ereignisse.qmd	normal	-	Gemeinsame und bedingte Wahrscheinlichkeiten aus gestapeltem Balkendiagramm bestimmen.
+abh-ereignisse2	posts/abh-ereignisse2/abh-ereignisse2.qmd	normal	-	Gemeinsame Wahrscheinlichkeit aus Diagramm mit dem Multiplikationssatz berechnen.
+abhaengige-es	posts/abhaengige-es/abhaengige-es.rmd	normal	-	Stochastische Unabhängigkeit an gleichen bedingten Anteilen im Diagramm erkennen.
+achsen_trick	posts/achsen_trick/achsen_trick.rmd	trivial	T1,T2	Der Hinweis „Achsenwahl“ verrät die abgeschnittene Y-Achse als Trick.
+additionssatz-allgemein-schoice	posts/additionssatz-allgemein-schoice/additionssatz-allgemein-schoice.rmd	normal	-	Einmaliges Anwenden des allgemeinen Additionssatzes mit gegebenen Werten.
+additionssatz-disjunkt-bedingung-schoice	posts/additionssatz-disjunkt-bedingung-schoice/additionssatz-disjunkt-bedingung-schoice.rmd	normal	-	Bedingung der vereinfachten Additionsformel kennen; Disjunktheit von Unabhängigkeit unterscheiden.
+additionssatz-mindestens-eine-klausur-schoice	posts/additionssatz-mindestens-eine-klausur-schoice/additionssatz-mindestens-eine-klausur-schoice.rmd	normal	-	„Mindestens eine“ als Vereinigung erkennen und Additionssatz einmal anwenden.
+additionssatz1	posts/additionssatz1/additionssatz1.qmd	normal	-	Vereinigung zweier Ereignisse erkennen und Additionssatz einmal anwenden.
+adjustieren1	posts/adjustieren1/adjustieren1.rmd	normal	-	Regressionsformel um einen weiteren Prädiktor ergänzen; Standardaufruf.
+adjustieren1a	posts/adjustieren1a/adjustieren1a.qmd	normal	-	Zweiten Prädiktor in `lm()` aufnehmen und dessen Koeffizienten ablesen.
+adjustieren1b	posts/adjustieren1b/index.qmd	normal	-	Geschlecht als Prädiktor in `lm()` aufnehmen und Koeffizienten ablesen.
+adjustieren2	posts/adjustieren2/adjustieren2.rmd	normal	-	Achsenabschnitt bei zentriertem Prädiktor deuten und Regressionsformel um `cut` ergänzen.
+adjustieren2_var1	posts/adjustieren2_var1/adjustieren2_var1.qmd	normal	-	Regressionsformel um den Prädiktor `cut` ergänzen.
+adjustieren2a	posts/adjustieren2a/adjustieren2a.qmd	normal	-	Achsenabschnitt bei zentriertem Prädiktor deuten und Regressionsformel um `cut` ergänzen.
+affairs-dplyr	posts/affairs-dplyr/affairs-dplyr.rmd	normal	-	Mehrere voneinander unabhängige Standardaufgaben mit kurzen `dplyr`-Pipes.
+allgemeines-vs-verallgemeinertes-lm-schoice	posts/allgemeines-vs-verallgemeinertes-lm-schoice/allgemeines-vs-verallgemeinertes-lm-schoice.rmd	normal	-	Begriffswissen zum Verhältnis von allgemeinem linearen Modell und GLM.
+alphafehler-inflation2	posts/alphafehler-inflation2/alphafehler-inflation2.qmd	schwer	S2	Gleichung r^k = 0.99 aufstellen und mit dem Logarithmus nach k auflösen.
+alphafehler-inflation3	posts/alphafehler-inflation3/alphafehler-inflation3.qmd	normal	-	Potenz der Einzelsicherheit bilden und Gegenwahrscheinlichkeit berechnen.
+alphafehler-inflation4	posts/alphafehler-inflation4/alphafehler-inflation4.qmd	normal	-	Potenz und Gegenwahrscheinlichkeit für vier gleichartige Fälle berechnen.
+alternativhypothese-definition-schoice	posts/alternativhypothese-definition-schoice/alternativhypothese-definition-schoice.rmd	trivial	T3	Der Begriff „Effekthypothese“ in der Frage verrät „Hypothese, die einen Effekt behauptet“.
+ames-kaggle1	posts/ames-kaggle1/ames-kaggle1.rmd	normal	-	Einfaches lineares Modell mit `lm()` und `predict()`; Standardaufrufe.
+anim01	posts/anim01/anim01.rmd	normal	-	Streudiagramm mit `ggplot()` erstellen und mit einer Zusatzfunktion animieren.
+anim02	posts/anim02/anim02.rmd	normal	-	Streudiagramm mit `ggplot()` erstellen und an `ggplotly()` übergeben.
+anim03	posts/anim03/anim03.qmd	normal	-	Liniendiagramm mit `ggplot()` erstellen und mit einer Zusatzfunktion animieren.
+anova	posts/anova/anova.rmd	normal	-	Kennwerte der Anova-Tabelle ablesen und Anteil erklärter Varianz berechnen.
+anova-als-regr	posts/anova-als-regr/anova-als-regr.rmd	normal	-	Skalenniveau, Regressionsformel und Konfidenzintervalle in geführten Teilfragen bestimmen.
+anova-skalenniveau	posts/anova-skalenniveau/anova-skalenniveau.rmd	normal	-	Begriffswissen zu den Skalenniveaus von UV und AV bei der Anova.
+anova-skalenniveau-schoice	posts/anova-skalenniveau-schoice/anova-skalenniveau-schoice.rmd	normal	-	Begriffswissen zu den Skalenniveaus von UV und AV bei der Anova.
+anscombe-kennwerte-schoice	posts/anscombe-kennwerte-schoice/anscombe-kennwerte-schoice.rmd	normal	-	Man muss Anscombes Quartett und seine Kernaussage kennen.
+anscombe-panel-schoice	posts/anscombe-panel-schoice/anscombe-panel-schoice.rmd	trivial	T1	Das Panel mit gekrümmtem Punkteverlauf ist auch für Laien direkt sichtbar.
+anscombe-r-einzelpunkt-schoice	posts/anscombe-r-einzelpunkt-schoice/anscombe-r-einzelpunkt-schoice.rmd	normal	-	Einfluss eines Einzelpunkts auf die Korrelation im Streudiagramm verstehen.
+anscombe_logik	posts/anscombe_logik/anscombe_logik.rmd	trivial	T2,T4	Der Hinweis auf Grenzen von Kennzahlen verrät die Antwort; übrige Optionen sind absurd.
+anteil-apple	posts/anteil-apple/anteil-apple.rmd	normal	-	Standard-Bayesbox für einen Anteil erstellen und Posteriori-Verteilung zeichnen.
+anteil-automatik-mtcars	posts/anteil-automatik-mtcars/anteil-automatik-mtcars.rmd	schwer	W2,W5	Bayes-Modell für einen Anteil selbst wählen und Log-Odds zurückrechnen.
+antijoin	posts/antijoin/antijoin.rmd	normal	-	Wirkung von `anti_join()` auf Zeilen kennen.
+anz-params	posts/anz-params/index.qmd	normal	-	Parameter in einer Modelldefinition erkennen und zählen, einschließlich Sigma.
+anz-params-schoice	posts/anz-params-schoice/anz-params-schoice.rmd	normal	-	Parameter in einer Modelldefinition erkennen und zählen, einschließlich Sigma.
+aprioriwissen	posts/aprioriwissen/aprioriwissen.rmd	normal	-	Der Begriff „apriorisch“ muss bekannt sein.
+argumente	posts/argumente/argumente.rmd	normal	-	Regeln zur Übergabe von Argumenten an R-Funktionen kennen.
+arrange	posts/arrange/arrange.rmd	normal	-	Syntax von `arrange()` für absteigende Sortierung kennen.
+arrange_minus	posts/arrange_minus/arrange_minus.rmd	normal	-	Bedeutung des Minuszeichens in `arrange()` kennen.
+aufgaben_statistik	posts/aufgaben_statistik/aufgaben_statistik.rmd	normal	-	Definition von Statistik kennen und passendem Bild zuordnen.
+ausreisser1	posts/ausreisser1/ausreisser1.qmd	schwer	S3	Alle numerischen Spalten standardisieren und Extremwerte per `across()` mit Bedingung behandeln.
+aussagen-einfache-regr	posts/aussagen-einfache-regr/aussagen-einfache-regr.rmd	normal	-	Verschiedene Grundaussagen zur linearen Regression beurteilen.
+aussagen-infstat	posts/aussagen-infstat/index.qmd	normal	-	Grundbegriffe der Inferenzstatistik kennen, um die falsche Aussage zu finden.
+aussagen-infstat-schoice	posts/aussagen-infstat-schoice/aussagen-infstat-schoice.rmd	normal	-	Grundbegriffe der Inferenzstatistik kennen, um die falsche Aussage zu finden.
+av-uv.de	posts/av-uv.de/av-uv.de.rmd	normal	-	Fachbegriffe UV und AV auf ein beschriebenes Experiment anwenden.
+balken_normierung	posts/balken_normierung/balken_normierung.rmd	trivial	T2	„Vergleich von Gruppenanteilen“ und „unterschiedliche Gruppengrößen“ im Text nennen bereits die Antwort.
+balkendiagramm-verteilung	posts/balkendiagramm-verteilung/balkendiagramm-verteilung.rmd	normal	-	Geführte Standardschritte mit `dplyr` und `ggplot2`, danach Diagramme vergleichen.
+bangladesh1	posts/bangladesh1/bangladesh1.rmd	schwer	S3,W5	Aus logistischem Bayes-Modell Post-Verteilung und PPV ziehen und Log-Odds umrechnen.
+bangladesh2	posts/bangladesh2/bangladesh2.rmd	schwer	S4,W5	Zentrierung, Interaktionsterm, Kollinearität und Standardfehler selbstständig verknüpfen.
+bath42	posts/bath42/bath42.qmd	schwer	S1,S2	Zwei Binomial-Likelihoods berechnen und Bayes-Formel ohne vorgegebenen Ansatz anwenden.
+baumdiagramm-genau-zwei-treffer-schoice	posts/baumdiagramm-genau-zwei-treffer-schoice/baumdiagramm-genau-zwei-treffer-schoice.rmd	normal	-	Drei günstige Pfade zählen und mit der Pfadwahrscheinlichkeit multiplizieren.
+bayes-begriffe-apriori-likelihood-post-schoice	posts/bayes-begriffe-apriori-likelihood-post-schoice/bayes-begriffe-apriori-likelihood-post-schoice.rmd	normal	-	Begriffswissen zu Priori, Likelihood und Aposteriori.
+bayes-post-aussagen-schoice	posts/bayes-post-aussagen-schoice/bayes-post-aussagen-schoice.rmd	normal	-	Zusammenspiel von Priori und Likelihood kennen und Aussagen dazu beurteilen.
+bayes-r2-dyn	posts/bayes-r2-dyn/bayes-r2-dyn.rmd	normal	-	Modell mit `stan_glm()` berechnen und R-Quadrat ausgeben; Standardaufrufe.
+bayes-r2-vs-frequentistisch-schoice	posts/bayes-r2-vs-frequentistisch-schoice/bayes-r2-vs-frequentistisch-schoice.rmd	normal	-	Man muss wissen, dass Bayes-Kennwerte als Post-Verteilung vorliegen.
+bayes-theorem-maschinen-schoice	posts/bayes-theorem-maschinen-schoice/bayes-theorem-maschinen-schoice.rmd	normal	-	Evidenz ist vorgegeben; nur Zähler bilden und einmal dividieren.
+bayes-theorem1	posts/bayes-theorem1/bayes-theorem1.qmd	schwer	S2,W1	Bayes-Formel samt Evidenz selbst aufstellen; Ergebnis überrascht wegen kleiner Grundrate.
+bayes-theorem1-schoice	posts/bayes-theorem1-schoice/bayes-theorem1-schoice.rmd	schwer	S2,W1	Bayes-Formel samt Evidenz selbst aufstellen; Ergebnis überrascht wegen kleiner Grundrate.
+bayes-theorem1-schoice-fix	posts/bayes-theorem1-schoice-fix/bayes-theorem1-schoice-fix.rmd	schwer	S2,W1	Bayes-Formel samt Evidenz selbst aufstellen; Ergebnis überrascht wegen kleiner Grundrate.
+bayes-theorem1-schoice-loop	posts/bayes-theorem1-schoice-loop/bayes-theorem1-schoice-loop.rmd	schwer	S2,W1	Bayes-Formel samt Evidenz selbst aufstellen; Ergebnis überrascht wegen kleiner Grundrate.
+bayes-ziel1	posts/bayes-ziel1/bayes-ziel1.rmd	normal	-	Man muss wissen, dass Bayes-Schlüsse Priori und Likelihood verbinden.
+bayes-ziel1-schoice	posts/bayes-ziel1-schoice/bayes-ziel1-schoice.rmd	normal	-	Man muss wissen, dass Bayes-Schlüsse Priori und Likelihood verbinden.
+bayes1	posts/bayes1/index.qmd	normal	-	Bayes-Theorem als gelernte Formel wiedererkennen.
+bayes1-schoice	posts/bayes1-schoice/bayes1-schoice.rmd	normal	-	Bayes-Theorem als gelernte Formel wiedererkennen.
+bayes2	posts/bayes2/bayes2.qmd	schwer	S1,S2	Zwei Binomial-Likelihoods berechnen und Bayes-Formel ohne vorgegebenen Ansatz anwenden.
+bayesbox	posts/bayesbox/index.qmd	normal	-	Verstehen, dass der größte unstandardisierte Post-Wert auch den größten Post-Wert liefert.
+bayesbox-post-berechnung-schoice	posts/bayesbox-post-berechnung-schoice/bayesbox-post-berechnung-schoice.rmd	normal	-	Bayesbox mit drei Hypothesen und gegebenen Likelihoods nach Standardschema durchrechnen.
+bayesbox-standardisierung-schoice	posts/bayesbox-standardisierung-schoice/bayesbox-standardisierung-schoice.rmd	normal	-	Man muss wissen, dass zur Standardisierung durch die Evidenz geteilt wird.
+bayesbox-zeilenzahl-num	posts/bayesbox-zeilenzahl-num/bayesbox-zeilenzahl-num.rmd	normal	-	Vier Parameter einschließlich Sigma erkennen und Gitterwerte zur Potenz kombinieren.
+bayesbox-zeilenzahl-schoice	posts/bayesbox-zeilenzahl-schoice/bayesbox-zeilenzahl-schoice.rmd	normal	-	Man muss wissen, dass die Bayesbox alle Parameterkombinationen enthält.
+bayesbox2	posts/bayesbox2/index.qmd	normal	-	Bei gleicher Priori den Parameterwert mit der höchsten Likelihood bestimmen.
+bayesbox3	posts/bayesbox3/index.qmd	normal	-	Bei gleicher Priori den Parameterwert mit der höchsten Likelihood bestimmen.
+bayesmod-bestimmen01	posts/bayesmod-bestimmen01/bayesmod-bestimmen01.rmd	normal	-	Regressionsgewicht als b1 erkennen und Priori in Modellnotation schreiben.
+bayesmod-bestimmen01-schoice	posts/bayesmod-bestimmen01-schoice/bayesmod-bestimmen01-schoice.rmd	trivial	T2	Beta 1, Normalverteilung, Mittelwert 0 und SD 1.5 stehen bereits im Text.
+bayesmod-bestimmen02	posts/bayesmod-bestimmen02/bayesmod-bestimmen02.rmd	normal	-	Streuung der AV als Sigma erkennen und in Modellnotation schreiben.
+bed-gem-wskt	posts/bed-gem-wskt/bed-gem-wskt.rmd	normal	-	Ereignisse per Mediansplit bilden und Anteile mit kurzer Pipe auszählen.
+bed-post-wskt1	posts/bed-post-wskt1/bed-post-wskt1.rmd	normal	-	Vorhersagewert berechnen und Dichte der Normalverteilung am Mittelwert vergleichen.
+bed-post-wskt2	posts/bed-post-wskt2/bed-post-wskt2.rmd	normal	-	Zwei Modellvorhersagen berechnen und deren Abstand zu null vergleichen.
+bed-wskt-symmetrie-aussagen-schoice	posts/bed-wskt-symmetrie-aussagen-schoice/bed-wskt-symmetrie-aussagen-schoice.rmd	normal	-	Symmetrie der gemeinsamen, nicht aber der bedingten Wahrscheinlichkeit kennen.
+bed-wskt-symmetrie-richtig-schoice	posts/bed-wskt-symmetrie-richtig-schoice/bed-wskt-symmetrie-richtig-schoice.rmd	normal	-	Symmetrie der gemeinsamen, nicht aber der bedingten Wahrscheinlichkeit kennen.
+bed-wskt1	posts/bed-wskt1/bed-wskt1.qmd	normal	-	Bedingte Wahrscheinlichkeit aus Tabelle mit richtiger Bezugsgruppe berechnen.
+bed-wskt2	posts/bed-wskt2/bed-wskt2.qmd	normal	-	Randwahrscheinlichkeit bilden, einmal dividieren und Baumdiagramme aus der Tabelle zeichnen.
+bed-wskt3	posts/bed-wskt3/bed-wskt3.qmd	normal	-	Gemeinsame Wahrscheinlichkeit durch die ablesbare Randwahrscheinlichkeit teilen.
+bedingte-wahrscheinlichkeit-hintergrundwissen-schoice	posts/bedingte-wahrscheinlichkeit-hintergrundwissen-schoice/bedingte-wahrscheinlichkeit-hintergrundwissen-schoice.rmd	trivial	T2	Die Frage nennt bereits verschiedenes Wissen und schließt einen Widerspruch aus.
+bedingte-wskt-definition-gueltigkeit-schoice	posts/bedingte-wskt-definition-gueltigkeit-schoice/bedingte-wskt-definition-gueltigkeit-schoice.rmd	normal	-	Definition der bedingten Wahrscheinlichkeit und ihre Gültigkeit kennen.
+bedingte-wskt-tabelle-schoice	posts/bedingte-wskt-tabelle-schoice/bedingte-wskt-tabelle-schoice.rmd	normal	-	Bedingte Wahrscheinlichkeit aus Tabelle mit richtiger Bezugsgruppe bestimmen.
+beobachtungseinheit	posts/beobachtungseinheit/beobachtungseinheit.rmd	normal	-	Fachbegriff Beobachtungseinheit auf eine Tabelle im Langformat anwenden.
+bertie-bott3	posts/bertie-bott3/index.qmd	normal	-	Drei gleichartige Pfade ohne Zurücklegen berechnen und addieren.
+berufspraxis_bsp	posts/berufspraxis_bsp/berufspraxis_bsp.rmd	normal	-	Eigenes Beispiel mit Hypothesen, Erhebung und Auswertung eines Mittelwertvergleichs formulieren.
+bestehen_ohne_lernen	posts/bestehen_ohne_lernen/index.qmd	normal	-	Erkennen, dass die Produktformel Unabhängigkeit voraussetzt und die gemeinsame Wahrscheinlichkeit liefert.
+beta1-interpretation-schoice	posts/beta1-interpretation-schoice/beta1-interpretation-schoice.rmd	normal	-	Standarddeutung eines Regressionsgewichts als Steigung.
+bfi10	posts/bfi10/index.qmd	normal	-	Einen z-Wert berechnen und in der Normalverteilungstabelle nachschlagen.
+bigdata3v	posts/bigdata3v/bigdata3v.rmd	normal	-	Begriffswissen zu den drei V von Big Data.
+bike01	posts/bike01/bike01.rmd	normal	-	Einfaches lineares Modell mit einem Prädiktor und Modellgüte berechnen.
+bike02	posts/bike02/bike02.rmd	schwer	S3	Entscheidungsbaum mit Kreuzvalidierung und Tuning als vollständigen Workflow schreiben.
+bike03	posts/bike03/bike03.rmd	schwer	S3	Entscheidungsbaum mit Tuning-Gitter und Kreuzvalidierung als vollständigen Workflow schreiben.
+bike04	posts/bike04/bike04.rmd	schwer	S3	Entscheidungsbaum mit Tuning mehrerer Parameter und Kreuzvalidierung als Workflow schreiben.
+bike05	posts/bike05/index.qmd	normal	-	Einfaches Regressionsmodell mit binärem Prädiktor berechnen, deuten und visualisieren.
+bike06	posts/bike06/index.qmd	normal	-	Geführte Teilaufgaben zu einfachen Regressionsmodellen mit Standardaufrufen.
+bin2dec	posts/bin2dec/bin2dec.rmd	normal	-	Zweierpotenz über die Näherung 2 hoch 10 ≈ 1000 überschlagen.
+binomialkoeffizient-ausschuss-schoice	posts/binomialkoeffizient-ausschuss-schoice/binomialkoeffizient-ausschuss-schoice.rmd	normal	-	Auswahl ohne Reihenfolge erkennen und Binomialkoeffizient anwenden.
+binomialverteilung-callcenter-schoice	posts/binomialverteilung-callcenter-schoice/binomialverteilung-callcenter-schoice.rmd	normal	-	Binomialformel für genau drei Treffer mit gegebenen Werten erkennen.
+binomialverteilung-marketing-schoice	posts/binomialverteilung-marketing-schoice/binomialverteilung-marketing-schoice.rmd	normal	-	„Höchstens 2“ als kumulierte Binomialwahrscheinlichkeit mit `pbinom()` erkennen.
+binomialverteilung-serverfarm-schoice	posts/binomialverteilung-serverfarm-schoice/binomialverteilung-serverfarm-schoice.rmd	normal	-	„Weniger als 4“ in eine kumulierte Binomialwahrscheinlichkeit übersetzen.
+binomialverteilung-symmetrie-schoice	posts/binomialverteilung-symmetrie-schoice/binomialverteilung-symmetrie-schoice.rmd	normal	-	Wissen, dass die Binomialverteilung bei p = 0.5 symmetrisch ist.
+blockieren-konzept-schoice	posts/blockieren-konzept-schoice/blockieren-konzept-schoice.rmd	trivial	T3	„Blockieren“ legt „Pfad ist unterbrochen“ direkt nahe; übrige Optionen sind abwegig.
+boosting1	posts/boosting1/boosting1.rmd	normal	-	Begriffswissen zu Boosting und additiven Modellen.
+boosting2	posts/boosting2/boosting2.rmd	normal	-	Aussagen zur Funktionsweise von Boosting beurteilen.
+bootstrap	posts/bootstrap/bootstrap.rmd	normal	-	Konfidenzintervall aus dem Histogramm einer Bootstrap-Verteilung ablesen und verstehen.
+bootstrap1	posts/bootstrap1/bootstrap1.rmd	normal	-	Grundwissen zum Bootstrapping.
+boxhist	posts/boxhist/boxhist.rmd	normal	-	Histogramm und Boxplot erstellen und Form, Ausreißer und Quartile ablesen.
+boxhist2	posts/boxhist2/boxhist2.rmd	normal	-	Histogramm und Boxplot erstellen und Form, Ausreißer und Quartile ablesen.
+boxplot-aussagen	posts/boxplot-aussagen/boxplot-aussagen.rmd	normal	-	Boxplots lesen: IQR, Schiefe, Ausreißer und Skalenniveau beurteilen.
+boxplot-schiefe	posts/boxplot-schiefe/boxplot-schiefe.rmd	normal	-	Medianlage und Antennenlänge im Boxplot in Schiefe übersetzen.
+boxplot_with_points	posts/boxplot_with_points/index.qmd	normal	-	Fehlende Werte filtern und Boxplot nach Geschlecht zeichnen; Standardaufrufe.
+boxplots	posts/boxplots/boxplots.rmd	normal	-	Zwei Boxplots nach Lage, Streuung, Schiefe und Ausreißern vergleichen.
+boxplots-de	posts/boxplots-de/boxplots-de.rmd	normal	-	Zwei Boxplots nach Lage, Streuung, Schiefe und Ausreißern vergleichen.
+boxplots-de1a	posts/boxplots-de1a/boxplots-de1a.rmd	normal	-	Zwei Boxplots nach Lage, Streuung, Schiefe und Ausreißern vergleichen.
+breiman	posts/breiman/breiman.rmd	normal	-	Wissen, dass klassische Regression kein Black-Box-Modell ist.
+breite-priori-logit-skala-schoice	posts/breite-priori-logit-skala-schoice/breite-priori-logit-skala-schoice.rmd	schwer	W1,W5	Breite Priori auf Logit-Skala führt entgegen der Intuition zu extremen Wahrscheinlichkeiten.
+bsp-binomial	posts/bsp-binomial/bsp-binomial.qmd	normal	-	Merkmale der Binomialverteilung kennen und passende Praxisbeispiele finden.
+bsp-korr-kaus	posts/bsp-korr-kaus/bsp-korr-kaus.rmd	normal	-	Beispiel für Korrelation mit bzw. ohne Kausalität finden; Notation muss bekannt sein.
+bsp1-hintertuer-schliessen-schoice	posts/bsp1-hintertuer-schliessen-schoice/bsp1-hintertuer-schliessen-schoice.rmd	normal	-	Offener Pfad ist angegeben; eine Nicht-Kollisionsvariable darauf ist zu wählen.
+bsp2-hintertuer-schliessen-schoice	posts/bsp2-hintertuer-schliessen-schoice/bsp2-hintertuer-schliessen-schoice.rmd	schwer	S1,S4	DAG aus Pfeilliste aufbauen, alle Hintertürpfade finden und minimale Adjustierungsmengen bestimmen.
+bsps-nullhyp	posts/bsps-nullhyp/index.qmd	normal	-	Man muss wissen, dass die Nullhypothese hier als Gleichheit formuliert wird.
+bullshit1	posts/bullshit1/bullshit1.rmd	trivial	T6	Der gesuchte Korrelationswert ist nur aus der Tabelle des Artikels abzulesen.
+bullshit2	posts/bullshit2/bullshit2.rmd	trivial	T6	Das Vorzeichen der Korrelation ist nur aus Tabelle oder Text des Artikels abzulesen.
+bus1	posts/bus1/bus1.qmd	schwer	S1,S3	Wartezeiten zweier Linien modellieren, Minimum bilden und selbst eine Simulation programmieren.
+causal_err	posts/causal_err/causal_err.rmd	trivial	T1,T4	Korrelation beweist keine Ursache: Allgemeinwissen, und der Hinweis nennt schon die Kausalität.
+chatgpt-curl	posts/chatgpt-curl/chatgpt-curl.qmd	normal	-	Ein einzelner API-Aufruf mit curl oder Wrapper; Standardvorgehen nach Dokumentation.
+chatgpt-sentiment-loop	posts/chatgpt-sentiment-loop/chatgpt-sentiment-loop.qmd	schwer	S3	API-Abfrage in Python mit eigener Funktion, Schleife und Ergebnisliste selbst schreiben.
+chatgpt-sentiment-simple	posts/chatgpt-sentiment-simple/chatgpt-sentiment-simple.qmd	normal	-	Ein einzelner API-Aufruf in Python nach Standardmuster der Dokumentation.
+choroplethen	posts/choroplethen/choroplethen.rmd	normal	-	Der Fachbegriff Choroplethendiagramm muss bekannt sein.
+cles_interpretation	posts/cles_interpretation/cles_interpretation.rmd	normal	-	Die Definition der CLES muss bekannt sein und von Cohens d abgegrenzt werden.
+cles_paare_zaehlen	posts/cles_paare_zaehlen/cles_paare_zaehlen.rmd	trivial	T2	Definition und Vorgehen stehen im Text; nur vier Zahlenpaare sind zu vergleichen.
+cluster01	posts/cluster01/cluster01.rmd	normal	-	Euklidischer Abstand im Raum: Die Formel muss bekannt sein, dann nur einsetzen.
+cluster02	posts/cluster02/cluster02.rmd	normal	-	Einzelne Verständnisfrage zu Single und Complete Linkage bei zwei Einzelpunkten.
+cochrane1	posts/cochrane1/cochrane1.rmd	trivial	T6	Die Teilnehmerzahl ist nur im genannten Abschnitt des Reviews nachzuschlagen.
+cohen_kategorisierung	posts/cohen_kategorisierung/cohen_kategorisierung.rmd	normal	-	Die Richtwerte von Cohen für Korrelationen muss man gelernt haben.
+cohens_d_berechnen	posts/cohens_d_berechnen/cohens_d_berechnen.rmd	normal	-	Die Formel für Cohens d muss bekannt sein, dann ein einfacher Rechenschritt.
+confounder-example	posts/confounder-example/index.qmd	normal	-	Offene Frage nach einem plausiblen Konfundierer; Grundverständnis von DAG und Randomisierung genügt.
+corona-blutgruppe	posts/corona-blutgruppe/corona-blutgruppe.qmd	normal	-	Gleiche bedingte Wahrscheinlichkeiten sind als stochastische Unabhängigkeit zu erkennen.
+corona-dashboard	posts/corona-dashboard/corona-dashboard.rmd	trivial	T1	Vor- und Nachteile eines Dashboards lassen sich mit Alltagswissen nennen.
+corona-todesfaelle1	posts/corona-todesfaelle1/corona-todesfaelle1.rmd	trivial	T1	Kumulierte Todesfälle können logisch nicht sinken und stiegen in der Pandemie.
+corr-dyn1	posts/corr-dyn1/corr-dyn1.rmd	normal	-	Daten importieren und eine Korrelation mit einem Standardaufruf berechnen.
+corrplot	posts/corrplot/corrplot.rmd	normal	-	Ein Korrelationsdiagramm ist zu lesen; dafür braucht man Grundwissen zur Korrelationsmatrix.
+count-emoji	posts/count-emoji/count-emoji.rmd	normal	-	Kurzer Aufruf einer Zählfunktion über die Elemente des Vektors.
+count-emoji-emo	posts/count-emoji-emo/count-emoji-emo.qmd	normal	-	Kurzer Aufruf einer Zählfunktion über die Elemente des Vektors.
+count-emojis	posts/count-emojis/count-emojis.qmd	normal	-	Emojis mit str_count() und passendem Muster zählen und die Zeit messen.
+count-lexicon	posts/count-lexicon/count-lexicon.qmd	normal	-	Die passende Funktion count_lexicon ist genannt und nur auf jedes Element anzuwenden.
+count-words01	posts/count-words01/count-words01.qmd	normal	-	Wörter mit fertigen Funktionen zählen und deren Rechenzeit vergleichen.
+count_nominal	posts/count_nominal/count_nominal.rmd	normal	-	Man muss die dplyr-Funktion count() für Häufigkeiten kennen.
+cv1	posts/cv1/cv1.rmd	normal	-	Grundwissen zur Kreuzvalidierung, Faltungen und LOOCV ist nötig.
+dag-aequivalenzklasse-schoice	posts/dag-aequivalenzklasse-schoice/dag-aequivalenzklasse-schoice.rmd	normal	-	Einzelfrage zur empirischen Ununterscheidbarkeit äquivalenter DAGs aus dem Kapitel.
+dag-bedingte-unabhaengigkeit-pruefen-schoice	posts/dag-bedingte-unabhaengigkeit-pruefen-schoice/dag-bedingte-unabhaengigkeit-pruefen-schoice.rmd	normal	-	Einzelfrage zum Falsifizieren von DAGs über implizierte Unabhängigkeiten.
+dag-graph	posts/dag-graph/dag-graph.qmd	normal	-	Ein einfacher DAG für ein randomisiertes Experiment ist zu zeichnen.
+dashboard-tools	posts/dashboard-tools/dashboard-tools.rmd	normal	-	Man muss die genannten Werkzeuge kennen, um Spark auszuschließen.
+dashboards	posts/dashboards/dashboards.rmd	normal	-	Man muss die genannten Softwareprodukte und ihren Zweck kennen.
+datenstrukturgrad	posts_buggy/datenstrukturgrad/datenstrukturgrad.rmd	normal	-	Begriffswissen zum Strukturierungsgrad von Daten mit passendem Beispiel.
+datentypen_coercion	posts/datentypen_coercion/datentypen_coercion.rmd	normal	-	Man muss die automatische Typumwandlung in R-Vektoren kennen.
+datenvis-moderndive-1	posts/datenvis-moderndive-1/datenvis-moderndive-1.rmd	normal	-	Einfache R-Zuweisung, erfordert aber Kenntnis der Syntax.
+datenvis-moderndive-barplot1	posts/datenvis-moderndive-barplot1/datenvis-moderndive-barplot1.rmd	normal	-	Balkendiagramm mit wenigen Standardbefehlen in ggplot2 erstellen und ablesen.
+datenvis-moderndive-boxplot1	posts/datenvis-moderndive-boxplot1/datenvis-moderndive-boxplot1.rmd	normal	-	Boxplots mit Standardbefehlen in ggplot2 erstellen und beschreiben.
+datenvis-moderndive-histogramm1	posts/datenvis-moderndive-histogramm1/datenvis-moderndive-histogramm1.rmd	normal	-	Histogramm und Dichtediagramm mit Standardbefehlen in ggplot2 erstellen.
+datenvis-moderndive-scatterplot1	posts/datenvis-moderndive-scatterplot1/datenvis-moderndive-scatterplot1.rmd	normal	-	Streudiagramm mit Standardbefehlen; das Logarithmieren ist nur ein Funktionsaufruf.
+datenvis-moderndive-scatterplot2	posts/datenvis-moderndive-scatterplot2/datenvis-moderndive-scatterplot2.rmd	normal	-	Streudiagramm mit Farbe, Größe und Transparenz in ggplot2 nachbauen.
+dating01	posts/dating01/dating01.rmd	normal	-	Häufigkeiten auszählen, Balkendiagramm erstellen und einfache Odds berechnen.
+dbinom-vs-rbinom-schoice	posts/dbinom-vs-rbinom-schoice/dbinom-vs-rbinom-schoice.rmd	normal	-	Man muss die Bedeutung von dbinom() und rbinom() in R kennen.
+deduktion	posts/deduktion/deduktion.rmd	normal	-	Der Name der Schlussfigur Modus tollens muss bekannt sein.
+def-nullhyp	posts/def-nullhyp/index.qmd	trivial	T3	„Null“ verweist direkt auf die einzige Option mit „kein Effekt“.
+def-signif	posts/def-signif/index.qmd	normal	-	Einzelne Definitionsfrage zu Konfidenzintervall und Signifikanz gemäß Unterricht.
+def-signif-schoice	posts/def-signif-schoice/def-signif-schoice.rmd	normal	-	Einzelne Definitionsfrage zu Konfidenzintervall und Signifikanz gemäß Unterricht.
+def-statistik01	posts/def-statistik01/def-statistik01.rmd	normal	-	Die vollständigste Definition von Statistik aus dem Skript ist zu erkennen.
+def-statistik01-schoice	posts/def-statistik01-schoice/def-statistik01-schoice.rmd	normal	-	Man muss wissen, dass Ungewissheit zur Definition von Statistik gehört.
+def_datenjudo	posts/def_datenjudo/def_datenjudo.rmd	trivial	T4	Kampfsport, Klammern und Verschlüsselung sind absurd; nur das Aufbereiten von Daten passt.
+definition_dataframe	posts/definition_dataframe/definition_dataframe.rmd	normal	-	Der R-Fachbegriff Dataframe muss bekannt sein.
+definition_punktmodell	posts/definition_punktmodell/definition_punktmodell.rmd	trivial	T2,T3	Der Hinweis auf die Anzahl vorhergesagter Werte verrät „ein und denselben Wert“.
+definition_statistik	posts/definition_statistik/definition_statistik.rmd	normal	-	Die drei Bestimmungsstücke der Definition muss man gelernt haben.
+denkfehler-verifikation	posts/denkfehler-verifikation/denkfehler-verifikation.rmd	normal	-	Ein einzelner logischer Fehlschluss (Bejahung des Konsequens) ist zu erkennen.
+desk-vs-wskt	posts/desk-vs-wskt/index.qmd	normal	-	Entsprechende Fachbegriffe der Wahrscheinlichkeitstheorie muss man gelernt haben.
+diagramm_gestaltung	posts/diagramm_gestaltung/diagramm_gestaltung.rmd	trivial	T1	Dass 3D-Effekte mit Schatten ein Diagramm nicht lesbarer machen, sagt der Alltagsverstand.
+diamonds-histogram	posts/diamonds-histogram/diamonds-histogram.rmd	normal	-	Facettiertes Histogramm lesen; Skalenniveau und Median müssen bekannt sein.
+diamonds-histogram-rcode	posts/diamonds-histogram-rcode/diamonds-histogram-rcode.rmd	normal	-	Kurze, ähnliche ggplot-Codes sind mit dem gezeigten Diagramm abzugleichen.
+diamonds-histogramm-vergleich	posts/diamonds-histogramm-vergleich/diamonds-histogramm-vergleich.rmd	normal	-	Man muss globalen Median und Gruppenmedian in Facetten unterscheiden.
+diamonds-histogramm-vergleich2	posts/diamonds-histogramm-vergleich2/diamonds-histogramm-vergleich2.rmd	normal	-	Zwei facettierte Histogramme sind zu lesen und die Schiefe ist zu beurteilen.
+diamonds-nullhyp-mws	posts/diamonds-nullhyp-mws/diamonds-nullhyp-mws.rmd	normal	-	Aus der Modellausgabe ist ein 95%-Intervall ohne die Null zu erkennen.
+diamonds-tidymodels01	posts/diamonds-tidymodels01/diamonds-tidymodels01.rmd	schwer	S3	Mehrere Algorithmen und Rezepte mit tidymodels aufbauen, fitten und im Testdatensatz vergleichen.
+disjunkt-impliziert-nicht-unabhaengig-schoice	posts/disjunkt-impliziert-nicht-unabhaengig-schoice/disjunkt-impliziert-nicht-unabhaengig-schoice.rmd	normal	-	Einzelfrage zur Abgrenzung von Disjunktheit und stochastischer Unabhängigkeit.
+disjunkte-ereignisse-schoice	posts/disjunkte-ereignisse-schoice/disjunkte-ereignisse-schoice.rmd	normal	-	Die Definition von disjunkt und die Mengenschreibweise müssen bekannt sein.
+display-logist1	posts/display-logist1/display-logist1.rmd	schwer	S2,W5	Logit-Gleichung aufstellen, selbst in Wahrscheinlichkeiten umrechnen und beide Kurven je Gruppe zeichnen.
+distros	posts/distros/index.qmd	normal	-	Die typischen Formen von vier Verteilungen muss man kennen.
+distros-schoice	posts/distros-schoice/distros-schoice.rmd	normal	-	Die typischen Formen von vier Verteilungen muss man kennen.
+dollar_operator	posts/dollar_operator/dollar_operator.rmd	normal	-	Einfache R-Syntax, die man aber gelernt haben muss.
+doppelte-konfundierung-adjustment-set-schoice	posts/doppelte-konfundierung-adjustment-set-schoice/doppelte-konfundierung-adjustment-set-schoice.rmd	schwer	S1,S4	DAG mit sieben Pfeilen; Z ist Konfundierer und Kollider zugleich, minimale Menge bestimmen.
+dplyr-mtcars01	posts/dplyr-mtcars01/index.qmd	normal	-	Kurze Standardpipe mit group_by() und summarise() genügt.
+dplyr-uebersetzen	posts/dplyr-uebersetzen/dplyr-uebersetzen.rmd	normal	-	Eine kurze Standardpipe mit bekannten dplyr-Befehlen ist zu erklären.
+drei-verteilungen-vergleich-schoice	posts/drei-verteilungen-vergleich-schoice/drei-verteilungen-vergleich-schoice.rmd	normal	-	Post-, Stichproben- und Posterior-Prädiktiv-Verteilung sind begrifflich zu unterscheiden.
+ds-quiz	posts/ds-quiz/ds-quiz.rmd	normal	-	Einzelne Wissensaussagen zum maschinellen Lernen sind zu beurteilen.
+ds-quiz2	posts/ds-quiz2/ds-quiz2.rmd	normal	-	Einzelne Wissensaussagen zum maschinellen Lernen sind zu beurteilen.
+dummykodier	posts/dummykodier/dummykodier.rmd	normal	-	Die Regel k minus 1 für Dummy-Variablen muss bekannt sein.
+durch3-durch5	posts/durch3-durch5/durch3-durch5.rmd	normal	-	Zwei einfache Bedingungen mit dem Modulo-Operator in R formulieren.
+effectsize-groups	posts/effectsize-groups/effectsize-groups.rmd	normal	-	Effektstärken mit einzelnen Standardfunktionen aus dem Paket effectsize berechnen.
+effekt-definition-nicht-kausal-schoice	posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.rmd	normal	-	Die Definition des Begriffs Effekt aus dem Kapitel muss bekannt sein.
+einhoerner-fliegen	posts/einhoerner-fliegen/index.qmd	normal	-	Bedingte Wahrscheinlichkeit verstehen und erkennen, dass die Angaben nicht ausreichen.
+einsamkeit-modellierung	posts/einsamkeit-modellierung/index.qmd	schwer	S1,S4	Veränderungsdesign mit zwei Interventionen: Deltavariablen bilden, Bayesmodelle schätzen und Hypothesen beurteilen.
+elementarereignis-muenzwurf-schoice	posts/elementarereignis-muenzwurf-schoice/elementarereignis-muenzwurf-schoice.rmd	normal	-	Der Fachbegriff Elementarereignis (einelementige Menge) muss bekannt sein.
+emojis1	posts/emojis1/emojis1.qmd	normal	-	Emojis mit einer fertigen Paketfunktion in einer kurzen Pipe zählen.
+empiriker-induktiv	posts/empiriker-induktiv/empiriker-induktiv.rmd	normal	-	Der Fachbegriff „induktiv“ muss aus dem Unterricht bekannt sein.
+epistemologische-zielrichtung-schoice	posts/epistemologische-zielrichtung-schoice/epistemologische-zielrichtung-schoice.rmd	normal	-	Man muss deskriptive, prognostische und kausale Fragen und ihre Voraussetzungen unterscheiden.
+erklaeren-population-vs-kausal-schoice	posts/erklaeren-population-vs-kausal-schoice/erklaeren-population-vs-kausal-schoice.rmd	trivial	T3	„Populationsinferenz“ verweist direkt auf die einzige Option mit der Grundgesamtheit.
+estimate-expectation-schoice	posts/estimate-expectation-schoice/estimate-expectation-schoice.rmd	normal	-	Ungewissheit des Mittelwerts und Streuung einzelner Werte sind zu unterscheiden.
+eti-hdi	posts/eti-hdi/index.qmd	normal	-	Aus der schiefen Post-Verteilung folgt der Unterschied von ETI und HDI.
+eti-p-vs-q-schoice	posts/eti-p-vs-q-schoice/eti-p-vs-q-schoice.rmd	normal	-	Einzelfrage: Das ETI sucht Quantile zu vorgegebener Wahrscheinlichkeit.
+euro-bayes	posts/euro-bayes/euro-bayes.rmd	normal	-	Bayes-Gitter nach bekanntem Schema; Hypothesen, Priori und Vorgehen sind vorgegeben.
+evidenz-funktion-schoice	posts/evidenz-funktion-schoice/evidenz-funktion-schoice.rmd	normal	-	Einzelne Verständnisfrage zur Normierung durch die Evidenz in der Bayes-Formel.
+evidenz-maschinen-schoice	posts/evidenz-maschinen-schoice/evidenz-maschinen-schoice.rmd	normal	-	Totale Wahrscheinlichkeit als gewichtete Summe; ein Standardansatz.
+exp-prior-95quantil-schoice	posts/exp-prior-95quantil-schoice/exp-prior-95quantil-schoice.rmd	normal	-	Formel ist angegeben, man muss aber den natürlichen Logarithmus ausrechnen.
+exp-priori-lambda-koerpergroesse-num	posts/exp-priori-lambda-koerpergroesse-num/exp-priori-lambda-koerpergroesse-num.rmd	normal	-	Erwartungswert der Exponentialverteilung als Kehrwert der Rate muss verstanden sein.
+exp-tab	posts/exp-tab/index.qmd	trivial	T6	Der Wert ist nur aus Zeile 1 und Spalte 95 % der Tabelle abzulesen.
+exp-tab-schoice	posts/exp-tab-schoice/exp-tab-schoice.rmd	trivial	T6	Der Wert ist nur aus Zeile 1 und Spalte 95 % der Tabelle abzulesen.
+exp-tab2	posts/exp-tab2/index.qmd	normal	-	Man muss wissen, dass das 95%-ETI vom 2.5%- bis zum 97.5%-Quantil reicht.
+exp1	posts/exp1/index.qmd	normal	-	Grundlegende Eigenschaften der Exponentialverteilung muss man kennen.
+exp1-schoice	posts/exp1-schoice/exp1-schoice.rmd	normal	-	Grundlegende Eigenschaften der Exponentialverteilung muss man kennen.
+exp2	posts/exp2/index.qmd	normal	-	Der Zusammenhang von Rate und Mittelwert der Exponentialverteilung muss bekannt sein.
+exp2-schoice	posts/exp2-schoice/exp2-schoice.rmd	normal	-	Der Zusammenhang von Rate und Mittelwert der Exponentialverteilung muss bekannt sein.
+experiment-vs-beobachtung-konfundierung-schoice	posts/experiment-vs-beobachtung-konfundierung-schoice/experiment-vs-beobachtung-konfundierung-schoice.rmd	normal	-	Man muss verstehen, wie Randomisierung Konfundierung verhindert.
+experimente	posts/experimente/experimente.rmd	normal	-	Grundwissen zu Experimenten, Randomisierung und Konfundierung ist nötig.
+expgruppe-vs-kontrollgruppe	posts/expgruppe-vs-kontrollgruppe/expgruppe-vs-kontrollgruppe.rmd	trivial	T1	Dass Vergleichsgruppen sich nur in der Intervention unterscheiden sollen, folgt aus Alltagslogik.
+exponentialverteilung-eigenschaften-schoice	posts/exponentialverteilung-eigenschaften-schoice/exponentialverteilung-eigenschaften-schoice.rmd	normal	-	Definitionsbereich, Parameter und Erwartungswert der Exponentialverteilung muss man kennen.
+exponentialverteilung-median-schoice	posts/exponentialverteilung-median-schoice/exponentialverteilung-median-schoice.rmd	normal	-	Die Medianformel ist nur wiederzuerkennen; Formel und Ergebnis stehen in den Optionen.
+exponentialverteilung-mittelwert-schoice	posts/exponentialverteilung-mittelwert-schoice/exponentialverteilung-mittelwert-schoice.rmd	normal	-	Man muss wissen, dass der Mittelwert der Kehrwert der Rate ist.
+exzessiv-korrelation	posts/exzessiv-korrelation/exzessiv-korrelation.rmd	trivial	T6	Der gesuchte Korrelationswert ist nur aus dem verlinkten Artikel abzulesen.
+exzessiv-samplesize	posts/exzessiv-samplesize/exzessiv-samplesize.rmd	trivial	T6	Die Stichprobengröße ist nur aus dem verlinkten Artikel abzulesen.
+exzessiv1	posts/exzessiv1/exzessiv1.rmd	normal	-	Fachartikel lesen und Aussagen zu interner Konsistenz und Generalisierbarkeit beurteilen.
+fallstudie-excel-r	posts/fallstudie-excel-r/fallstudie-excel-r.qmd	normal	-	Fehlersuche in Excel wird schrittweise angeleitet; der R-Code ist vorgegeben.
+fallstudie-umfrage-aufraeumen	posts/fallstudie-umfrage-aufraeumen/fallstudie-umfrage-aufraeumen.qmd	schwer	S1,S3	Rohdaten mit vielen Fehlerarten selbst einlesen, mehrstufig bereinigen und Entscheidungen begründen.
+falsifik1	posts/falsifik1/falsifik1.rmd	normal	-	Poppers Falsifikationsidee auf Stichprobengröße und Vorhersagegenauigkeit übertragen.
+falsifik2	posts/falsifik2/falsifik2.rmd	normal	-	Grundverständnis von Verifikation, Falsifikation und teils Quantorenschreibweise ist nötig.
+fat-tails-artikel	posts/fat-tails-artikel/fat-tails-artikel.rmd	normal	-	Fachartikel zu Fat Tails recherchieren; der Begriff ist im Text erklärt.
+fattails01	posts/fattails01/fattails01.rmd	normal	-	Einfache Bayes-Box mit zwei Hypothesen; beide Likelihoods und Prioris sind vorgegeben.
+fattails02	posts/fattails02/fattails02.rmd	normal	-	Einfache Bayes-Box mit zwei Hypothesen; beide Likelihoods und Prioris sind vorgegeben.
+file-drawer-argument	posts/file-drawer-argument/file-drawer-argument.rmd	normal	-	Ein Gegenargument zum selektiven Berichten mit Bezug auf Zufallstreffer formulieren.
+file_drawer_problem	posts/file_drawer_problem/file_drawer_problem.rmd	trivial	T2,T4	Der Hinweis auf „selektives Berichten“ verrät die Antwort; die übrigen Optionen sind absurd.
+filter	posts/filter/filter.rmd	normal	-	Die Syntax von filter() mit doppeltem Gleichheitszeichen muss bekannt sein.
+filter-b	posts/filter-b/filter-b.rmd	normal	-	Die Syntax von filter() mit dem Und-Operator muss bekannt sein.
+filter-na1	posts/filter-na1/filter-na1.rmd	normal	-	Ein Standardaufruf wie drop_na() genügt.
+filter-na2	posts/filter-na2/filter-na2.rmd	normal	-	Eine kurze Pipe mit filter() und complete.cases() genügt.
+filter-na3	posts/filter-na3/filter-na3.rmd	normal	-	Kurze Pipe zum Filtern fehlender Werte und Ausgeben der Spalten.
+filter-na4	posts/filter-na4/filter-na4.rmd	normal	-	Ein Standardaufruf wie vis_dat() genügt.
+filter-na5	posts/filter-na5/filter-na5.rmd	normal	-	Der kurze Aufruf rowSums(is.na(d)) genügt.
+filter01	posts/filter01/filter01.rmd	normal	-	Datensatz mit zwei Bedingungen filtern und die Zeilen zählen.
+filter_logik	posts/filter_logik/filter_logik.rmd	trivial	T2	„Gleichzeitig“ im Text passt wörtlich zur Option mit UND.
+filter_syntax	posts/filter_syntax/filter_syntax.rmd	normal	-	Die Bedeutung der dplyr-Verben muss bekannt sein.
+finde-prior	posts/finde-prior/index.qmd	normal	-	Likelihood und Prioris sind in der Modellschreibweise zuzuordnen.
+fleiss-macht-bloed-berkson-schoice	posts/fleiss-macht-bloed-berkson-schoice/fleiss-macht-bloed-berkson-schoice.rmd	normal	-	Einzelfrage: studium ist als Kollisionsvariable zu erkennen, die Situation ist erklärt.
+flex-vs-nichtflex-methode	posts/flex-vs-nichtflex-methode/flex-vs-nichtflex-methode.rmd	normal	-	Einzelfrage zu Verzerrung und Varianz flexibler Algorithmen.
+flex-vs-nichtflex-methode2	posts/flex-vs-nichtflex-methode2/flex-vs-nichtflex-methode2.rmd	normal	-	Einzelfrage zum Overfitting flexibler Algorithmen bei kleinen Stichproben.
+flex-vs-nichtflex-methode3	posts/flex-vs-nichtflex-methode3/flex-vs-nichtflex-methode3.rmd	normal	-	Einzelfrage zur Varianz flexibler Algorithmen bei hoher Fehlerstreuung.
+flights-delay	posts/flights-delay/index.qmd	schwer	S1,S3	Vollständige Prognosemodellierung mit Datenaufteilung, mehreren Modellen, fehlenden Werten und Testgüte.
+flights-delay-simplified	posts/flights-delay-simplified/index.qmd	schwer	S1,S3	Prognosemodellierung mit Variablenauswahl, Datenaufteilung, mehreren Modellen und Güte im Testdatensatz.
+flights-geom_point-geom-lm	posts/flights-geom_point-geom-lm/flights-geom_point-geom-lm.rmd	normal	-	Fünf kurze ggplot-Codes sind mit dem gezeigten Diagramm abzugleichen.
+flights-geovis	posts_buggy/flights-geovis/flights-geovis.rmd	normal	-	Unfertiger Aufgabenentwurf; die Optionen erfordern Begriffswissen zu Erklärungsarten.
+flights-yacsda-eda	posts/flights-yacsda-eda/index.qmd	schwer	S1,S3	Umfangreiche explorative Analyse mit vielen mehrstufigen Pipes, Extremwerten und Gruppenvergleichen.
+fofrage-regrformel	posts/fofrage-regrformel/index.qmd	normal	-	Die Formelsyntax für Haupteffekte und Interaktion in R muss bekannt sein.
+fofrage-regrformel-schoice	posts/fofrage-regrformel-schoice/fofrage-regrformel-schoice.rmd	normal	-	Die Formelsyntax für Haupteffekte und Interaktion in R muss bekannt sein.
+fofrage-regrformel2	posts/fofrage-regrformel2/index.qmd	normal	-	Modell mit Interaktionsterm auswählen und prüfen, ob dessen Intervall die Null enthält.
+fofrage-regrformel2-schoice	posts/fofrage-regrformel2-schoice/fofrage-regrformel2-schoice.rmd	normal	-	Nur die Regressionsformel mit Haupteffekten und Interaktion ist zu erkennen.
+frequentismus-bayes-unterschied-schoice	posts/frequentismus-bayes-unterschied-schoice/frequentismus-bayes-unterschied-schoice.rmd	normal	-	Grundlegende Unterschiede zwischen Frequentismus und Bayes-Inferenz muss man kennen.
+fun1	posts/fun1/index.qmd	normal	-	Eine beliebige, einfache R-Funktion schreiben und beschreiben.
+funktionsargumente	posts/funktionsargumente/funktionsargumente.rmd	normal	-	Man muss die Bedeutung von Voreinstellungen bei R-Funktionen kennen.
+funktionsargumente_defaults	posts/funktionsargumente_defaults/funktionsargumente_defaults.rmd	normal	-	Man muss wissen, dass R nicht angegebene Argumente mit Defaults füllt.
+funs-is-binary	posts/funs-is-binary/funs-is-binary.rmd	normal	-	Kurze Funktion; Algorithmus und Hilfsfunktion unique() sind vorgegeben.
+funs-na-n	posts/funs-na-n/funs-na-n.rmd	normal	-	Kurze Funktion um den Standardausdruck sum(is.na(x)).
+gauss-modell-struktur-schoice	posts/gauss-modell-struktur-schoice/gauss-modell-struktur-schoice.rmd	normal	-	Man muss Priori und Likelihood in der Modellnotation unterscheiden können.
+gem-wskt1	posts/gem-wskt1/gem-wskt1.rmd	normal	-	Eine Zellenhäufigkeit durch die Gesamtzahl teilen; Begriff der gemeinsamen Wahrscheinlichkeit nötig.
+gem-wskt1-schoice	posts_buggy/gem-wskt1-schoice/gem-wskt1-schoice.rmd	normal	-	Gemeinsame statt bedingter Wahrscheinlichkeit aus der Kontingenztabelle berechnen.
+gem-wskt1-schoice-fix	posts/gem-wskt1-schoice-fix/gem-wskt1-schoice-fix.rmd	normal	-	Gemeinsame statt bedingter Wahrscheinlichkeit aus der Kontingenztabelle berechnen.
+gem-wskt2	posts/gem-wskt2/gem-wskt2.qmd	normal	-	Vier gleichartige Produkte aus Rand- und bedingten Wahrscheinlichkeiten, Standard-Multiplikationssatz.
+gem-wskt2-schoice	posts/gem-wskt2-schoice/gem-wskt2-schoice.rmd	normal	-	Schon ein Produkt nach dem Multiplikationssatz identifiziert die richtige Tabelle.
+gem-wskt3	posts/gem-wskt3/gem-wskt3.qmd	normal	-	Eine gemeinsame Wahrscheinlichkeit per Multiplikationssatz, ggf. mit Komplement.
+gem-wskt4	posts/gem-wskt4/index.qmd	trivial	T1	Gerade Würfelzahlen größer als 3 abzählen; die Schnittmenge wird im Text erklärt.
+gem-wskt4-schoice	posts/gem-wskt4-schoice/gem-wskt4-schoice.rmd	trivial	T1	Gerade Würfelzahlen größer als 3 abzählen; die Schnittmenge wird im Text erklärt.
+gemeinsame-post-verteilung-schoice	posts/gemeinsame-post-verteilung-schoice/gemeinsame-post-verteilung-schoice.rmd	normal	-	Verständnis von gemeinsamer Post-Verteilung und Randverteilungen nötig.
+generalisieren-population	posts/generalisieren-population/generalisieren-population.rmd	normal	-	Zufallsziehung muss von Randomisierung und der Faustregel n>30 unterschieden werden.
+genial	posts/genial/index.qmd	schwer	S2,W1	Bayes-Formel ohne vorgegebenen Ansatz; das kleine Ergebnis (0.08) überrascht.
+genial-schoice	posts/genial-schoice/genial-schoice.rmd	schwer	S2,W1	Bayes-Formel ohne vorgegebenen Ansatz; das kleine Ergebnis (0.08) überrascht.
+germeval-sent-wordvec-elasticnet	posts/germeval-sent-wordvec-elasticnet/germeval-sent-wordvec-elasticnet.qmd	schwer	S3	Tidymodels-Pipeline mit Text-Features, Word-Vektoren und Tuning des Elasticnets selbst schreiben.
+germeval-sent-wordvec-glm	posts/germeval-sent-wordvec-glm/germeval-sent-wordvec-glm.qmd	schwer	S3	Tidymodels-Pipeline mit Sentiments und Word-Vektoren als Feature-Engineering selbst schreiben.
+germeval-sent-wordvec-rf-plain	posts/germeval-sent-wordvec-rf-plain/germeval-sent-wordvec-rf-plain.qmd	schwer	S3	Rezept vorab backen und Tidymodels-Pipeline mit Tuning selbst schreiben.
+germeval-sent-wordvec-rf-tune	posts/germeval-sent-wordvec-rf-tune/germeval-sent-wordvec-rf-tune.qmd	schwer	S3	Random Forest mit Word-Vektoren aufsetzen sowie `mtry` und `min_n` tunen.
+germeval-sent-wordvec-xgb	posts/germeval-sent-wordvec-xgb/germeval-sent-wordvec-xgb.qmd	schwer	S3	XGB-Pipeline mit Sentiments und Word-Vektoren als Feature-Engineering selbst schreiben.
+germeval-sent-wordvec-xgb-parallel	posts/germeval-sent-wordvec-xgb-parallel/germeval-sent-wordvec-xgb-parallel.qmd	schwer	S3	XGB-Textpipeline schreiben und zusätzlich Parallelisierung mit Zeitmessung einbauen.
+germeval-sent-wordvec-xgb-plain	posts/germeval-sent-wordvec-xgb-plain/germeval-sent-wordvec-xgb-plain.qmd	schwer	S3	Rezept preppen und backen, dann XGB-Pipeline mit Plain-Rezept aufsetzen.
+germeval-sent-wordvec-xgb-tune	posts/germeval-sent-wordvec-xgb-tune/germeval-sent-wordvec-xgb-tune.qmd	schwer	S3	XGB-Textpipeline mit Tuning von Lernrate und Baumtiefe selbst schreiben.
+germeval-senti01	posts/germeval-senti01/germeval-senti01.qmd	schwer	S3	Sentiment-Analyse muss als eigener Rezeptschritt in eine Tidymodels-Pipeline eingebaut werden.
+germeval-textfeatures01	posts_buggy/germeval-textfeatures01/germeval-textfeatures01.qmd	schwer	S3	Textfeatures müssen als Rezeptschritt in eine Tidymodels-Klassifikation eingebaut werden.
+germeval01-textfeatures	posts_buggy/germeval01-textfeatures/germeval01-textfeatures.qmd	normal	-	Ein einzelner Funktionsaufruf aus dem genannten Paket `textfeatures` genügt.
+germeval02	posts/germeval02/germeval02.qmd	schwer	S3,W2	Sentimentanalyse mit mehreren selbst gewählten Verfahren und mehrstufiger Textverarbeitung programmieren.
+germeval03	posts_buggy/germeval03/germeval03.qmd	schwer	S3	Tidymodels-Pipeline mit Sentiments als Feature-Engineering selbst schreiben.
+germeval04	posts_buggy/germeval04/germeval04.qmd	schwer	S3	Textklassifikation mit Sentiments, Textfeatures, Kreuzvalidierung und Tuning selbst schreiben.
+germeval05	posts/germeval05/germeval05.qmd	schwer	S3	Tidymodels-Pipeline mit Tokenisierung und Word-Embeddings selbst schreiben.
+germeval06	posts/germeval06/germeval06.qmd	schwer	S3	Tidymodels-Pipeline mit Tokenisierung und Glove-Embeddings selbst schreiben.
+germeval07	posts/germeval07/germeval07.qmd	schwer	S3	Deutsche Word-Vektoren importieren und in eine Tidymodels-Pipeline einbauen.
+germeval08-extract-spacy	posts/germeval08-extract-spacy/germeval08-extract-spacy.qmd	schwer	S3	Mehrstufige Extraktion von Wortvektoren mit SpaCy in Python selbst programmieren.
+germeval08-schimpf	posts/germeval08-schimpf/germeval08-schimpf.qmd	schwer	S3	Schimpfwort-Lexikon als eigenen Rezeptschritt in eine Tidymodels-Pipeline einbauen.
+germeval09-tfidf	posts/germeval09-tfidf/germeval09-tfidf.qmd	schwer	S3	Tidymodels-Pipeline mit Tokenisierung und tf-idf-Schritten selbst schreiben.
+germeval10-wordvec-rf	posts/germeval10-wordvec-rf/germeval10-wordvec-rf.qmd	schwer	S3	Pipeline mit Word-Embeddings und getuntem Random Forest selbst schreiben.
+gespenster-dag-schoice	posts/gespenster-dag-schoice/gespenster-dag-schoice.rmd	normal	-	Kollisionsrolle von E steht im Text; man muss nur die Folge der Kontrolle kennen.
+ggplot-prog	posts/ggplot-prog/ggplot-prog.rmd	schwer	S3	Eigene Plotfunktion schreiben und per `map()` über alle Spalten iterieren.
+ggstatsplot01	posts/ggstatsplot01/ggstatsplot01.rmd	normal	-	Ein Standardaufruf von `ggbetweenstats()` mit genannten Variablen genügt.
+gini-plot	posts/gini-plot/gini-plot.rmd	normal	-	Eine bekannte Formel auf einem Wertebereich berechnen und plotten.
+gleichverteilung-dichte-schoice	posts/gleichverteilung-dichte-schoice/gleichverteilung-dichte-schoice.rmd	normal	-	Man muss die Formel der Dichte, 1/(b-a), kennen und einsetzen.
+gleichverteilung-eigenschaften-schoice	posts/gleichverteilung-eigenschaften-schoice/gleichverteilung-eigenschaften-schoice.rmd	normal	-	Man muss Dichte und Punktwahrscheinlichkeit bei stetigen Verteilungen unterscheiden.
+glm-linear-transf	posts/glm-linear-transf/glm-linear-transf.rmd	normal	-	Wirkung einer Einheitenumrechnung auf Achsenabschnitt und Steigung; Standardmodelle zum Nachrechnen genügen.
+glm-linear-transf-tidymodels	posts/glm-linear-transf-tidymodels/glm-linear-transf-tidymodels.rmd	schwer	S3	Tidymodels-Klassifikation mit Rezept, wiederholter Kreuzvalidierung und mehreren Gütemaßen selbst schreiben.
+glm-linkfunktion-aufgabe-schoice	posts/glm-linkfunktion-aufgabe-schoice/glm-linkfunktion-aufgabe-schoice.rmd	normal	-	Einzelfrage zur Rolle der Linkfunktion unter den drei GLM-Bausteinen.
+globus-bin	posts/globus-bin/index.qmd	normal	-	Binomialverteilung mit einem Standardaufruf von `dbinom()` berechnen.
+globus-bin2	posts/globus-bin2/index.qmd	normal	-	Binomialverteilung mit einem Standardaufruf von `dbinom()` berechnen.
+globus1	posts/globus1/index.qmd	normal	-	Eine Binomialwahrscheinlichkeit mit `dbinom()` oder bekannter Formel berechnen.
+globus2	posts/globus2/index.qmd	normal	-	Binomialwahrscheinlichkeit für neun von neun Treffern, also 0.7 hoch 9.
+globus2-schoice	posts/globus2-schoice/globus2-schoice.rmd	normal	-	Binomialwahrscheinlichkeit für neun von neun Treffern, also 0.7 hoch 9.
+globus3	posts/globus3/index.qmd	trivial	T1	Bei sicherem Wasser (π=1) sind nur 6 von 9 Treffern offensichtlich unmöglich.
+griech-buchstaben	posts/griech-buchstaben/griech-buchstaben.rmd	normal	-	Gelerntes Wissen über griechische Symbole für Populationsparameter.
+griech-buchstaben-inferenz	posts/griech-buchstaben-inferenz/griech-buchstaben-inferenz.rmd	normal	-	Gelerntes Wissen über griechische Symbole für Populationsparameter.
+griech-buchstaben-schoice	posts/griech-buchstaben-schoice/griech-buchstaben-schoice.rmd	normal	-	Gelerntes Wissen über griechische Symbole für Populationsparameter.
+groesse01	posts/groesse01/groesse01.qmd	schwer	S1,S3	Bayes-Box über ein Gitter aus zwei Parametern samt Likelihood selbst programmieren.
+groesse02	posts/groesse02/groesse02.qmd	schwer	S1,S3	Bayes-Box über zwei Parameter programmieren und daraus Post-Stichproben ziehen.
+groesse03	posts/groesse03/index.qmd	normal	-	Prüfen, ob 178.4 im Intervall der gegebenen Modellausgabe liegt.
+groesse04	posts/groesse04/index.qmd	normal	-	Differenz der Intervallgrenzen aus der Parametertabelle; die richtige Zeile muss man kennen.
+group_summarise	posts/group_summarise/group_summarise.rmd	normal	-	Man muss die dplyr-Funktionen `summarise()` und `mutate()` unterscheiden.
+groupby	posts/groupby/groupby.rmd	normal	-	Grundwissen zur Wirkung von `group_by()` in einer Pipeline.
+groupby1	posts/groupby1/groupby1.rmd	normal	-	Kurze dplyr-Pipelines vergleichen und benannte Gruppierungsspalte erkennen.
+gruppen_modell_vorteil	posts/gruppen_modell_vorteil/gruppen_modell_vorteil.rmd	trivial	T2,T4	Die Frage nennt die Residuen, und nur die richtige Option handelt davon.
+gruppenvergleich-regression	posts/gruppenvergleich-regression/index.qmd	normal	-	Man muss den t-Test als Spezialfall der Regression kennen.
+gruppenvergleich-regression-schoice	posts/gruppenvergleich-regression-schoice/gruppenvergleich-regression-schoice.rmd	normal	-	Man muss den t-Test als Spezialfall der Regression kennen.
+guete_streuung	posts/guete_streuung/guete_streuung.rmd	trivial	T1	Dass geringe Streuung verlässlichere Vorhersagen bedeutet, sagt schon der Alltagsverstand.
+haeufigkeit01	posts/haeufigkeit01/haeufigkeit01.rmd	normal	-	Häufigkeiten mit `count()` auszählen und Gruppenzahl multiplizieren.
+haeufigkeit02	posts/haeufigkeit02/haeufigkeit02.rmd	normal	-	Man muss gefüllte Balkendiagramme lesen und Zusammenhangsstärke vergleichen.
+halbe-normalverteilung-eigenschaften-schoice	posts/halbe-normalverteilung-eigenschaften-schoice/halbe-normalverteilung-eigenschaften-schoice.rmd	normal	-	Definition der halben Normalverteilung und Lage ihres Mittelwerts nötig.
+hdi-definition-schoice	posts/hdi-definition-schoice/hdi-definition-schoice.rmd	normal	-	Definition des HDI in Abgrenzung zum Perzentilintervall.
+heatmap	posts/heatmap/heatmap.rmd	normal	-	Man muss Heatmap, Skalenniveau und Kontingenztabelle zusammenbringen.
+heatmap-mosaic	posts/heatmap-mosaic/heatmap-mosaic.rmd	normal	-	Man muss Heatmap, Skalenniveau und Kontingenztabelle zusammenbringen.
+hintertuer	posts/hintertuer/hintertuer.qmd	schwer	S4,W1	DAG mit Mediator, der zugleich Kollisionsvariable ist, und direktem Effekt analysieren.
+hintertuer-definition-schoice	posts/hintertuer-definition-schoice/hintertuer-definition-schoice.rmd	normal	-	Einzelfrage zur Definition der Hintertür und der Pfeilrichtung.
+histogramm-in-boxplot	posts/histogramm-in-boxplot/histogramm-in-boxplot.rmd	normal	-	Verteilungsform und Skala zwischen Histogramm und Boxplot übertragen.
+ho-schema	posts_buggy/ho-schema/ho-schema.rmd	normal	-	Gelerntes Begriffswissen zum Hempel-Oppenheim-Schema.
+ho-schema1a	posts/ho-schema1a/ho-schema1a.rmd	normal	-	Gelerntes Begriffswissen zum Hempel-Oppenheim-Schema.
+hyp-women-01	posts/hyp-women-01/hyp-women-01.rmd	normal	-	Standardmodell mit `stan_glm()` und Anteil der Post-Stichproben auszählen.
+hyp-women-02	posts/hyp-women-02/hyp-women-02.rmd	normal	-	Standardmodell rechnen und vorgegebene Entscheidungsregel auf den Post-Anteil anwenden.
+hyp-women-03	posts/hyp-women-03/hyp-women-03.rmd	schwer	S1,S3	Aus der Posterior-Prädiktiv-Verteilung simulierte Einzelpersonen vergleichen statt Mittelwerte.
+hyp-women-04	posts/hyp-women-04/hyp-women-04.rmd	normal	-	Standardmodell und ein `rope()`-Aufruf mit vorgegebener Grenze genügen.
+hyp-women-05	posts/hyp-women-05/hyp-women-05.rmd	normal	-	Standardmodell rechnen und Median von `bayes_R2()` mit 0.10 vergleichen.
+hyp-women-06	posts/hyp-women-06/hyp-women-06.rmd	schwer	S1	Post-Stichproben, gepoolte SD und Cohens d müssen selbst zusammengesetzt werden.
+implikation1	posts/implikation1/implikation1.rmd	normal	-	Wahrheitstafel der Implikation muss bekannt sein.
+implikation1-babynames	posts/implikation1-babynames/implikation1-babynames.rmd	normal	-	Wahrheitstafel der Implikation muss bekannt sein.
+import-data	posts/import-data/index.qmd	normal	-	CSV-Datei herunterladen, in R importieren und einen Wert ablesen.
+import-mtcars	posts/import-mtcars/import-mtcars.rmd	normal	-	CSV-Datei in R importieren und einen Wert ablesen.
+import-xls	posts/import-xls/import-xls.qmd	normal	-	Excel-Datei mit einem Standardaufruf in R importieren.
+ims-kap-04-01	posts/ims-kap-04-01/ims-kap-04-01.rmd	normal	-	Man muss wissen, dass Prädiktoren jedes Skalenniveau haben dürfen.
+ims-kap-04-02	posts/ims-kap-04-02/ims-kap-04-02.rmd	normal	-	Numerische Variable im `glimpse()`-Auszug erkennen; Begriff Indikatorvariable nötig.
+ims-kap-04-03	posts/ims-kap-04-03/ims-kap-04-03.rmd	normal	-	Anzahl der Faktorstufen im Datensatz mit einfachem R-Code nachsehen.
+ims-kap-04-04	posts/ims-kap-04-04/ims-kap-04-04.rmd	normal	-	Modellgleichung in die Syntax eines `lm()`-Aufrufs übersetzen.
+ims-kap-04-05	posts/ims-kap-04-05/ims-kap-04-05.rmd	normal	-	Achsenabschnitt mit Referenzkategorie in der Regressionstabelle deuten.
+ims-kap-04-06	posts/ims-kap-04-06/ims-kap-04-06.rmd	normal	-	Parallele Regressionsgeraden im Diagramm erkennen und Modellvariablen zählen.
+indifferenz-p	posts/indifferenz-p/indifferenz-p.qmd	trivial	T1	Münze in einer von zwei Händen: 1/2 ergibt sich aus dem Alltagsverstand.
+induktionsprinzip	posts/induktionsprinzip/induktionsprinzip.rmd	normal	-	Begriffe analytischer Satz, Deduktion und Induktion müssen bekannt sein.
+induktive-verallgemeinerung	posts/induktive-verallgemeinerung/induktive-verallgemeinerung.rmd	normal	-	Bedeutung von Existenz- und Allquantor muss bekannt sein.
+inferenz-fuer-alle	posts/inferenz-fuer-alle/inferenz-fuer-alle.rmd	normal	-	Grundverständnis von Zweck und Grenzen der Inferenzstatistik nötig.
+inferenz-ungewissheit-notwendig-schoice	posts/inferenz-ungewissheit-notwendig-schoice/inferenz-ungewissheit-notwendig-schoice.rmd	trivial	T1	Dass eine Stichprobe nicht die ganze Population zeigt, ist Alltagslogik.
+interaktion	posts/interaktion/interaktion.rmd	normal	-	Nicht-parallele Geraden als Interaktionseffekt deuten, zentraler Kapitelinhalt.
+interaktion-falsch-interpretiert-schoice	posts/interaktion-falsch-interpretiert-schoice/interaktion-falsch-interpretiert-schoice.rmd	schwer	W4,W5	Haupteffekt im Interaktionsmodell gilt nur bei `hp=0`; Distraktor ist die klassische Fehldeutung.
+interaktion-konzept-schoice	posts/interaktion-konzept-schoice/interaktion-konzept-schoice.rmd	normal	-	Einzelfrage zur Definition der Interaktion über unterschiedliche Steigungen.
+interaktionseffekt1	posts/interaktionseffekt1/interaktionseffekt1.rmd	normal	-	Diagramm mit annähernd parallelen Geraden als fehlende Interaktion erkennen.
+intercept_m	posts/intercept_m/intercept_m.rmd	trivial	T2	Der Hinweis nennt die Stelle x=0; nur eine Option handelt von null Stunden.
+interpret-ci	posts/interpret-ci/index.qmd	normal	-	Einzelfrage zur bayesianischen gegenüber der frequentistischen Intervalldeutung.
+interpret-ci-schoice	posts/interpret-ci-schoice/interpret-ci-schoice.rmd	normal	-	Einzelfrage zur bayesianischen gegenüber der frequentistischen Intervalldeutung.
+interpret-ci2	posts/interpret-ci2/index.qmd	normal	-	Einzelfrage zur bayesianischen gegenüber der frequentistischen Intervalldeutung.
+interpret-koeff	posts/interpret-koeff/interpret-koeff.rmd	normal	-	Achsenabschnitt und Steigung einer einfachen Regression deuten.
+interpret-koeff-lm	posts/interpret-koeff-lm/interpret-koeff-lm.rmd	normal	-	Achsenabschnitt und Steigung einer einfachen Regression deuten.
+interpret-koeff-schoice	posts/interpret-koeff-schoice/interpret-koeff-schoice.rmd	normal	-	Steigung einer einfachen Regression aus der Tabelle deuten.
+iq-studentis	posts/iq-studentis/iq-studentis.rmd	schwer	S3	Prior-Prädiktiv-Verteilung mit verschachtelten Zufallsziehungen selbst simulieren und befragen.
+iq01	posts/iq01/iq01.qmd	normal	-	Einfache Simulation mit `rnorm()` und Auszählen eines Anteils.
+iq01a	posts/iq01a/index.qmd	normal	-	Eine Normalverteilungswahrscheinlichkeit mit einem `pnorm()`-Aufruf berechnen.
+iq02	posts/iq02/iq02.qmd	normal	-	Zwei Streuungseinheiten in IQ 130 übersetzen, dann einfach simulieren.
+iq02a	posts/iq02a/index.qmd	normal	-	Zwei Streuungseinheiten in IQ 130 übersetzen, dann ein `pnorm()`-Aufruf.
+iq03	posts/iq03/iq03.qmd	normal	-	Einfache Simulation mit `rnorm()` und Auszählen eines Anteils.
+iq03a	posts/iq03a/index.qmd	normal	-	Symmetrie der Normalverteilung oder ein `pnorm()`-Aufruf liefert 0.5.
+iq04	posts/iq04/iq04.qmd	normal	-	Einfache Simulation und ein Quantil mit `quantile()` bestimmen.
+iq05	posts/iq05/iq05.qmd	normal	-	Einfache Simulation und ein Quantil mit `quantile()` bestimmen.
+iq06	posts/iq06/iq06.qmd	normal	-	Einfache Simulation und Anteil innerhalb einer Streuungseinheit auszählen.
+iq07	posts/iq07/iq07.qmd	normal	-	Zwei einfache Simulationen zusammenfügen und einen Anteil auszählen.
+iq08	posts/iq08/iq08.qmd	normal	-	Zwei unabhängige Variablen simulieren und eine UND-Bedingung auszählen.
+iq09	posts/iq09/iq09.qmd	schwer	S1,W2	Hypothesenvergleich per Simulation ohne vorgegebenen Weg selbst entwerfen und auswerten.
+iq10	posts/iq10/iq10.qmd	schwer	S3	Bayes-Box, Posteriori-Stichproben und Intervallanteil müssen selbst in R programmiert werden.
+joins	posts/joins/joins.rmd	normal	-	Join-Typen muss man kennen und im Diagramm wiedererkennen.
+k-coins-k-hits	posts/k-coins-k-hits/k-coins-k-hits.qmd	normal	-	Einmalige Anwendung der Multiplikationsregel für unabhängige Ereignisse.
+k-coins-nicht-k-hits	posts/k-coins-nicht-k-hits/k-coins-nicht-k-hits.rmd	normal	-	Multiplikationsregel plus Gegenwahrscheinlichkeit, zwei kurze Standardschritte.
+kaefer1	posts/kaefer1/kaefer1.qmd	schwer	S2	Bayes-Formel mit drei Hypothesen selbst ansetzen und normieren.
+kaefer1-schoice	posts/kaefer1-schoice/kaefer1-schoice.rmd	schwer	S2	Bayes-Formel mit drei Hypothesen selbst ansetzen und normieren.
+kaefer2	posts/kaefer2/kaefer2.qmd	schwer	S2	Bayes-Formel mit drei Hypothesen selbst ansetzen und normieren.
+kausal	posts/kausal/kausal.qmd	schwer	S4	Mediator oder Konfundierer erkennen und daraus die Regressionsformel für den totalen Effekt ableiten.
+kausal-bedrooms1	posts/kausal-bedrooms1/kausal-bedrooms1.rmd	schwer	S4	DAG lesen, zwei passende Regressionsmodelle ableiten und Koeffizienten als Effekte deuten.
+kausal-einfach	posts/kausal-einfach/kausal-einfach.rmd	trivial	T1	Haiangriffe und Eisverkauf: Mit gesundem Menschenverstand ist die Scheinkorrelation klar.
+kausal-simu1	posts/kausal-simu1/kausal-simu1.rmd	normal	-	Simulation ist vorgegeben; nur Korrelation berechnen und Scheinzusammenhang erklären.
+kausal01	posts/kausal01/kausal01.rmd	schwer	S4,W1	Doppelpfeile als verdeckte Konfundierung übersetzen und m als Kollisionsvariable erkennen.
+kausal02	posts/kausal02/kausal02.rmd	normal	-	Einfache Konfundierung mit drei Variablen im DAG erkennen.
+kausal03	posts/kausal03/kausal03.rmd	schwer	S1	Mehrere verschachtelte Hintertürpfade finden und gemeinsam blockieren.
+kausal04	posts/kausal04/kausal04.rmd	normal	-	Nur ein Hintertürpfad ist zu finden; Mediator bleibt unkontrolliert.
+kausal05	posts/kausal05/kausal05.rmd	normal	-	Standardfall der Kollisionsverzerrung im Dreier-DAG erkennen.
+kausal06	posts/kausal06/kausal06.rmd	schwer	W1,W3	Kollisionsverzerrung ist auf den Nachfahren der Kollisionsvariable zu übertragen.
+kausal07	posts/kausal07/kausal07.rmd	normal	-	Mediator im DAG erkennen, der nicht kontrolliert werden darf.
+kausal08	posts/kausal08/kausal08.rmd	normal	-	Ein einziger Hintertürpfad mit zwei möglichen Blockadestellen.
+kausal09	posts/kausal09/kausal09.rmd	normal	-	Eine Kollisionsvariable im gezeichneten DAG an den Pfeilen erkennen.
+kausal10	posts/kausal10/kausal10.rmd	schwer	S4	Kollisionsbias durch Stratifizierung, latente Variable und Schließen des geöffneten Pfads sind zu verknüpfen.
+kausal13	posts/kausal13/kausal13.rmd	schwer	S4	Mediator oder Konfundierer erkennen und daraus die Regressionsformel für den totalen Effekt ableiten.
+kausal20	posts/kausal20/kausal20.rmd	normal	-	Kleiner DAG mit einem einzigen Konfundierer zwischen UV und AV.
+kausal21	posts/kausal21/kausal21.rmd	schwer	S1	Viele Pfade im DAG mit sieben Variablen einzeln auf Offenheit prüfen.
+kausal22	posts/kausal22/kausal22.rmd	schwer	S1	Offenen Hintertürpfad unter mehreren Kollisionspfaden im DAG mit sieben Variablen finden.
+kausal23	posts/kausal23/kausal23.rmd	schwer	S1,W1	Dichter DAG, Pfeil läuft von AV zu UV; Unlösbarkeit muss man erkennen.
+kausal24	posts/kausal24/kausal24.rmd	schwer	S1	Sehr dichter DAG mit acht Variablen; sechs Konfundierer sind zu bestimmen.
+kausal25	posts/kausal25/kausal25.rmd	normal	-	UV hat keine Kanten, also ist nichts zu kontrollieren.
+kausal26	posts/kausal26/kausal26.rmd	schwer	S1	Mehrere Hintertürpfade finden und gemeinsamen Blockadeknoten im DAG mit sieben Variablen bestimmen.
+kausal27	posts/kausal27/kausal27.rmd	normal	-	Auf die UV zeigt kein Pfeil, daher gibt es keine Hintertür.
+kausal28	posts/kausal28/kausal28.rmd	schwer	S1	Sehr dichter DAG mit acht Variablen; sechs Konfundierer sind zu bestimmen.
+kausal29	posts/kausal29/kausal29.rmd	normal	-	Kleiner DAG ohne Hintertür; Mediator und Kollisionspfad sind zu erkennen.
+kausal_corona_glatze	posts/kausal_corona_glatze/kausal_corona_glatze.rmd	normal	-	Alter als gemeinsame Ursache selbst finden; das Storchbeispiel gibt das Muster vor.
+kausale-verben	posts/kausale-verben/kausale-verben.rmd	normal	-	Kausale von statistischen Formulierungen unterscheiden, etwa „statistischer Effekt“ und „reallokiert“.
+kausale-verben_schoice	posts/kausale-verben_schoice/kausale-verben_schoice.rmd	normal	-	Kausale Formulierung vom statistischen Effekt unterscheiden, das braucht Begriffswissen.
+kauslalinterp	posts/kauslalinterp/kauslalinterp.rmd	trivial	T3	„Kausal“ verweist direkt auf die Option mit Ursache-Wirkungs-Beziehungen und Kausalmodell.
+kekse01	posts/kekse01/kekse01.rmd	schwer	S2	Prioris und Likelihoods aus dem Text ableiten und die Bayes-Formel selbst ansetzen.
+kekse01-schoice	posts/kekse01-schoice/kekse01-schoice.rmd	schwer	S2	Prioris und Likelihoods aus dem Text ableiten und die Bayes-Formel selbst ansetzen.
+kekse02	posts/kekse02/kekse02.qmd	schwer	S2	Bayes-Gitter für viele Schüsseln selbst ansetzen und normieren.
+kekse03	posts/kekse03/index.qmd	schwer	S2	Ungleiche Prioris aus drei Schalen ableiten und die Bayes-Formel selbst ansetzen.
+kennwert-robust	posts/kennwert-robust/kennwert-robust.rmd	normal	-	Fachbegriff „robust“ muss bekannt sein.
+kennwert-robust2	posts/kennwert-robust2/kennwert-robust2.rmd	normal	-	Fachbegriff „robust“ und Eigenschaften des Interquartilsabstands müssen bekannt sein.
+kettenregel-papst-fehlschluss-schoice	posts/kettenregel-papst-fehlschluss-schoice/kettenregel-papst-fehlschluss-schoice.rmd	normal	-	Die Rechenwege stehen in den Optionen; die Bayes-Formel muss nur erkannt werden.
+ki-interpretation-bayes-freq-schoice	posts/ki-interpretation-bayes-freq-schoice/ki-interpretation-bayes-freq-schoice.rmd	normal	-	Einzelfrage zur gelernten Deutung des frequentistischen Konfidenzintervalls.
+ki_code_pruefen	posts/ki_code_pruefen/ki_code_pruefen.rmd	trivial	T1	Uneinheitliche Schreibweisen findet man naheliegend beim Ansehen der Kategorien.
+ki_filter_reihenfolge	posts/ki_filter_reihenfolge/ki_filter_reihenfolge.rmd	normal	-	Kurze Pipe lesen und Reihenfolge von summarise und filter verstehen.
+klausur-raten	posts/klausur-raten/klausur-raten.qmd	normal	-	Binomialwahrscheinlichkeit mit einem Standardaufruf von dbinom berechnen.
+klausuren-bestehen	posts/klausuren-bestehen/klausuren-bestehen.qmd	normal	-	Gegenwahrscheinlichkeit oder Additionssatz bei Unabhängigkeit, zwei kurze Schritte.
+klausuren-bestehen-schoice	posts/klausuren-bestehen-schoice/klausuren-bestehen-schoice.rmd	normal	-	Gegenwahrscheinlichkeit oder Additionssatz bei Unabhängigkeit, zwei kurze Schritte.
+kleine-grosse-welt-schoice	posts/kleine-grosse-welt-schoice/kleine-grosse-welt-schoice.rmd	normal	-	Das Begriffspaar kleine und große Welt muss man gelernt haben.
+knn-ames01	posts/knn-ames01/knn-ames01.qmd	schwer	S3	Vollständigen tidymodels-Workflow mit Tuning und Kreuzvalidierung selbst schreiben.
+kochrezept-forschungsfrage-phasen-schoice	posts/kochrezept-forschungsfrage-phasen-schoice/kochrezept-forschungsfrage-phasen-schoice.rmd	trivial	T2	Die Reihenfolge der Phasen steht in der Frage; nur eine Option passt dazu.
+koeffizienten-kausal-ohne-fundierung-schoice	posts/koeffizienten-kausal-ohne-fundierung-schoice/koeffizienten-kausal-ohne-fundierung-schoice.rmd	normal	-	Voraussetzungen kausaler Deutung kennen; Distraktoren zu Signifikanz und Kontrollvariablen sind plausibel.
+kollision-definition-regel-schoice	posts/kollision-definition-regel-schoice/kollision-definition-regel-schoice.rmd	normal	-	Einzelfrage zur gelernten Regel über das Kontrollieren einer Kollisionsvariable.
+kollision-eignung	posts/kollision-eignung/kollision-eignung.qmd	normal	-	Zwei einfache Regressionen, einmal mit gefilterten Daten; die Simulation ist vorgegeben.
+kolmogorov	posts/kolmogorov/index.qmd	trivial	T1	Dass Wahrscheinlichkeiten nicht negativ sein können, ist Allgemeinwissen.
+kolmogorov-axiome-schoice	posts/kolmogorov-axiome-schoice/kolmogorov-axiome-schoice.rmd	normal	-	Additivität bei disjunkten Ereignissen und Normierung müssen bekannt sein.
+konfundierer-definition-schoice	posts/konfundierer-definition-schoice/konfundierer-definition-schoice.rmd	normal	-	Definition des Konfundierers kennen und vom Mediator abgrenzen.
+kontingenztabelle1	posts/kontingenztabelle1/kontingenztabelle1.rmd	normal	-	Bedingte Anteile aus der Kontingenztabelle berechnen und vorzeichenrichtig subtrahieren.
+korr-als-regr	posts/korr-als-regr/korr-als-regr.rmd	normal	-	Regressionsausgabe lesen; Zusammenhang von r und R² sowie p-Wert sind Standardwissen.
+korr-ungewiss	posts/korr-ungewiss/index.qmd	normal	-	Unterschied von Stichprobe und Population bei Ungewissheit muss bekannt sein.
+korr-vs-entropie1	posts/korr-vs-entropie1/korr-vs-entropie1.qmd	normal	-	Korrelation und gegenseitige Information mit je einem R-Aufruf berechnen.
+korr01	posts/korr01/korr01.rmd	normal	-	Korrelation nahe null im Streudiagramm erkennen, erfordert Kenntnis von r.
+korr02	posts/korr02/korr02.rmd	normal	-	Stärke und Vorzeichen der Korrelation aus dem Streudiagramm schätzen.
+korrelation_na_handling	posts/korrelation_na_handling/korrelation_na_handling.rmd	normal	-	Standardverhalten von cor() bei fehlenden Werten muss bekannt sein.
+korrelation_richtung	posts/korrelation_richtung/korrelation_richtung.rmd	normal	-	Gegenläufigen Zusammenhang in Vorzeichen und Wertebereich von r übersetzen.
+korrelation_z_logik	posts/korrelation_z_logik/korrelation_z_logik.rmd	normal	-	Vorzeichen der z-Produkte überlegen und positive von perfekter Korrelation unterscheiden.
+kovarianz_null	posts/kovarianz_null/kovarianz_null.rmd	normal	-	Bedeutung einer Kovarianz von null über Abweichungsrechtecke verstehen.
+kovarianz_skalierung	posts/kovarianz_skalierung/kovarianz_skalierung.rmd	normal	-	Skalenabhängigkeit der Kovarianz und Skaleninvarianz der Korrelation kennen.
+krebs1	posts/krebs1/krebs1.qmd	schwer	S2,W1	Bayes-Formel mit totaler Wahrscheinlichkeit selbst ansetzen; das Ergebnis ist überraschend klein.
+kuehne-hypothesen-forschungsfeld-schoice	posts/kuehne-hypothesen-forschungsfeld-schoice/kuehne-hypothesen-forschungsfeld-schoice.rmd	trivial	T2	Die Beispiele im Text zeigen direkt: ausgereiftes Feld, präzise Hypothese.
+kung-height	posts/kung-height/kung-height.rmd	normal	-	Verteilung plotten, Schiefe und Kurtosis mit Standardfunktionen berechnen und kurz begründen.
+kung-height2	posts/kung-height2/index.qmd	normal	-	Diagramme beurteilen, Kennwerte der Normalverteilung kennen und kurz begründen.
+lageparameter-schiefe-post-schoice	posts/lageparameter-schiefe-post-schoice/lageparameter-schiefe-post-schoice.rmd	normal	-	Zusammenhang von Schiefe und Lageparametern muss bekannt sein.
+laplace-vs-frequentistisch-schoice	posts/laplace-vs-frequentistisch-schoice/laplace-vs-frequentistisch-schoice.rmd	normal	-	Frequentistischen Ansatz und Indifferenzprinzip auf den Automaten anwenden.
+lego_prinzip_logik	posts/lego_prinzip_logik/lego_prinzip_logik.rmd	trivial	T1	Dass Riesiges und Verschachteltes schwer lesbar ist, sagt der gesunde Menschenverstand.
+likelihood-globusversuch-berechnung-schoice	posts/likelihood-globusversuch-berechnung-schoice/likelihood-globusversuch-berechnung-schoice.rmd	normal	-	Binomialformel in den ausgeschriebenen Optionen wiedererkennen.
+likelihood-identifizieren	posts/likelihood-identifizieren/likelihood-identifizieren.rmd	normal	-	Bestandteile einer Bayes-Modellspezifikation zuordnen.
+likelihood-nv	posts/likelihood-nv/likelihood-nv.qmd	normal	-	Ein Standardaufruf von pnorm oder die 68-95-99.7-Regel genügt.
+likelihood-nv_schoice	posts/likelihood-nv_schoice/likelihood-nv_schoice.qmd	normal	-	Ein Standardaufruf von pnorm oder die 68-95-99.7-Regel genügt.
+likelihood-zwielicht-schoice	posts/likelihood-zwielicht-schoice/likelihood-zwielicht-schoice.rmd	normal	-	Binomialformel in den ausgeschriebenen Optionen wiedererkennen.
+likelihood1	posts/likelihood1/likelihood1.rmd	normal	-	Begriff Likelihood kennen und Erwartungswert n/2 einer fairen Münze nennen.
+likelihood2	posts/likelihood2/likelihood2.rmd	normal	-	Produktformel lesen und erkennen, dass Produkte von Wahrscheinlichkeiten schrumpfen.
+linearer-zshg-nicht-kausal-schoice	posts/linearer-zshg-nicht-kausal-schoice/linearer-zshg-nicht-kausal-schoice.rmd	trivial	T1,T5	Dass Zusammenhang nicht Kausalität beweist, ist Allgemeinwissen; die übrigen Optionen sind absolut.
+linearitaet	posts/linearitaet/linearitaet.rmd	normal	-	Vier Streudiagramme vergleichen und den linearen Verlauf erkennen.
+linearitaet1a	posts/linearitaet1a/linearitaet1a.rmd	normal	-	Vier Streudiagramme vergleichen und den linearen Verlauf erkennen.
+lm-mario1	posts/lm-mario1/lm-mario1.rmd	normal	-	Filtern, lm() und predict() als Standardaufrufe nacheinander anwenden.
+lm-mario2	posts/lm-mario2/lm-mario2.rmd	normal	-	Einfache Regression mit lm() und predict() als Standardaufrufe.
+lm-mario3	posts/lm-mario3/lm-mario3.rmd	normal	-	Einfache Regression, predict() für drei Werte und Mittelwert.
+lm-standardfehler	posts/lm-standardfehler/lm-standardfehler.rmd	normal	-	Vorgegebenen Code mit größerem n wiederholen; der Standardfehler sinkt mit n.
+lm1	posts/lm1/lm1.rmd	normal	-	Einfache Regression rechnen und Koeffizienten der Ausgabe zuordnen.
+log-in-p	posts/log-in-p/log-in-p.rmd	schwer	S2	Logistische Funktion mit Exponentialfunktion selbst anwenden; die Formel ist nicht angegeben.
+log-in-p2	posts/log-in-p2/log-in-p2.rmd	schwer	S2	Logistische Funktion mit Exponentialfunktion selbst anwenden; die Formel ist nicht angegeben.
+log-y-regr1	posts/log-y-regr1/log-y-regr1.rmd	schwer	S2,W5	Einkommen logarithmieren, Nullwerte behandeln und den Koeffizienten per Exponentialfunktion als Faktor deuten.
+log-y-regr2	posts/log-y-regr2/log-y-regr2.rmd	normal	-	Variable logarithmieren und beide Verteilungen per Diagramm vergleichen.
+log-y-regr3	posts/log-y-regr3/log-y-regr3.rmd	schwer	W2,W5	Log-Y-Modell aufstellen und Prädiktoren erst durch selbst gewählte Standardisierung vergleichbar machen.
+log5	posts/log5/log5.rmd	normal	-	Wiederholte Verdopplung als Zweierpotenz ausdrücken.
+logigkodier	posts/logigkodier/logigkodier.rmd	normal	-	Interne Kodierung von TRUE in R muss bekannt sein.
+logik1	posts_buggy/logik1/logik1.rmd	normal	-	Wahrheitstafel der Implikation muss bekannt sein.
+logik2_buggy	posts_buggy/logik2_buggy/logik2_buggy.rmd	normal	-	Quantorenschreibweise lesen und an fünf Zahlenpaaren prüfen.
+logikpruefung1	posts/logikpruefung1/logikpruefung1.rmd	normal	-	R-Syntax für zwei mit & verknüpfte Vergleiche nötig.
+logikpruefung2	posts/logikpruefung2/logikpruefung2.rmd	normal	-	Einfache R-Syntax für einen vektorisierten Vergleich nötig.
+logikpruefung_anwendung	posts/logikpruefung_anwendung/logikpruefung_anwendung.rmd	trivial	T1	Dass 5 nicht gleich 6 ist, erkennt man auch ohne R-Kenntnis.
+logikpruefung_gleichheit	posts/logikpruefung_gleichheit/logikpruefung_gleichheit.rmd	normal	-	R-Syntax für Gleichheitsprüfung muss bekannt sein.
+logische-differenz-asymmetrie-schoice	posts/logische-differenz-asymmetrie-schoice/logische-differenz-asymmetrie-schoice.rmd	normal	-	Notation der Mengendifferenz muss bekannt sein.
+logist-bayes-mtcars1	posts/logist-bayes-mtcars1/logist-bayes-mtcars1.rmd	schwer	W2,W5	Logistisches Modell selbst wählen und Ergebnisse zwischen Logits und Wahrscheinlichkeiten umrechnen.
+logist-bayes-mtcars2	posts/logist-bayes-mtcars2/logist-bayes-mtcars2.rmd	schwer	S3,W5	Logistisches Bayes-Modell, Posteriori-Stichproben für x=1 und Intervallbreiten selbst programmieren.
+logist-bayes-mtcars3	posts/logist-bayes-mtcars3/logist-bayes-mtcars3.rmd	schwer	S1,W5	Logistisches Modell, Vorhersagen je Prädiktorwert, Differenzen bilden und steilste Stelle finden.
+logist-bayes-mtcars4	posts/logist-bayes-mtcars4/logist-bayes-mtcars4.rmd	schwer	S3,W5	Logistisches Modell mit Interaktion programmieren und auf Logit- und Wahrscheinlichkeitsskala darstellen.
+logist-bayes-mtcars5	posts/logist-bayes-mtcars5/logist-bayes-mtcars5.rmd	schwer	W2,W5	Logistisches Modell selbst wählen und Logits in Wahrscheinlichkeiten je Zylinderzahl übersetzen.
+logist-plot1	posts/logist-plot1/logist-plot1.rmd	schwer	S2	Verschobene, gestauchte und gespiegelte logistische Funktionen aus Graphen selbst herleiten.
+logist-regr-anzahl-parameter-schoice	posts/logist-regr-anzahl-parameter-schoice/logist-regr-anzahl-parameter-schoice.rmd	normal	-	Parameter in der Modellgleichung zählen; fehlendes Sigma muss man wissen.
+logist-regr-art-wskt-num	posts/logist-regr-art-wskt-num/logist-regr-art-wskt-num.rmd	schwer	S1,S2	Zentrieren, Artkoeffizient addieren, Logit berechnen und per Exponentialfunktion in Wahrscheinlichkeit umrechnen.
+logist-regr-grenzgewicht-num	posts/logist-regr-grenzgewicht-num/logist-regr-grenzgewicht-num.rmd	schwer	S1,S2	Grenze als Logit null erkennen, Gleichung umstellen und Zentrierung rückgängig machen.
+logist-regr-logit-vorhersage-num	posts/logist-regr-logit-vorhersage-num/logist-regr-logit-vorhersage-num.rmd	normal	-	Gewicht zentrieren und in die lineare Gleichung einsetzen, zwei Schritte.
+logist-regr-wskt-vorhersage-num	posts/logist-regr-wskt-vorhersage-num/logist-regr-wskt-vorhersage-num.rmd	schwer	S1,S2	Zentrieren, Logit berechnen und per Exponentialfunktion in Wahrscheinlichkeit umrechnen.
+logit-aus-wskt-num	posts/logit-aus-wskt-num/logit-aus-wskt-num.rmd	schwer	S2	Odds bilden und den natürlichen Logarithmus selbst anwenden; Formel ist nicht angegeben.
+logit-grenzwert-berechnen-schoice	posts/logit-grenzwert-berechnen-schoice/logit-grenzwert-berechnen-schoice.rmd	schwer	S2,W5	Grenze p = 0.5 als Logit null erkennen und die Gleichung umstellen.
+logit-in-wahrscheinlichkeit-schoice	posts/logit-in-wahrscheinlichkeit-schoice/logit-in-wahrscheinlichkeit-schoice.rmd	normal	-	Die Rechenwege stehen in den Optionen; die logistische Funktion muss nur erkannt werden.
+logression1	posts/logression1/logression1.rmd	normal	-	Wissen, dass Koeffizienten der logistischen Regression auf der Logit-Skala liegen.
+logx	posts/logx/logx.rmd	schwer	S2	Man muss den Logarithmus zur Basis 2 kennen und selbst anwenden.
+lose-nieten-binomial-grid	posts/lose-nieten-binomial-grid/lose-nieten-binomial-grid.rmd	schwer	S3	Gittermethode selbst programmieren, Posteriori darstellen und Stichprobengröße systematisch variieren.
+lose-nieten-binomial-grid2	posts/lose-nieten-binomial-grid2/lose-nieten-binomial-grid2.rmd	normal	-	Binomialwahrscheinlichkeit mit einem Standardaufruf von dbinom berechnen.
+m1-koeffizienten-berechnen-schoice	posts/m1-koeffizienten-berechnen-schoice/m1-koeffizienten-berechnen-schoice.rmd	normal	-	Steigung und Achsenabschnitt aus zwei Punkten bestimmen, zwei Schritte.
+mae_berechnung	posts/mae_berechnung/mae_berechnung.rmd	normal	-	MAE-Definition kennen und vier Beträge mitteln.
+maechtigkeit-anzahl-kopf-schoice	posts/maechtigkeit-anzahl-kopf-schoice/maechtigkeit-anzahl-kopf-schoice.rmd	normal	-	Ergebnisraum und Realisationen einer Zufallsvariable unterscheiden und auszählen.
+maechtigkeit-augensumme-schoice	posts/maechtigkeit-augensumme-schoice/maechtigkeit-augensumme-schoice.rmd	normal	-	Ergebnisraum und Realisationen einer Zufallsvariable unterscheiden und auszählen.
+mario-compare-models	posts/mario-compare-models/index.qmd	normal	-	Vier Varianten eines gegebenen lm()-Aufrufs rechnen und R² vergleichen.
+mariokart-desk01	posts/mariokart-desk01/mariokart-desk01.rmd	normal	-	Eine genannte R-Funktion aufrufen und Kennwerte in der Ausgabe zählen.
+mariokart-korr1	posts/mariokart-korr1/mariokart-korr1.rmd	normal	-	Daten importieren und eine Korrelation mit cor() berechnen.
+mariokart-korr2	posts/mariokart-korr2/mariokart-korr2.rmd	normal	-	Kurze Pipe aus filter und Korrelation.
+mariokart-korr3	posts/mariokart-korr3/mariokart-korr3.rmd	normal	-	Kurze Pipe mit logischem UND im Filter und Korrelation.
+mariokart-korr4	posts/mariokart-korr4/mariokart-korr4.rmd	normal	-	Kurze Pipe mit logischem ODER im Filter und Korrelation.
+mariokart-max1	posts/mariokart-max1/mariokart-max1.rmd	normal	-	Kurze Pipe: gruppieren, Maximum je Gruppe, dann Mittelwert; der Weg ist beschrieben.
+mariokart-max2	posts/mariokart-max2/mariokart-max2.rmd	normal	-	Kurze Pipe: filtern, gruppieren, Maximum, Mittelwert; der Weg ist beschrieben.
+mariokart-mean1	posts/mariokart-mean1/mariokart-mean1.rmd	normal	-	Daten importieren und einen Mittelwert berechnen.
+mariokart-mean2	posts/mariokart-mean2/mariokart-mean2.rmd	normal	-	Kurze Pipe aus filter und Mittelwert.
+mariokart-mean3	posts/mariokart-mean3/mariokart-mean3.rmd	normal	-	Kurze Pipe mit logischem UND im Filter und Mittelwert.
+mariokart-mean4	posts/mariokart-mean4/mariokart-mean4.rmd	normal	-	Kurze Pipe mit logischem ODER im Filter und Mittelwert.
+mariokart-sd1	posts/mariokart-sd1/mariokart-sd1.rmd	normal	-	Kurze Pipe mit logischem ODER im Filter und Standardabweichung.
+mariokart-sd2	posts/mariokart-sd2/mariokart-sd2.rmd	normal	-	Daten importieren und eine Standardabweichung berechnen.
+mariokart-sd3	posts/mariokart-sd3/mariokart-sd3.rmd	normal	-	Einfaches Filtern mit zwei Bedingungen und `sd()`.
+mariokart_desk-inf-mod	posts/mariokart_desk-inf-mod/index.qmd	schwer	S4,W2	Vollständige Analyse von Datenbereinigung bis Inferenz, Verfahren sind selbst zu wählen und zu deuten.
+maschinendesaster	posts/maschinendesaster/index.qmd	normal	-	Zwei Schritte: Multiplikationssatz bei Unabhängigkeit und Gegenwahrscheinlichkeit.
+max-corr1	posts/max-corr1/max-corr1.rmd	normal	-	Man muss Korrelationsstärke aus Streudiagrammen beurteilen können.
+max-corr2	posts/max-corr2/max-corr2.rmd	normal	-	Man muss negative Korrelationen in Streudiagrammen erkennen und vergleichen.
+md-vs-mw	posts/md-vs-mw/md-vs-mw.rmd	normal	-	Lage von Median und Mittelwert bei schiefen Verteilungen muss bekannt sein.
+mean_na_standard	posts/mean_na_standard/mean_na_standard.rmd	normal	-	Verhalten von `mean()` bei fehlenden Werten ist R-Wissen.
+median-berechnen	posts/median-berechnen/median-berechnen.rmd	normal	-	Median von fünf Zahlen, der Fachbegriff muss bekannt sein.
+median_gerade_n	posts/median_gerade_n/median_gerade_n.rmd	normal	-	Regel für den Median bei gerader Anzahl muss man kennen.
+mediator-kontrollieren-fehler-schoice	posts/mediator-kontrollieren-fehler-schoice/mediator-kontrollieren-fehler-schoice.rmd	normal	-	Einzelfrage zum Umgang mit einem Mediator, direkt aus dem Kapitel.
+mediator-vs-confounder-schoice	posts/mediator-vs-confounder-schoice/mediator-vs-confounder-schoice.rmd	normal	-	Mediator und Konfundierer sind zu unterscheiden, die Struktur ist im Text beschrieben.
+mediterran-alk	posts/mediterran-alk/mediterran-alk.rmd	normal	-	Ein alternatives Kausalmodell mit gemeinsamer Ursache ist selbst zu entwerfen.
+meme-erstellen	posts/meme-erstellen/meme-erstellen.rmd	normal	-	Kreativaufgabe, setzt den Stoff der Stunde voraus.
+messniveau	posts/messniveau/messniveau.rmd	normal	-	Skalenniveaus müssen bekannt sein und zugeordnet werden.
+min-corr1	posts/min-corr1/min-corr1.rmd	normal	-	Man muss schwache Korrelationen in Streudiagrammen erkennen.
+minimale-adjustierungsmenge-definition-schoice	posts/minimale-adjustierungsmenge-definition-schoice/minimale-adjustierungsmenge-definition-schoice.rmd	trivial	T3	„Minimale Menge“ verrät die Option „kleinste Menge an Variablen“.
+mittelwert-berechnen	posts/mittelwert-berechnen/mittelwert-berechnen.rmd	trivial	T1	Den Durchschnitt aus fünf Zahlen berechnet man mit Schulwissen.
+modalitaetsspezifisch	posts/modalitaetsspezifisch/modalitaetsspezifisch.rmd	normal	-	Der Fachbegriff „modalitätsspezifisch“ muss bekannt sein.
+modell-definition-schoice	posts/modell-definition-schoice/modell-definition-schoice.rmd	trivial	T1,T4	Vereinfachtes Abbild ist Allgemeinwissen, die übrigen Optionen sind überzogen absolut.
+modell_gleichung	posts/modell_gleichung/modell_gleichung.rmd	trivial	T4	Nur eine Option beschreibt die Summe aus Modellwert und Fehler, der Rest ist abwegig.
+modelldef	posts/modelldef/modelldef.rmd	normal	-	Modelldefinition auf formale Fehler prüfen, die Standardform ist aus dem Kapitel bekannt.
+modelldef-regrformel	posts/modelldef-regrformel/index.qmd	normal	-	Nur die Zeile für den Erwartungswert ist in R-Formelschreibweise zu übersetzen.
+modelldef2	posts/modelldef2/modelldef2.rmd	normal	-	Modelldefinitionen auf formale Fehler prüfen, Standardform ist bekannt.
+modellguete-testset	posts/modellguete-testset/modellguete-testset.rmd	normal	-	Mittelwert im Train-Sample und RMSE im Test-Sample mit kurzen Standardaufrufen.
+modellinterpret-beta	posts/modellinterpret-beta/modellinterpret-beta.rmd	normal	-	Den Koeffizienten muss man in der R-Ausgabe finden, etwas Vorwissen nötig.
+modellinterpret-breite	posts/modellinterpret-breite/modellinterpret-breite.rmd	normal	-	Standardaufruf mit `stan_glm()` und Ablesen des Koeffizienten.
+modellvergleich_mae	posts/modellvergleich_mae/modellvergleich_mae.rmd	trivial	T4	Dass ein kleinerer Vorhersagefehler besser ist, ist offensichtlich, die Alternativen sind abwegig.
+moderation	posts/moderation/index.qmd	schwer	W4,W5	Interaktion mit Intervallen deuten, Distraktoren verwechseln Punktschätzer und gesicherten Effekt.
+modus-tollens2	posts_buggy/modus-tollens2/modus-tollens2.rmd	normal	-	Die Schlussregel Modus tollens muss man kennen und anwenden.
+movie-sentiment1	posts/movie-sentiment1/movie-sentiment1.qmd	schwer	S3	Mehrere lange Textmining-Pipes sind zu verstehen und auf feine Fehler zu vergleichen.
+movies-vis1	posts/movies-vis1/movies-vis1.rmd	normal	-	Filtern, Auswählen und Streudiagramme nach genauer Vorgabe.
+movies-vis2	posts/movies-vis2/movies-vis2.rmd	normal	-	Filtern und Boxplots pro Jahr nach genauer Vorgabe.
+mse	posts/mse/mse.rmd	normal	-	Die Formel des MSE muss man kennen und unterscheiden.
+mtcars-abhaengig	posts/mtcars-abhaengig/mtcars-abhaengig.rmd	normal	-	Binäre Variablen sind vorgegeben, dann bedingte Anteile auszählen.
+mtcars-abhaengig_var1	posts/mtcars-abhaengig_var1/mtcars-abhaengig_var1.rmd	normal	-	Eine bedingte Wahrscheinlichkeit aus vorbereiteten Variablen auszählen.
+mtcars-abhaengig_var2	posts/mtcars-abhaengig_var2/mtcars-abhaengig_var2.rmd	normal	-	Vorgehen ist beschrieben: aufteilen, filtern und Anteil auszählen.
+mtcars-abhaengig_var3	posts/mtcars-abhaengig_var3/mtcars-abhaengig_var3.qmd	normal	-	Vorgehen ist beschrieben: aufteilen, filtern und Anteil auszählen.
+mtcars-abhaengig_var3a	posts/mtcars-abhaengig_var3a/mtcars-abhaengig_var3a.qmd	normal	-	Vorgehen ist beschrieben: aufteilen, filtern und Anteil auszählen.
+mtcars-easystats	posts/mtcars-easystats/index.qmd	normal	-	Standardaufruf `describe_distribution()` genügt.
+mtcars-post	posts/mtcars-post/mtcars-post.rmd	normal	-	Intercept-Modell mit `stan_glm()` und Breite des HDI per Standardaufruf.
+mtcars-post2	posts/mtcars-post2/mtcars-post2.rmd	normal	-	Einfaches Bayes-Modell mit Standardaufruf und Differenz der Intervallgrenzen.
+mtcars-post2a	posts/mtcars-post2a/index.qmd	normal	-	Breite des Intervalls aus der Parametertabelle, die richtige Zeile muss man erkennen.
+mtcars-post3	posts/mtcars-post3/mtcars-post3.rmd	normal	-	Einfaches Modell und Ablesen der Effektwahrscheinlichkeit `pd`.
+mtcars-post3a	posts/mtcars-post3a/index.qmd	normal	-	Effektwahrscheinlichkeit aus Tabelle oder Posteriorverteilung ablesen, `pd` muss bekannt sein.
+mtcars-post_paper	posts/mtcars-post_paper/index.qmd	normal	-	Das passende Intervall (89 % HDI) wählen und die Breite berechnen.
+mtcars-regr01	posts/mtcars-regr01/mtcars-regr01.rmd	normal	-	Einfache Regression in vorgegebenen Schritten mit Tipps zu den Funktionen.
+mtcars-rope1	posts/mtcars-rope1/mtcars-rope1.rmd	normal	-	PI, HDI und Rope mit Standardaufrufen, die Teilschritte sind vorgegeben.
+mtcars-simple1	posts/mtcars-simple1/mtcars-simple1.rmd	normal	-	Multiple Regression per Standardaufruf, einen Koeffizienten ablesen.
+mtcars-simple2	posts/mtcars-simple2/mtcars-simple2.rmd	normal	-	Multiple Regression per Standardaufruf, R-Quadrat ablesen.
+mtcars-simple3	posts/mtcars-simple3/mtcars-simple3.rmd	normal	-	Regression mit standardisierten Prädiktoren, dann Koeffizienten vergleichen.
+mu-bedingt-berechnen-schoice	posts/mu-bedingt-berechnen-schoice/mu-bedingt-berechnen-schoice.rmd	trivial	T1	Alle Größen sind im Text erklärt, es bleibt eine Geradengleichung aus der Schule.
+muenze-weird	posts/muenze-weird/index.qmd	schwer	W1,W3	Man muss erkennen, dass die Frage ohne Vorannahme nicht beantwortbar ist.
+muenzwurf	posts/muenzwurf/index.qmd	normal	-	Gleich wahrscheinliche Ergebnisse beim dreifachen Münzwurf abzählen und Fehlschlüsse erkennen.
+multiple-regr-kontrolle-schoice	posts/multiple-regr-kontrolle-schoice/multiple-regr-kontrolle-schoice.rmd	normal	-	Einen Koeffizienten bei konstant gehaltenem anderem Prädiktor deuten.
+multiplikationssatz-ohne-zuruecklegen-schoice	posts/multiplikationssatz-ohne-zuruecklegen-schoice/multiplikationssatz-ohne-zuruecklegen-schoice.rmd	normal	-	Multiplikationssatz bei abhängigen Zügen anwenden.
+mutate	posts/mutate/mutate.rmd	normal	-	Die Funktion von `mutate()` muss man gelernt haben.
+mutate01	posts/mutate01/mutate01.rmd	normal	-	Ein einfacher Aufruf von `mutate()` mit logischer Prüfung.
+mutate02	posts/mutate02/mutate02.rmd	normal	-	Kurze Pipe aus `mutate()`, `filter()` und `summarise()`.
+mutate03	posts/mutate03/mutate03.rmd	normal	-	Gruppen bilden und Mittelwert berechnen in einer kurzen Pipe.
+mutate_neu	posts/mutate_neu/mutate_neu.rmd	normal	-	Das passende dplyr-Verb muss man kennen.
+mw-berechnen	posts/mw-berechnen/mw-berechnen.rmd	trivial	T1	Durchschnitt aus fünf Zahlen, fehlende Werte sollen laut Text ignoriert werden.
+mw-berechnen2	posts/mw-berechnen2/mw-berechnen2.rmd	trivial	T1	Durchschnitt aus fünf Zahlen ist Schulwissen.
+mw_eigenschaft	posts/mw_eigenschaft/mw_eigenschaft.rmd	trivial	T2	Der Hinweis nennt die Summe der Abweichungen, Nachrechnen ergibt direkt Null.
+mwberechnen	posts/mwberechnen/mwberechnen.rmd	trivial	T1	Durchschnitt aus fünf Zahlen, fehlende Werte sollen laut Text ignoriert werden.
+n-col-mariokart	posts/n-col-mariokart/n-col-mariokart.rmd	normal	-	Datensatz aus einem R-Paket laden und Spalten zählen.
+n-se	posts/n-se/n-se.rmd	normal	-	Aussagen zum Standardfehler beurteilen, die Faustregel n = 30 muss man einordnen können.
+n-vars-diagram	posts/n-vars-diagram/n-vars-diagram.rmd	normal	-	Alle Ästhetiken und Facetten des Diagramms müssen als Variablen erkannt werden.
+na-per-col	posts/na-per-col/na-per-col.qmd	normal	-	Ein kurzer Standardaufruf wie `colSums(is.na())` genügt.
+na_bedeutung	posts/na_bedeutung/na_bedeutung.rmd	normal	-	Die Bedeutung von NA ist gelerntes R-Wissen.
+na_handling_transfer	posts/na_handling_transfer/na_handling_transfer.rmd	normal	-	Das Argument `na.rm = TRUE` muss bekannt sein.
+na_philosophie	posts/na_philosophie/na_philosophie.rmd	normal	-	Begründung für das Standardverhalten von `mean()` bei fehlenden Werten, R-Wissen nötig.
+nachfahre-kontrollieren-schoice	posts/nachfahre-kontrollieren-schoice/nachfahre-kontrollieren-schoice.rmd	normal	-	Einzelfrage zur Wirkung des Kontrollierens eines Nachfahren im DAG.
+nasa01	posts/nasa01/nasa01.rmd	normal	-	Dekade berechnen, dann gruppierte Kennzahlen und ein einfaches Diagramm.
+nasa02	posts/nasa02/nasa02.rmd	normal	-	Dekade berechnen und Korrelation gruppiert mit kurzer Pipe bestimmen.
+nasa03	posts/nasa03/nasa03.rmd	normal	-	Variablen mit `case_when()` nach Vorlage bilden und auszählen, Odds Ratio nur Bonus.
+nasa04	posts/nasa04/nasa04.rmd	schwer	S3	Daten umwandeln, ins Langformat bringen, zusammenfassen und mit `gganimate` animieren.
+nasa05	posts/nasa05/nasa05.rmd	schwer	S3	Daten umwandeln, ins Langformat bringen und mit `plotly` animieren, ohne vorgegebenen Weg.
+nasa06	posts/nasa06/nasa06.rmd	schwer	S3	Mehrstufige Pipe mit Typumwandlung, Langformat und doppelter Gruppierung selbst entwickeln.
+nasa07	posts/nasa07/index.rmd	normal	-	Dekade berechnen, dann Mittelwert und SD gruppiert zusammenfassen.
+neg_slope	posts/neg_slope/neg_slope.rmd	trivial	T1	Negative Steigung heißt mehr x, weniger y, das ist Schulwissen.
+nerd-gelockert	posts/nerd-gelockert/nerd-gelockert.qmd	normal	-	Bedingte Wahrscheinlichkeit als Quotient zweier gegebener Werte.
+nichtlineare-regr1	posts/nichtlineare-regr1/nichtlineare-regr1.rmd	schwer	S2,W2	Man muss selbst eine nichtlineare Form wie den Logarithmus wählen und anwenden.
+nichtlineare_korrelation	posts/nichtlineare_korrelation/nichtlineare_korrelation.rmd	normal	-	Man muss wissen, dass Pearsons r nur lineare Zusammenhänge misst.
+nierenstein-konfundierer-kontrollieren-schoice	posts/nierenstein-konfundierer-kontrollieren-schoice/nierenstein-konfundierer-kontrollieren-schoice.rmd	trivial	T2	Die richtige Option wiederholt den Text, zwei andere widersprechen ihm direkt.
+nom-praed-in-regression	posts/nom-praed-in-regression/nom-praed-in-regression.rmd	normal	-	Man muss wissen, dass kategoriale Prädiktoren in der Regression erlaubt sind.
+normal_rechnen	posts/normal_rechnen/normal_rechnen.rmd	normal	-	Zwei Standardabweichungen erkennen und den Rand mit der genannten Regel halbieren.
+normalverteilung1	posts/normalverteilung1/normalverteilung1.rmd	normal	-	Prozentrang bei der Normalverteilung mit `pnorm()` oder Faustregel bestimmen.
+norms-sd	posts/norms-sd/index.qmd	normal	-	Aus der Breite des 95 %-Intervalls per Zwei-SD-Regel die Streuung bestimmen.
+normvert-perzentil2	posts/normvert-perzentil2/normvert-perzentil2.rmd	normal	-	Verteilungsfunktion der Normalverteilung zu einem Quantil mit bekannten Faustwerten.
+normvert-perzentil3	posts/normvert-perzentil3/normvert-perzentil3.rmd	normal	-	Verteilungsfunktion der Standardnormalverteilung zu einem Quantil mit bekannten Faustwerten.
+normvert-perzentile	posts/normvert-perzentile/normvert-perzentile.rmd	normal	-	Fläche unter der Normalverteilung zu einem z-Wert zuordnen.
+normvert-prozentwert	posts/normvert-prozentwert/normvert-prozentwert.rmd	normal	-	Kumulierten Anteil der Standardnormalverteilung zu einem Wert zuordnen.
+normvert-quantile	posts/normvert-quantile/normvert-quantile.rmd	normal	-	Quantil der Standardnormalverteilung zu einem kumulierten Anteil zuordnen.
+null_vs_lin	posts/null_vs_lin/null_vs_lin.rmd	normal	-	Zusammenhang von Nullmodell, Modellgüte und Korrelation muss bekannt sein.
+nullhyp-beispiel	posts/nullhyp-beispiel/nullhyp-beispiel.rmd	normal	-	Typische Formen von Nullhypothesen müssen bekannt sein.
+nullhyp-korrelation-schoice	posts/nullhyp-korrelation-schoice/nullhyp-korrelation-schoice.rmd	normal	-	Nullhypothese und Populationsparameter müssen unterschieden werden.
+nullhypothesen-kritik-schoice	posts/nullhypothesen-kritik-schoice/nullhypothesen-kritik-schoice.rmd	trivial	T4	Alle falschen Optionen sind maßlos übertrieben (ganz verzichten, verboten, ausschließlich).
+nullmodell_r	posts/nullmodell_r/nullmodell_r.rmd	normal	-	Man muss wissen, dass das Nullmodell den Mittelwert schätzt.
+nutzen_modelle	posts/nutzen_modelle/nutzen_modelle.rmd	trivial	T4	Dekoration, 100 % exakt oder Daten überflüssig sind offensichtlich absurde Alternativen.
+nyc_casestudy	posts/nyc_casestudy/nyc_casestudy.rmd	schwer	S3,S4	Umfangreichen `caret`-Code verstehen, Koeffizienten deuten und zwei Modelle begründet vergleichen.
+odds-aus-wskt-num	posts/odds-aus-wskt-num/odds-aus-wskt-num.rmd	normal	-	Odds per Definition in einem Schritt aus der Wahrscheinlichkeit berechnen.
+odds-logit-umrechnen-schoice	posts/odds-logit-umrechnen-schoice/odds-logit-umrechnen-schoice.rmd	schwer	S2	Wahrscheinlichkeit in Odds umrechnen und natürlichen Logarithmus selbst anwenden.
+odds-ratio-gramm-num	posts/odds-ratio-gramm-num/odds-ratio-gramm-num.rmd	schwer	S1,S2	Gramm in Kilogramm umrechnen, Logit-Änderung bestimmen und exponenzieren.
+odds-ratio-interpretation-schoice	posts/odds-ratio-interpretation-schoice/odds-ratio-interpretation-schoice.rmd	schwer	W4,W5	Log-Odds-Koeffizient deuten, Distraktoren verwechseln Odds, Logit und Wahrscheinlichkeit.
+odds-ratio-wskt-aenderung-num	posts/odds-ratio-wskt-aenderung-num/odds-ratio-wskt-aenderung-num.rmd	schwer	S1,S2	Drei Schritte ohne Vorgabe: Odds bilden, multiplizieren, in Wahrscheinlichkeit zurückrechnen.
+odds-verdoppeln-wahrscheinlichkeit-schoice	posts/odds-verdoppeln-wahrscheinlichkeit-schoice/odds-verdoppeln-wahrscheinlichkeit-schoice.rmd	schwer	S1,W1	Umweg über die Odds in drei Schritten, Verdoppeln der Wahrscheinlichkeit ist verlockend falsch.
+odds1	posts/odds1/odds1.rmd	schwer	S2	Aus Häufigkeiten die Odds bilden und selbst logarithmieren.
+oecd-yacsda	posts/oecd-yacsda/index.qmd	normal	-	Lange, aber angeleitete Fallstudie mit üblichen Standardaufrufen der explorativen Analyse.
+okabe_ito	posts/okabe_ito/okabe_ito.rmd	trivial	T4	Die Alternativen (psychedelisch, Firmenfarben, keine Achsenbeschriftung) sind absurd.
+ols-minimierung	posts/ols-minimierung/ols-minimierung.rmd	normal	-	Die Formel der kleinsten Quadrate muss man erkennen.
+ols_prinzip	posts/ols_prinzip/ols_prinzip.rmd	normal	-	Das Kriterium der quadrierten Residuen muss man kennen.
+operationalismus	posts/operationalismus/operationalismus.rmd	normal	-	Aussagen sind als Kritik am Operationalismus zu erkennen, der Begriff ist nötig.
+optionalstopping	posts/optionalstopping/optionalstopping.rmd	normal	-	Man muss kumulierte Anteile im Diagramm verstehen und auf vorzeitiges Stoppen beziehen.
+options-print	posts/options-print/options-print.rmd	normal	-	Die passenden R-Optionen für Tibbles nachschlagen und setzen.
+or	posts/or/or.rmd	normal	-	Odds Ratio aus einer Vierfeldertafel mit bekannter Formel berechnen.
+overfitting	posts/overfitting/overfitting.rmd	normal	-	Den Fachbegriff Overfitting muss man kennen und zuordnen.
+paper-lesen1	posts_buggy/paper-lesen1/paper-lesen1.rmd	normal	-	Aufgabe ist unvollständig, es fehlt eine Frage, daher keine Einstufung möglich.
+paper-recherchieren1	posts/paper-recherchieren1/paper-recherchieren1.rmd	trivial	T1	Die DOI im Internet nachschlagen genügt, der Text erklärt sie.
+papers-qualitaet-einschaetzen	posts/papers-qualitaet-einschaetzen/papers-qualitaet-einschaetzen.rmd	trivial	T1	Einen Fachartikel zwischen Nachrichtenmeldungen erkennt man an Titel und URL.
+parameter-genau	posts/parameter-genau/index.qmd	trivial	T1,T2	Der Hinweis erklärt die Intervallgrenzen, das schmalste Intervall ist offensichtlich das genaueste.
+parameter-statistik	posts/parameter-statistik/parameter-statistik.rmd	normal	-	Die Fachbegriffe Parameter und Statistik muss man unterscheiden.
+parse_number	posts/parse_number/parse_number.rmd	normal	-	Die passende R-Funktion zum Umwandeln von Text in Zahlen muss bekannt sein.
+pca	posts/pca/pca.rmd	normal	-	Grundeigenschaften der Hauptkomponenten müssen bekannt sein.
+pca1	posts/pca1/pca1.rmd	normal	-	Einzelne Fakten zur Hauptkomponentenanalyse müssen bekannt sein.
+pd-anteil-post-stichproben-schoice	posts/pd-anteil-post-stichproben-schoice/pd-anteil-post-stichproben-schoice.rmd	normal	-	Ein einfacher Anteil, aber die Bedeutung von `pd` muss bekannt sein.
+pd1	posts/pd1/index.qmd	normal	-	Definition der Effektwahrscheinlichkeit muss bekannt sein.
+penguins-interact	posts/penguins-interact/index.qmd	normal	-	Interaktionszeile in der Ausgabe finden und mit der vorgegebenen Grenze vergleichen.
+penguins-interact2	posts/penguins-interact2/index.qmd	schwer	W4,W5	Interaktion in SD-Einheiten deuten, Distraktoren verwechseln Achsenabschnitt und Steigung.
+penguins-lm	posts/penguins-lm/index.qmd	normal	-	Einfache Regression mit Standardaufrufen berechnen und deuten.
+penguins-lm2	posts/penguins-lm2/index.qmd	normal	-	Regression mit zwei Prädiktoren und Standardaufrufen berechnen und deuten.
+penguins-postbreite	posts/penguins-postbreite/index.qmd	trivial	T2	Der Text nennt die Grenze von 100 Gramm, 47 bis 53 liegt klar darunter.
+penguins-punktschaetzer1	posts/penguins-punktschaetzer1/penguins-punktschaetzer1.rmd	normal	-	Interaktionsmodell per Standardaufruf berechnen und Koeffizienten ablesen.
+penguins-regr02	posts/penguins-regr02/penguins-regr02.rmd	normal	-	Einfaches Bayes-Modell und Rope-Verfahren mit Standardaufrufen.
+penguins-regr02a	posts/penguins-regr02a/index.rmd	normal	-	Vorgegebene Rope-Ausgabe für eine Forschungsfrage deuten.
+penguins-regr02b	posts/penguins-regr02b/index.rmd	normal	-	Vorgegebene Rope-Ausgabe für eine Forschungsfrage deuten.
+penguins-regr03	posts/penguins-regr03/penguins-regr03.rmd	normal	-	Einfaches Bayes-Modell berechnen und Effektwahrscheinlichkeit ablesen.
+penguins-relationen	posts/penguins-relationen/index.qmd	normal	-	Mengenoperationen in Filterbefehle übersetzen und Anteile berechnen.
+penguins-relationen2	posts/penguins-relationen2/index.qmd	normal	-	Mengenoperationen in Filterbefehle übersetzen und Anteile berechnen.
+penguins-rope	posts/penguins-rope/index.qmd	normal	-	Den Gruppenunterschied in der Tabelle finden und mit der vorgegebenen Grenze vergleichen.
+penguins-simpson	posts/penguins-simpson/index.qmd	schwer	S4,W1	Zwei Modelle vergleichen und den Vorzeichenwechsel (Simpson-Paradox) samt Präzision deuten.
+penguins-stan-01	posts/penguins-stan-01/penguins-stan-01.rmd	normal	-	Mehrere unabhängige Teilfragen, mit Standardaufrufen zu einem einfachen Bayes-Modell lösbar.
+penguins-stan-01a	posts/penguins-stan-01a/index.rmd	normal	-	Kennwerte aus einer vorgegebenen Parametertabelle ablesen, Parameterzahl kennen.
+penguins-stan-02	posts/penguins-stan-02/penguins-stan-02.rmd	normal	-	Einfaches Bayes-Modell berechnen und Breite des HDI bestimmen.
+penguins-stan-02a	posts/penguins-stan-02a/index.rmd	normal	-	Breite des HDI aus vorgegebener Parametertabelle berechnen.
+penguins-stan-03	posts/penguins-stan-03/penguins-stan-03.rmd	normal	-	Einfaches Bayes-Modell berechnen und Punktschätzer ablesen.
+penguins-stan-04	posts/penguins-stan-04/penguins-stan-04.rmd	normal	-	Einfaches Bayes-Modell mit Standardaufruf rechnen und Effektwahrscheinlichkeit ablesen.
+penguins-stan-04a	posts/penguins-stan-04a/index.rmd	normal	-	Ausgabe ist gegeben, man muss aber die Spalte `pd` kennen.
+penguins-stan-05	posts/penguins-stan-05/penguins-stan-05.rmd	normal	-	Daten filtern, einfaches Modell rechnen und Intervallbreite als Differenz bestimmen.
+penguins-stan-05a	posts/penguins-stan-05a/index.qmd	normal	-	Richtige Zeile der Modellausgabe finden und Intervallgrenzen voneinander abziehen.
+penguins-stan-06	posts/penguins-stan-06/index.qmd	normal	-	Punktschätzer, HDI-Breite und Effektwahrscheinlichkeit werden aus gegebener Ausgabe abgelesen.
+penguins-vis-bodymass1	posts/penguins-vis-bodymass1/index.qmd	normal	-	Einige Standard-Streudiagramme erstellen und die Stärke der Zusammenhänge vergleichen.
+penguins-vis-bodymass2	posts/penguins-vis-bodymass2/index.qmd	normal	-	Streudiagramm mit und ohne Facetten; der passende Befehl wird genannt.
+penguins-weight	posts/penguins-weight/index.qmd	normal	-	Passende Ausgabe (89%-HDI) wählen und Differenz der Grenzen bilden.
+pfad	posts/pfad/pfad.rmd	normal	-	CSV-Datei per URL und aus dem Projektordner mit Standardbefehl importieren.
+pfade_reproduzierbarkeit	posts/pfade_reproduzierbarkeit/pfade_reproduzierbarkeit.rmd	trivial	T1	Dass ein Ordner auf anderen Computern fehlt, sagt der Alltagsverstand.
+pfeife	posts/pfeife/pfeife.rmd	normal	-	Bedeutung der Pfeife ist gelerntes R-Syntaxwissen.
+pi-vs-hdi-schiefe-schoice	posts/pi-vs-hdi-schiefe-schoice/pi-vs-hdi-schiefe-schoice.rmd	normal	-	Begriffsvergleich von PI und HDI, der im Kapitel direkt behandelt wird.
+pigs1	posts/pigs1/pigs1.rmd	normal	-	Einfache Bayes-Regression mit einem Prädiktor und Intervall per Standardaufruf.
+pigs2	posts/pigs2/pigs2.rmd	normal	-	Einfache Bayes-Regression rechnen und Breite des HDI bestimmen.
+pigs3	posts/pigs3/pigs3.rmd	normal	-	Modell mit Interaktion, verlangt sind aber nur Intervalle per Standardaufruf.
+pipe_vorteil	posts/pipe_vorteil/pipe_vorteil.rmd	normal	-	Vorteil der Pfeife setzt Grundverständnis von R-Funktionen voraus.
+plot_wahl	posts/plot_wahl/plot_wahl.rmd	normal	-	Man muss Diagrammtypen und ihren Zweck kennen.
+popper-falsifikation-schoice	posts/popper-falsifikation-schoice/popper-falsifikation-schoice.rmd	trivial	T1	Dass ein schwarzer Schwan „alle Schwäne sind weiß“ widerlegt, sagt die Alltagslogik.
+populationsinferenz-definition-schoice	posts/populationsinferenz-definition-schoice/populationsinferenz-definition-schoice.rmd	normal	-	Abgrenzung von Inferenz- und Deskriptivstatistik ist zu lernendes Begriffswissen.
+popup01	posts/popup01/popup01.rmd	schwer	S3	Zwölfschrittige Datenaufbereitung mit zeilenweisen Mittelwerten, Umkodieren und Cronbachs Alpha selbst programmieren.
+post-befragen1	posts/post-befragen1/post-befragen1.rmd	normal	-	Man muss `count()` lesen und „mindestens“ in den Operator `>=` übersetzen.
+post-bei-uniformer-priori-schoice	posts/post-bei-uniformer-priori-schoice/post-bei-uniformer-priori-schoice.rmd	normal	-	Rolle der gleichverteilten Priori in der Bayesbox ist Kapitelwissen.
+post-effekt-1sd	posts/post-effekt-1sd/post-effekt-1sd.rmd	schwer	S1	Modell rechnen, SD-Einheiten in Grenzwert umrechnen und Anteil der Post-Stichproben darüber auszählen.
+post-frage-p-vs-q-schoice	posts/post-frage-p-vs-q-schoice/post-frage-p-vs-q-schoice.rmd	normal	-	Unterscheidung p/q wird erklärt, aber die Option „Anteil der Stichproben“ kann täuschen.
+post-groesse	posts/post-groesse/post-groesse.qmd	normal	-	Intervallbreite aus Mittelwert und SD einer Normalverteilung per Standardaufruf bestimmen.
+post-proportional-priori-schoice	posts/post-proportional-priori-schoice/post-proportional-priori-schoice.rmd	normal	-	Ein Gedankenschritt an der gegebenen Formel: konstante Likelihood ändert die Form nicht.
+post-stichprobe-anteil-ablesen-schoice	posts/post-stichprobe-anteil-ablesen-schoice/post-stichprobe-anteil-ablesen-schoice.rmd	normal	-	Passende Balken summieren und als Post-Wahrscheinlichkeit durch die Stichprobenzahl teilen.
+post-stichprobe-aussagen-pruefen-schoice	posts/post-stichprobe-aussagen-pruefen-schoice/post-stichprobe-aussagen-pruefen-schoice.rmd	normal	-	Gleichartiges Auszählen von Anteilen für mehrere Behauptungen, ein Konzept.
+post-stichprobe-luecke-schoice	posts/post-stichprobe-luecke-schoice/post-stichprobe-luecke-schoice.rmd	normal	-	Zwei Argumente von `slice_sample()` füllen; Standardcode aus dem Kapitel.
+post-verteilung-vollstaendig-zusammenfassen-schoice	posts/post-verteilung-vollstaendig-zusammenfassen-schoice/post-verteilung-vollstaendig-zusammenfassen-schoice.rmd	trivial	T2	Der Informationsverlust durch Zusammenfassen steht schon im Aufgabentext.
+post-wskt-achsenabschnitt-schoice	posts/post-wskt-achsenabschnitt-schoice/post-wskt-achsenabschnitt-schoice.rmd	trivial	T6	Nur Trefferzahl 200 durch die genannte Gesamtzahl 4000 teilen.
+post-wskt-intervall-schoice	posts/post-wskt-intervall-schoice/post-wskt-intervall-schoice.rmd	trivial	T6	Nur drei Tabellenwerte zwischen 0.25 und 0.75 ablesen und addieren.
+post-wskt-kleiner-schoice	posts/post-wskt-kleiner-schoice/post-wskt-kleiner-schoice.rmd	trivial	T6	Nur zwei Tabellenwerte unterhalb von 0.5 ablesen und addieren.
+post1	posts_buggy/post1/post1.rmd	normal	-	Unvollständiges Fragment ohne eigentliche Frage; Optionen betreffen ggplot2-Syntax.
+post2	posts/post2/post2.rmd	normal	-	Bayes-Regression rechnen und Koeffizient, Intervall, R² und ROPE per Standardaufruf bestimmen.
+post2-breite-postint	posts/post2-breite-postint/post2-breite-postint.rmd	normal	-	Regression mit zwei Prädiktoren rechnen und Intervallbreite per Standardaufruf bestimmen.
+post2-glm	posts/post2-glm/post2-glm.rmd	normal	-	Logistisches Modell mit Standardaufrufen; nur der Achsenabschnitt wird in Wahrscheinlichkeit umgerechnet.
+post2-md-post	posts/post2-md-post/post2-md-post.rmd	normal	-	Regression mit zwei Prädiktoren rechnen und Koeffizient ablesen.
+post2-r2	posts/post2-r2/post2-r2.rmd	normal	-	Modellcode ist gegeben; R² per Standardfunktion bestimmen.
+post2-rope	posts/post2-rope/post2-rope.rmd	normal	-	Standardisieren, einfaches Modell rechnen und ROPE-Anteil per Standardbefehl bestimmen.
+post3	posts/post3/post3.rmd	normal	-	Einfaches Modell mit Intervallbreiten und ROPE; die ROPE-Grenze ist vorgegeben.
+post3a	posts/post3a/post3a.rmd	normal	-	Modell rechnen und Anteil außerhalb des ROPE mit `rope()` bestimmen.
+post3b	posts/post3b/post3b.rmd	normal	-	Modell rechnen und Lage zum ROPE aus der `rope()`-Ausgabe ablesen.
+post3c	posts/post3c/post3c.rmd	normal	-	Modell rechnen und Anteil inner- oder außerhalb des ROPE ablesen.
+post4	posts/post4/post4.rmd	normal	-	Umskalierung und ROPE-Grenze sind beschrieben; der Rest sind Standardaufrufe.
+post5	posts/post5/post5.rmd	normal	-	Logistisches Modell vorgegeben; Vorhersage und Umrechnung in Wahrscheinlichkeit per Standardfunktion.
+post5a	posts/post5a/post5a.rmd	normal	-	Logistisches Modell mit einem Prädiktor; Logit wird per `invlogit()` umgerechnet.
+posterior_interval	posts/posterior_interval/posterior_interval.rmd	normal	-	Faktenwissen zur Voreinstellung der Funktion `posterior_interval()`.
+postvert-regr-01	posts/postvert-regr-01/postvert-regr-01.rmd	normal	-	Einzelne Aussagen zur formalen Schreibweise bedingter Wahrscheinlichkeiten prüfen.
+postvert-vis-zwielicht	posts/postvert-vis-zwielicht/postvert-vis-zwielicht.qmd	normal	-	Post-Verteilung per bekannter Gittermethode nachbauen; der Code steht großteils im Text.
+ppdac_modell	posts/ppdac_modell/ppdac_modell.rmd	trivial	T4	Nur eine Option ergibt als Ablauf einer Datenanalyse überhaupt Sinn.
+ppv-definition-schoice	posts/ppv-definition-schoice/ppv-definition-schoice.rmd	normal	-	Definition der PPV als gewichtetes Mittel ist Kapitelwissen.
+ppv-dyn1	posts/ppv-dyn1/ppv-dyn1.rmd	normal	-	z-Standardisieren, einfaches Modell rechnen und Intervallbreite der PPV per Standardaufruf.
+ppv-dyn1-b	posts/ppv-dyn1-b/ppv-dyn1-b.rmd	normal	-	z-Standardisieren, einfaches Modell rechnen und Intervallbreite der PPV per Standardaufruf.
+ppv-mixtur-keine-treffer-schoice	posts/ppv-mixtur-keine-treffer-schoice/ppv-mixtur-keine-treffer-schoice.rmd	normal	-	Gewichteter Mittelwert zweier Binomialwahrscheinlichkeiten; die Ansätze stehen in den Optionen.
+ppv-mixtur-treffer-schoice	posts/ppv-mixtur-treffer-schoice/ppv-mixtur-treffer-schoice.rmd	normal	-	Gewichteter Mittelwert wird genannt, `dbinom()` und Zuordnung muss man verstehen.
+ppv-mtcars1	posts/ppv-mtcars1/ppv-mtcars1.rmd	normal	-	z-Standardisieren, einfaches Modell rechnen und Intervallbreite der PPV per Standardaufruf.
+ppv-post-verwechslung-schoice	posts/ppv-post-verwechslung-schoice/ppv-post-verwechslung-schoice.rmd	trivial	T2	Der Aufgabentext sagt bereits, dass `posterior_predict(m1)` vorhergesagte `mpg`-Werte liefert.
+ppv-vs-post-parameterwerte-schoice	posts/ppv-vs-post-parameterwerte-schoice/ppv-vs-post-parameterwerte-schoice.rmd	normal	-	Unterschied von Post-Verteilung und PPV ist zu lernendes Begriffswissen.
+ppv01-kung	posts/ppv01-kung/ppv01-kung.rmd	normal	-	Modell mit Priori-Werten in `stan_glm()` übertragen; Befehl zur PPV wird genannt.
+ppv02-kung	posts/ppv02-kung/ppv02-kung.rmd	normal	-	Einfaches Modell ohne Prädiktor; PPV und HDI mit Standardbefehlen bestimmen.
+ppv1	posts/ppv1/ppv1.rmd	normal	-	Vorhersagen, SD und Intervall der PPV mit kurzen Standardaufrufen bestimmen.
+ppv1a	posts/ppv1a/ppv1a.rmd	normal	-	Modell rechnen und Vorhersage bei Prädiktorwerten von 0 ablesen (Achsenabschnitt).
+ppv1a-mtcars	posts/ppv1a-mtcars/ppv1a-mtcars.rmd	normal	-	Modell rechnen und Achsenabschnitt als Vorhersage erkennen.
+ppv1c	posts/ppv1c/ppv1c.rmd	normal	-	Modell rechnen und SD der PPV mit kurzer Standardpipe bestimmen.
+ppv2	posts/ppv2/ppv2.rmd	schwer	S1	Modell rechnen, PPV für zwei Beobachtungen ziehen und deren Vergleich selbst auszählen.
+ppv2a	posts/ppv2a/ppv2a.rmd	schwer	S1	Modell rechnen, PPV für zwei Beobachtungen ziehen und deren Vergleich selbst auszählen.
+ppv3a-num	posts/ppv3a-num/ppv3a-num.rmd	normal	-	z-Standardisieren, Modell rechnen und Intervallbreite der PPV per Standardaufruf bestimmen.
+ppv3a-schoice	posts/ppv3a-schoice/ppv3a-schoice.rmd	normal	-	Modell rechnen und Intervallbreite der PPV mit Standardbefehlen bestimmen.
+praedikatenlogik1	posts/praedikatenlogik1/praedikatenlogik1.rmd	normal	-	Ein kurzer Alltagssatz ist in Quantoren und Junktoren zu übersetzen.
+praediktor-zentrieren-schoice	posts/praediktor-zentrieren-schoice/praediktor-zentrieren-schoice.rmd	normal	-	Wirkung des Zentrierens auf den Achsenabschnitt ist Kapitelwissen.
+praediktoren-zentrieren	posts/praediktoren-zentrieren/praediktoren-zentrieren.rmd	normal	-	Man muss nur die Definition des Zentrierens als Formel angeben.
+praesi-versuchsdesign	posts/praesi-versuchsdesign/praesi-versuchsdesign.rmd	normal	-	Eigenes Studiendesign anhand vorgegebener Gliederung mit bekannten Fachbegriffen vorstellen.
+praxis_datenjudo	posts/praxis_datenjudo/praxis_datenjudo.rmd	trivial	T1	Dass unordentliche Rohdaten viel Aufbereitungszeit kosten, liegt auch für Laien nahe.
+praxisprobleme1	posts/praxisprobleme1/praxisprobleme1.rmd	normal	-	Sieben getrennte Datenprüfungen, jeweils mit einfachen Standardbefehlen lösbar.
+predict_r	posts/predict_r/predict_r.rmd	normal	-	Aufbau von `predict()` mit `newdata` ist gelerntes Syntaxwissen.
+predictioncontest1	posts/predictioncontest1/predictioncontest1.rmd	schwer	S3	Komplettes Vorhersageprojekt mit Datenaufteilung, Rezept, Workflow und Kreuzvalidierung selbst programmieren.
+prior-wahl-beta1-vergleich-schoice	posts/prior-wahl-beta1-vergleich-schoice/prior-wahl-beta1-vergleich-schoice.rmd	normal	-	Man muss die beiden Normalverteilungen als Vorannahmen zu β₁ lesen können.
+priori-streuung	posts/priori-streuung/priori-streuung.rmd	normal	-	Exponentialverteilung als Priori für σ ist Kapitelwissen.
+priori-vs-posterior-praediktiv-schoice	posts/priori-vs-posterior-praediktiv-schoice/priori-vs-posterior-praediktiv-schoice.rmd	normal	-	Unterscheidung zweier Fachbegriffe; die Vorsilben helfen, verraten aber nicht alles.
+priori-washed-out-schoice	posts/priori-washed-out-schoice/priori-washed-out-schoice.rmd	normal	-	Dass viele Daten die Priori überstimmen, ist Kapitelwissen.
+prioris-nicht-zentrieren-interaktion-schoice	posts/prioris-nicht-zentrieren-interaktion-schoice/prioris-nicht-zentrieren-interaktion-schoice.rmd	normal	-	Einzelfrage zur Bedeutung der Haupteffekte ohne Zentrierung, im Kapitel erklärt.
+priorwahl1	posts/priorwahl1/priorwahl1.rmd	normal	-	Man muss nur erkennen, dass eine SD von 500 bei z-Werten viel zu weit ist.
+priorwahl2	posts/priorwahl2/priorwahl2.rmd	normal	-	Passende Priori bei z-Werten über Mittelwert und Streuung auswählen.
+prob-disjunkt	posts/prob-disjunkt/index.qmd	normal	-	Definition disjunkter Ereignisse ist zu lernendes Begriffswissen.
+prob-disjunkt2	posts/prob-disjunkt2/index.qmd	trivial	T1	Eine Karte kann nicht zugleich König und Dame sein; die Option erklärt den Begriff mit.
+prob-elementarereignis	posts/prob-elementarereignis/index.qmd	trivial	T3	„Elementar“ verrät die Antwort „einzelnes, nicht weiter zerlegbares Ergebnis“.
+prob-ereignisraum	posts/prob-ereignisraum/index.qmd	trivial	T2	Die sechs Elemente der Menge stehen im Text, man muss sie nur zählen.
+prob-hyps	posts/prob-hyps/index.qmd	normal	-	Unterschied frequentistischer und Bayes-Statistik ist zu lernendes Begriffswissen.
+prob-sicher-unmoeglich	posts/prob-sicher-unmoeglich/index.qmd	trivial	T1	Dass ein Würfel sicher unter 7 und unmöglich über 6 zeigt, ist Alltagswissen.
+prob-vereinigung	posts/prob-vereinigung/index.qmd	normal	-	Der Additionssatz muss bekannt sein und einmal angewendet werden.
+prob-voll-esystem	posts/prob-voll-esystem/index.qmd	normal	-	Eigenschaften eines vollständigen Ereignissystems sind Begriffswissen in formaler Schreibweise.
+probability-of-direction-schoice	posts/probability-of-direction-schoice/probability-of-direction-schoice.rmd	trivial	T3	„Probability of direction“ verrät: Wahrscheinlichkeit für ein bestimmtes Vorzeichen.
+pruefen-vs-schaetzen-unterschied-schoice	posts/pruefen-vs-schaetzen-unterschied-schoice/pruefen-vs-schaetzen-unterschied-schoice.rmd	trivial	T3	Schon die Wörter „Testen“ und „Schätzen“ verraten Ja-Nein-Entscheidung gegenüber Größe.
+punktschaetzer-reicht-nicht	posts/punktschaetzer-reicht-nicht/punktschaetzer-reicht-nicht.rmd	normal	-	Standardfehler zweier Regressionsausgaben vergleichen und die Wahl begründen.
+punktschaetzer-reicht-nicht2	posts/punktschaetzer-reicht-nicht2/punktschaetzer-reicht-nicht2.rmd	normal	-	Eigenes Beispiel zur Ungewissheit von Koeffizienten; setzt Regressionsbegriffe voraus.
+pupil-size	posts/pupil-size/pupil-size.rmd	schwer	S1,S3	Bayes-Modell selbst aufstellen, begründen, Priori-Prädiktiv-Verteilung simulieren und auswerten.
+pupil-size2	posts/pupil-size2/index.rmd	normal	-	Passende Ausgabe (95%-ETI) finden und Differenz der Grenzen bilden.
+purrr-map01	posts/purrr-map01/purrr-map01.rmd	normal	-	Drei Spalten mit kurzem Code und `paste()` oder `unite()` erzeugen.
+purrr-map02	posts/purrr-map02/purrr-map02.rmd	normal	-	PDF einlesen, tokenisieren und Wörter zählen; kurze Standardpipe.
+purrr-map03	posts/purrr-map03/purrr-map03.rmd	normal	-	Die Schritte sind vorgegeben und jeweils mit einem Standardbefehl lösbar.
+purrr-map04	posts/purrr-map04/purrr-map04.qmd	schwer	S3	Listenspalte erzeugen, mit `map()` und anonymer Funktion auswerten und wieder entschachteln.
+purrr-map05	posts/purrr-map05/purrr-map05.rmd	schwer	S3	Zufallszahlen als Listenspalte simulieren und mit `map_dbl()` zeilenweise auswerten.
+purrr-map06	posts/purrr-map06/purrr-map06.rmd	schwer	S3	Datensätze in Listenspalte verschachteln und Funktion per `map()` darauf anwenden.
+pwert	posts/pwert/index.qmd	schwer	W1,W4	Alle acht Aussagen sind typische Fehldeutungen des p-Werts, keine stimmt.
+pwert-interpretation-schoice	posts/pwert-interpretation-schoice/pwert-interpretation-schoice.rmd	normal	-	Einzelfrage zur Definition des p-Werts, im Kapitel ausdrücklich behandelt.
+pwert2	posts/pwert2/index.qmd	normal	-	Einzelfrage zum Zusammenhang von Stichprobengröße und Signifikanz.
+qm2-quiz-globus	posts/qm2-quiz-globus/index.qmd	normal	-	Einzelne Richtig-Falsch-Aussagen zu Grundbegriffen des Bayes-Updates.
+qm2-quiz-inferenz	posts/qm2-quiz-inferenz/index.qmd	normal	-	Richtig-Falsch-Fragen zu Grundbegriffen der Inferenz; gelerntes Begriffswissen genügt.
+qm2-quiz-wskt	posts/qm2-quiz-wskt/index.qmd	normal	-	Richtig-Falsch-Fragen zu Grundbegriffen der Wahrscheinlichkeit; Definitionen und Formeln muss man kennen.
+quantil-90-interpretation-schoice	posts/quantil-90-interpretation-schoice/quantil-90-interpretation-schoice.rmd	normal	-	Ein einzelnes Quantil der Post-Verteilung deuten; die Definition des Quantils genügt.
+quantil-90-interpretation2-schoice	posts/quantil-90-interpretation2-schoice/quantil-90-interpretation2-schoice.rmd	normal	-	Ein einzelnes Quantil deuten; nur Richtung und Rolle der Zahlen beachten.
+quantil-verteilungsfunktion-unterschied-schoice	posts/quantil-verteilungsfunktion-unterschied-schoice/quantil-verteilungsfunktion-unterschied-schoice.rmd	normal	-	Unterschied von Quantil und Verteilungsfunktion ist ein einzelner Begriffsvergleich.
+quantil_transfer	posts/quantil_transfer/quantil_transfer.rmd	normal	-	Definition des Quantils auf Hauspreise anwenden; den Fachbegriff muss man kennen.
+quap1	posts/quap1/quap1.rmd	normal	-	Modelldefinition nahezu eins zu eins in einen Standardaufruf von quap() übertragen.
+quiz-qm2-verteilungen	posts/quiz-qm2-verteilungen/index.qmd	normal	-	Richtig-Falsch-Fragen zu Verteilungen; meist Begriffswissen, einmal eine kurze Binomialrechnung.
+r-quiz	posts/r-quiz/r-quiz.qmd	normal	-	Einfache R-Grundlagen wie Zuweisung, Vektor und Summe; R-Syntax ist nötig.
+r2_logik	posts/r2_logik/r2_logik.rmd	normal	-	R-Quadrat aus zwei MSE-Werten berechnen; die Formel muss man kennen.
+r_syntax_correlation	posts/r_syntax_correlation/r_syntax_correlation.rmd	normal	-	Kurze Pipe mit correlation() und summary() erkennen; Kenntnis der Pakete nötig.
+r_vs_r2	posts/r_vs_r2/r_vs_r2.rmd	normal	-	Nichtlinearer Zusammenhang von r und R-Quadrat ist ein einzelner Gedankenschritt.
+r_vs_rstudio	posts/r_vs_rstudio/r_vs_rstudio.rmd	normal	-	Einfache Analogie, aber man muss R und RStudio kennen.
+randomdag1	posts_buggy/randomdag1/randomdag1.buggy	schwer	S1,S4	Im Zufalls-DAG mit 6 bis 7 Knoten Pfade prüfen und minimale Adjustierungsmenge bestimmen.
+range_restriction	posts/range_restriction/range_restriction.rmd	normal	-	Wirkung der eingeschränkten Spannweite auf die Korrelation ist gelerntes Konzeptwissen.
+rechtschreibung1	posts/rechtschreibung1/rechtschreibung1.rmd	trivial	T1	Deutsche Rechtschreibung ist Allgemeinwissen; die falschen Varianten sind meist offensichtlich verschrieben.
+regebene	posts/regebene/regebene.rmd	trivial	T2,T4	Der Hinweis auf die Vorhersagefläche verrät die Ebene; die übrigen Formen sind abwegig.
+regex-insert-char	posts/regex-insert-char/regex-insert-char.rmd	normal	-	Ein einzelner Ersetzungsbefehl mit Regex oder paste0() genügt.
+regex01	posts/regex01/regex01.qmd	normal	-	Dateinamen mit list.files() und einfachem Muster filtern.
+regex02	posts/regex02/regex02.qmd	normal	-	Ein einfacher regulärer Ausdruck für reine Ziffernfolgen genügt.
+regex03	posts/regex03/regex03.qmd	normal	-	Erstes Wort mit einem kurzen regulären Ausdruck herausziehen.
+regr-bayes-interpret	posts/regr-bayes-interpret/regr-bayes-interpret.rmd	normal	-	Standardmodell berechnen und Koeffizienten samt einer einfachen Interaktion deuten.
+regr-bayes-interpret02	posts/regr-bayes-interpret02/regr-bayes-interpret02.rmd	schwer	S4,W5	Interaktion, z-Standardisierung und bedingte Haupteffekte müssen gemeinsam gedeutet werden.
+regr-bayes-interpret02a	posts/regr-bayes-interpret02a/regr-bayes-interpret02a.qmd	schwer	S4,W5	Interaktion, z-Standardisierung und bedingte Haupteffekte müssen gemeinsam gedeutet werden.
+regr-bayes-interpret03	posts/regr-bayes-interpret03/regr-bayes-interpret03.rmd	schwer	S4,W5	Interaktion bei z-standardisierter AV und UV samt bedingten Haupteffekten selbst deuten.
+regr-bayes-interpret03a	posts/regr-bayes-interpret03a/regr-bayes-interpret03a.qmd	schwer	S4,W5	Interaktion bei z-standardisierter AV und UV samt bedingten Haupteffekten selbst deuten.
+regr-spezialfaelle-schoice	posts/regr-spezialfaelle-schoice/regr-spezialfaelle-schoice.rmd	normal	-	Skalenniveaus von t-Test, ANOVA und Korrelation zuordnen; gelerntes Begriffswissen.
+regr-tree01	posts/regr-tree01/regr-tree01.rmd	schwer	S3	Vollständigen Tidymodels-Workflow mit Kreuzvalidierung und Tuning eines Entscheidungsbaums selbst schreiben.
+regr-tree02	posts/regr-tree02/regr-tree02.rmd	schwer	S3	Tidymodels-Workflow mit Tuning aller Baumparameter und Kreuzvalidierung selbst schreiben.
+regr-tree03	posts/regr-tree03/regr-tree03.rmd	schwer	S3	Tidymodels-Workflow mit eigenem Tuning-Grid für alle Baumparameter selbst schreiben.
+regr-yb-interpretation-schoice	posts/regr-yb-interpretation-schoice/regr-yb-interpretation-schoice.rmd	normal	-	Achsenabschnitt und Regressionsgewicht bei binärem Prädiktor deuten ist Standardstoff.
+regression	posts/regression/regression.rmd	schwer	S1	Steigung aus r und Varianzen, dann Achsenabschnitt, dann Vorhersage ohne vorgegebenen Weg berechnen.
+regression1	posts/regression1/regression1.rmd	schwer	S2,W5	Oft logarithmierte Variablen; Koeffizienten müssen per Exponentialfunktion in Prozent umgerechnet werden.
+regression1a	posts/regression1a/regression1a.rmd	normal	-	Aussagen zu einer einfachen linearen Regression anhand der Koeffizienten prüfen.
+regression1b	posts/regression1b/regression1b.rmd	normal	-	Aussagen zu einer einfachen linearen Regression anhand der Koeffizienten prüfen.
+regression2	posts/regression2/regression2.rmd	normal	-	Vorzeichen von Steigung und Achsenabschnitt im Streudiagramm mit Gleichungen abgleichen.
+regression3	posts/regression3/regression3.rmd	schwer	S4,W5	Diagramm lesen und Achsenabschnitt, Steigung, Gruppeneffekt und Interaktion zugleich der Gleichung zuordnen.
+regression4	posts/regression4/regression4.rmd	normal	-	Werte in eine Regressionsgleichung mit Interaktionsterm aus der Tabelle einsetzen.
+regression5	posts/regression5/regression5.rmd	normal	-	Gegebene Werte in eine Regressionsgleichung mit Interaktionsterm einsetzen.
+regression6	posts/regression6/regression6.rmd	normal	-	Haupteffekt bei X2 = 0 am Vorzeichen des Koeffizienten ablesen; Regressionswissen genügt.
+regression6a	posts/regression6a/regression6a.rmd	normal	-	Positiven Koeffizienten eines binären Prädiktors bei konstanten übrigen Variablen deuten.
+regressionbegriff	posts/regressionbegriff/regressionbegriff.rmd	normal	-	Der Fachbegriff Regression muss gelernt sein; ansonsten reine Lücke.
+regressionsgeraden-ungewissheit-schoice	posts/regressionsgeraden-ungewissheit-schoice/regressionsgeraden-ungewissheit-schoice.rmd	trivial	T4	Mehr Streuung bedeutet mehr Ungewissheit; die übrigen Optionen sind abwegig.
+regressionsgleichung-berechnen-schoice	posts/regressionsgleichung-berechnen-schoice/regressionsgleichung-berechnen-schoice.rmd	trivial	T6	Nur x = 40 in die angegebene Geradengleichung einsetzen.
+regressionsmodell-struktur-schoice	posts/regressionsmodell-struktur-schoice/regressionsmodell-struktur-schoice.rmd	normal	-	Modellspezifikation lesen und Parameter mit Priori von berechneten Größen unterscheiden.
+remove-digits	posts/remove-digits/index.qmd	normal	-	Kurze Pipe mit str_remove_all() und unique() genügt.
+repro1-sessioninfo	posts/repro1-sessioninfo/repro1-sessioninfo.rmd	normal	-	Einen einzelnen R-Befehl wie sessionInfo() kennen.
+reproduzierbarkeit	posts/reproduzierbarkeit/reproduzierbarkeit.rmd	normal	-	Fachbegriff muss gelernt sein; die Verwechslung mit Replikation liegt nahe.
+resid_calc	posts/resid_calc/resid_calc.rmd	normal	-	Residuum als beobachteter minus vorhergesagter Wert; die Vorzeichenregel muss man kennen.
+residuen_summe	posts/residuen_summe/residuen_summe.rmd	normal	-	Schwerpunkteigenschaft des Mittelwerts ist gelerntes Wissen in einem Schritt.
+residuen_vergleich	posts/residuen_vergleich/residuen_vergleich.rmd	normal	-	Wirkung der Gruppierung auf die Residuen ist ein einzelner Gedankenschritt.
+residuum_definition	posts/residuum_definition/residuum_definition.rmd	trivial	T2,T3	Der Zusatz „Abweichung“ in der Frage führt direkt zur einzigen Option mit „Differenz“.
+rethink2m1	posts/rethink2m1/rethink2m1.qmd	normal	-	Gittermethode aus dem Kapitel dreimal gleichartig mit dbinom() anwenden.
+rethink2m2	posts/rethink2m2/rethink2m2.qmd	normal	-	Bekannte Gittermethode mit einer leicht abgewandelten Priori wiederholen.
+rethink2m3	posts/rethink2m3/rethink2m3.qmd	schwer	S2	Bayes-Formel mit totaler Wahrscheinlichkeit ohne vorgegebenen Ansatz selbst aufstellen.
+rethink2m4	posts/rethink2m4/rethink2m4.qmd	schwer	W1,W3	Kartenparadox: Das Ergebnis 2/3 widerspricht der Intuition; Zählmethode auf neue Situation übertragen.
+rethink2m5	posts/rethink2m5/rethink2m5.qmd	schwer	S2,W1	Bayes-Rechnung mit doppelter schwarzer Karte selbst ansetzen; das Ergebnis ist kontraintuitiv.
+rethink2m6	posts/rethink2m6/rethink2m6.qmd	schwer	S2,W1	Ungleiche Priori-Gewichte und Zählwege der Karten selbst zu einer Bayes-Rechnung verbinden.
+rethink2m7	posts/rethink2m7/rethink2m7.qmd	schwer	S1,W1	Zwei Ziehungen ohne Zurücklegen: alle Pfade je Hypothese zählen und normieren.
+rethink3e1-7	posts/rethink3e1-7/rethink3e1-7.rmd	normal	-	Code ist vorgegeben; Anteile, Quantile und Intervalle per Standardaufruf bestimmen.
+rethink3e1-7-paper	posts/rethink3e1-7-paper/index.qmd	normal	-	Flächenanteile und Quantile grob aus dem Dichtediagramm der Post-Verteilung schätzen.
+rethink3m1	posts/rethink3m1/rethink3m1.rmd	normal	-	Gittermethode aus dem Kapitel mit neuen Zahlen für den Globusversuch wiederholen.
+rethink3m2	posts/rethink3m2/rethink3m2.rmd	normal	-	Gittermethode, Stichprobenziehen und HDI folgen dem bekannten Schema aus dem Kapitel.
+rethink3m3	posts/rethink3m3/rethink3m3.rmd	schwer	S1,S3	Post-Verteilung berechnen, Stichproben ziehen und daraus selbst eine PPV simulieren.
+rethink3m4	posts/rethink3m4/rethink3m4.qmd	schwer	S1,S3	Post-Verteilung, Stichproben und PPV für einen anderen Versuchsumfang selbst simulieren.
+rethink3m5	posts/rethink3m5/rethink3m5.qmd	schwer	S1,S3	Stufen-Priori, HDI und zwei PPV-Simulationen selbst programmieren und mit flacher Priori vergleichen.
+rethink3m6	posts/rethink3m6/rethink3m6.qmd	schwer	S1,S3	Stichprobenumfang per eigener Simulationsfunktion über viele Wurfzahlen selbst bestimmen.
+rethink4e1	posts/rethink4e1/rethink4e1.rmd	normal	-	Likelihood-Zeile von Priori und Regressionsformel unterscheiden ist ein einzelner Begriff.
+rethink4e2	posts/rethink4e2/rethink4e2.rmd	normal	-	Parameter in der Modelldefinition zählen; man muss Parameter und Daten unterscheiden.
+rethink4e3	posts/rethink4e3/rethink4e3.qmd	normal	-	Bekannte Form des Bayes-Theorems auf ein Modell mit zwei Parametern übertragen.
+rethink_2e4	posts/rethink_2e4/rethink_2e4.rmd	normal	-	Subjektiven Wahrscheinlichkeitsbegriff am bekannten Globusbeispiel erläutern.
+rf-finalize	posts/rf-finalize/rf-finalize.rmd	schwer	S3	Random Forest mit Tuning und Kreuzvalidierung als vollständigen Tidymodels-Workflow schreiben.
+rf-finalize2	posts/rf-finalize2/rf-finalize2.rmd	schwer	S3	Tuning-Workflow für Random Forest schreiben und Tuningwerte aus dem Ergebnisobjekt auslesen.
+rf-finalize3	posts/rf-finalize3/rf-finalize3.rmd	schwer	S3	Tuninggrid für alle Parameter samt datenabhängigem mtry-Bereich selbst erstellen.
+rf-usemodels	posts/rf-usemodels/rf-usemodels.rmd	schwer	S3	Tidymodels-Modell mit Tuning und Kreuzvalidierung erstellen; die usemodels-Vorlage muss man verstehen.
+ridges-vergleichen	posts/ridges-vergleichen/ridges-vergleichen.rmd	normal	-	Schiefe von Verteilungen im Ridgeplot erkennen; Fachbegriffe sind nötig.
+ridges-vergleichen2	posts/ridges-vergleichen2/ridges-vergleichen2.rmd	normal	-	Aus der Rechtsschiefe im Diagramm auf die Lage von Median und Mittelwert schließen.
+rmd-01	posts/rmd-01/rmd-01.rmd	normal	-	Fehler im YAML-Kopf erkennen; dafür muss man die RMarkdown-Syntax kennen.
+rmd-02	posts/rmd-02/rmd-02.rmd	normal	-	Reines Syntaxwissen zu Markdown.
+rmse_sd_bezug	posts/rmse_sd_bezug/rmse_sd_bezug.rmd	normal	-	Bezug von RMSE im Nullmodell und Standardabweichung über die Definition erkennen.
+robo-professor-rope-schoice	posts/robo-professor-rope-schoice/robo-professor-rope-schoice.rmd	normal	-	ROPE-Entscheidungsregel auf einen einzelnen Anteil von 10 % anwenden.
+robuste_streuung	posts/robuste_streuung/robuste_streuung.rmd	normal	-	Robustheit des IQR ist gelerntes Begriffswissen.
+robustheit	posts/robustheit/robustheit.rmd	normal	-	Robuste Kennzahl benennen ist gelerntes Begriffswissen.
+rohdaten_drop_na	posts/rohdaten_drop_na/rohdaten_drop_na.rmd	normal	-	Wirkung von drop_na() ohne Spaltenangabe kennen; R-Wissen nötig.
+rohdaten_dublette	posts/rohdaten_dublette/rohdaten_dublette.rmd	trivial	T1	Doppelte Fälle erkennt man mit Alltagslogik an der eindeutigen Auktionsnummer.
+rohdaten_einlesen_skip	posts/rohdaten_einlesen_skip/rohdaten_einlesen_skip.rmd	normal	-	Verhalten von read_csv() und Argument skip kennen; R-Wissen nötig.
+rohdaten_extremwert_entscheidung	posts/rohdaten_extremwert_entscheidung/rohdaten_extremwert_entscheidung.rmd	trivial	T1	Mit Alltagslogik klar: Das Bündel gehört nicht zur Frage nach dem Preis eines Spiels.
+rohdaten_fehlcode	posts/rohdaten_fehlcode/rohdaten_fehlcode.rmd	normal	-	Man muss wissen, wie read_csv() und na.rm mit Fehlcodes umgehen.
+rohdaten_unplausibel_extrem	posts/rohdaten_unplausibel_extrem/rohdaten_unplausibel_extrem.rmd	trivial	T1,T2	Der Text nennt die Dauer von 70 Tagen selbst als unmöglich.
+rope-chinstrap-gentoo-interpretation-schoice	posts/rope-chinstrap-gentoo-interpretation-schoice/rope-chinstrap-gentoo-interpretation-schoice.rmd	normal	-	ROPE-Entscheidungsregel auf zwei Gruppen anwenden.
+rope-default-grenze-rechnung-schoice	posts/rope-default-grenze-rechnung-schoice/rope-default-grenze-rechnung-schoice.rmd	trivial	T6	Nur 10 % von 800 berechnen; die Regel steht im Text.
+rope-entscheidungsregel-schoice	posts/rope-entscheidungsregel-schoice/rope-entscheidungsregel-schoice.rmd	normal	-	Entscheidungsregel des ROPE-Verfahrens ist gelerntes Wissen.
+rope-konzept-schoice	posts/rope-konzept-schoice/rope-konzept-schoice.rmd	normal	-	Grundidee des ROPE-Verfahrens ist gelerntes Begriffswissen.
+rope-luecke	posts/rope-luecke/index.qmd	normal	-	Entscheidungsregel zu HDI und ROPE muss man kennen, um „verwirft“ zu wählen.
+rope-regr	posts/rope-regr/rope-regr.rmd	normal	-	Reines Faktenwissen: Kruschkes Grenzwert für Regressionskoeffizienten.
+rope1	posts/rope1/rope1.rmd	normal	-	Reines Begriffswissen: Name des Verfahrens von Kruschke.
+rope2	posts/rope2/rope2.rmd	normal	-	Einfaches Bayes-Modell und rope() mit angegebenem Bereich sind Standardaufrufe.
+rope2a	posts/rope2a/index.rmd	normal	-	Einfaches Bayes-Modell und rope() mit angegebenem Bereich sind Standardaufrufe.
+rope3	posts/rope3/rope3.rmd	normal	-	Einfaches Bayes-Modell mit einer UV und anschließender Standardaufruf von rope().
+rope3a	posts/rope3a/index.rmd	normal	-	Fertige ROPE-Ausgabe eines einfachen Modells mit der Entscheidungsregel deuten.
+rope4	posts/rope4/rope4.rmd	schwer	W2,W5	Man muss selbst erkennen, dass der Interaktionseffekt zu modellieren und zu deuten ist.
+rowmeans-groupby-summarise	posts/rowmeans-groupby-summarise/index.qmd	normal	-	Zeilenmittelwerte und gruppierte Zusammenfassung sind eine kurze Standard-Pipe.
+rquadrat	posts/rquadrat/rquadrat.rmd	normal	-	R-Quadrat zweier Streudiagramme vergleichen; Bezug zur Streuung um die Gerade nötig.
+rstanarm-standard-prior-rechnung-schoice	posts/rstanarm-standard-prior-rechnung-schoice/rstanarm-standard-prior-rechnung-schoice.rmd	normal	-	Rate nach angegebener Formel berechnen; Erwartungswert der Exponentialverteilung muss man kennen.
+rstudio_gui_view	posts/rstudio_gui_view/rstudio_gui_view.rmd	trivial	T1,T4	Klick auf ein Tabellensymbol zeigt naheliegend die Tabelle; andere Optionen wirken abwegig.
+samples-nyc	posts/samples-nyc/index.qmd	normal	-	Drei Stichprobenmittel mit Standard-Pipes berechnen und die Stichprobengüte begründen.
+samples-nyc2	posts/samples-nyc2/index.qmd	normal	-	Drei Stichprobenstrategien mit Standard-Pipes nachrechnen und begründet vergleichen.
+samplesplit	posts/samplesplit/samplesplit.rmd	normal	-	Rollen von Analyse- und Assessment-Sample sind gelerntes Begriffswissen.
+sampling-weight-by-schoice	posts/sampling-weight-by-schoice/sampling-weight-by-schoice.rmd	normal	-	Zwei Argumente von slice_sample() verstehen; R-Wissen nötig.
+saratoga-cor1	posts/saratoga-cor1/saratoga-cor1.qmd	normal	-	Kurze Pipe mit Gruppierung und cor(); ntile() ist als Tipp angegeben.
+saratoga-cor2	posts/saratoga-cor2/saratoga-cor2.qmd	normal	-	Kurze Pipe mit group_by() und cor() genügt.
+saturiertes-modell-schwaeche-schoice	posts/saturiertes-modell-schwaeche-schoice/saturiertes-modell-schwaeche-schoice.rmd	normal	-	Falsifizierbarkeit saturierter Modelle ist ein einzelner gelernter Gedanke.
+scatter_ellipse	posts/scatter_ellipse/scatter_ellipse.rmd	normal	-	Ellipsenform und Steigung in einen Korrelationswert übersetzen; Fachwissen nötig.
+scatterplot-art-korrelation	posts/scatterplot-art-korrelation/scatterplot-art-korrelation.rmd	normal	-	Stärke und Richtung einer Korrelation im Streudiagramm erkennen.
+scatterplot-de	posts/scatterplot-de/scatterplot-de.rmd	normal	-	Mittelwert, Streuung, Korrelation und Regressionswert einzeln am Streudiagramm abschätzen.
+schein_korr	posts/schein_korr/schein_korr.rmd	trivial	T2	Der Hinweis auf die Drittvariable nennt die richtige Option wörtlich.
+scheinkorrelation_glatze	posts/scheinkorrelation_glatze/scheinkorrelation_glatze.rmd	trivial	T2,T3	Der Text beschreibt einen Zusammenhang ohne Kausalwirkung; „Scheinkorrelation“ erklärt sich selbst.
+schiefe-erkennen	posts/schiefe-erkennen/schiefe-erkennen.rmd	normal	-	Schiefe im Histogramm erkennen; die Fachbegriffe muss man kennen.
+schiefe-erkennen2	posts/schiefe-erkennen2/schiefe-erkennen2.rmd	normal	-	Lage von Mittelwert und Median mit der Schiefe im Histogramm verbinden.
+schiefe1	posts/schiefe1/schiefe1.rmd	normal	-	Verteilungsform im Dichtediagramm erkennen; die Fachbegriffe muss man kennen.
+schiefe1-b	posts/schiefe1-b/schiefe1-b.rmd	normal	-	Verteilungsform einer Alltagsvariable einschätzen; Begriffe wie rechtsschief sind nötig.
+schiefe_interpolation	posts/schiefe_interpolation/schiefe_interpolation.rmd	normal	-	Aus Mittelwert größer als Median auf Rechtsschiefe schließen ist Standardwissen.
+schlussarten-abduktion-formel	posts/schlussarten-abduktion-formel/schlussarten-abduktion-formel.rmd	normal	-	Schlussart einer Formel zuordnen; Begriff und Quantoren muss man kennen.
+schlussarten-deduktion-formel	posts/schlussarten-deduktion-formel/schlussarten-deduktion-formel.rmd	normal	-	Schlussart einer Formel zuordnen; Begriff und Quantoren muss man kennen.
+schlussarten-induktion-formel	posts/schlussarten-induktion-formel/schlussarten-induktion-formel.rmd	normal	-	Schlussart einer Formel zuordnen; Begriff und Quantoren muss man kennen.
+schmalste-post	posts/schmalste-post/index.qmd	normal	-	Kleinste Streuung in der Schreibweise der Normalverteilung erkennen.
+schminke1	posts/schminke1/schminke1.rmd	normal	-	Wert in der Ergebnistabelle eines englischen Fachartikels finden; Tabellenverständnis nötig.
+scikit-llm-zeroshot	posts/scikit-llm-zeroshot/scikit-llm-zeroshot.qmd	schwer	S3	Python-Workflow mit venv, API-Anmeldung, Klassifikator und Vorhersage selbst schreiben.
+sd-vergleich	posts/sd-vergleich/sd-vergleich.rmd	normal	-	Streuung von Histogrammen vergleichen; Gleich- gegen Normalverteilung braucht Verständnis der SD.
+sd_vs_varianz	posts/sd_vs_varianz/sd_vs_varianz.rmd	normal	-	Trotz Hinweis braucht man die Begriffe Standardabweichung und Varianz.
+select	posts/select/select.rmd	normal	-	Falsches Trennzeichen erkennen; R-Syntax von select() muss man kennen.
+select-b	posts/select-b/select-b.rmd	trivial	T5	Richtige Option ist die längste und einzige offene; die übrigen sind absolut formuliert.
+select_anwendung	posts/select_anwendung/select_anwendung.rmd	normal	-	Zwischen select() und filter() unterscheiden ist einfaches R-Wissen.
+sentiws2	posts/sentiws2/sentiws2.qmd	normal	-	Ein einzelner Aufruf von unnest_tokens() genügt.
+shrinkage1	posts/shrinkage1/shrinkage1.rmd	normal	-	Eigenschaften von Ridge und Lasso sind gelerntes Begriffswissen.
+sicherheit	posts/sicherheit/sicherheit.qmd	normal	-	Gegenwahrscheinlichkeit bilden und Multiplikationssatz anwenden; zwei Standardschritte.
+sicherheit2	posts/sicherheit2/sicherheit2.qmd	normal	-	Gegenwahrscheinlichkeit bilden und mit 1000 potenzieren; zwei Standardschritte.
+signifikanz-gelman-definition-schoice	posts/signifikanz-gelman-definition-schoice/signifikanz-gelman-definition-schoice.rmd	normal	-	Definition der Signifikanz über den Schätzbereich muss man gelernt haben.
+signifikanz-stichprobengroesse-schoice	posts/signifikanz-stichprobengroesse-schoice/signifikanz-stichprobengroesse-schoice.rmd	normal	-	Einzelfrage zu Effektgröße, Stichprobengröße und Signifikanz; braucht Fachwissen.
+sim-prior	posts/sim-prior/sim-prior.rmd	schwer	S3	Zweistufige Simulation der Priori-Prädiktiv-Verteilung muss man selbst programmieren.
+simpson-paradox-schoice	posts/simpson-paradox-schoice/simpson-paradox-schoice.rmd	trivial	T2	Die Frage sagt schon, dass die Empfehlung bei gleichen Zahlen vom Kausalmodell abhängt.
+simpson-paradox-vorzeichenwechsel-schoice	posts/simpson-paradox-vorzeichenwechsel-schoice/simpson-paradox-vorzeichenwechsel-schoice.rmd	trivial	T2	Die Frage nennt die Vorzeichenumkehr, nur eine Option greift sie auf.
+simpsonpara	posts/simpsonpara/simpsonpara.rmd	normal	-	Den Fachbegriff Simpson-Paradox muss man kennen.
+simu-p-wert	posts/simu-p-wert/simu-p-wert.rmd	normal	-	Simulation ist vorgegeben; man zählt nur seltene Ergebnisse aus und deutet sie.
+simu-unif2	posts/simu-unif2/index.qmd	trivial	T1	Mehr als 5 von 10 Minuten warten: 50 % ergibt sich aus Alltagslogik.
+simu-unif3	posts/simu-unif3/index.qmd	trivial	T1	Acht von zehn Minuten sind 80 %, das ergibt sich aus Alltagslogik.
+simu-uniform	posts/simu-uniform/index.qmd	normal	-	Man muss die R-Funktion `runif()` und ihre Argumente kennen.
+skalenniveau-celsius-argument	posts/skalenniveau-celsius-argument/skalenniveau-celsius-argument.rmd	normal	-	Argument mit willkürlichem Nullpunkt ist Standardstoff zu Skalenniveaus.
+skalenniveau1	posts/skalenniveau1/skalenniveau1.rmd	normal	-	Skalenniveaus muss man kennen und Variablen zuordnen.
+skalenniveau1a	posts/skalenniveau1a/skalenniveau1a.rmd	normal	-	Den Begriff metrisches Skalenniveau muss man kennen.
+skalenniveau1b	posts/skalenniveau1b/skalenniveau1b.rmd	normal	-	Vier Variablen als metrisch oder nicht einordnen, braucht den Fachbegriff.
+skalenniveau2	posts/skalenniveau2/skalenniveau2.rmd	normal	-	Variablentyp anhand von Daten und R-Klassen bestimmen, braucht R-Grundwissen.
+skalenniveau_intervall	posts/skalenniveau_intervall/skalenniveau_intervall.rmd	normal	-	Bedeutung des echten Nullpunkts für das Skalenniveau muss man kennen.
+skalenniveau_ordinal	posts/skalenniveau_ordinal/skalenniveau_ordinal.rmd	normal	-	Definition des Ordinalniveaus ist gelerntes Begriffswissen.
+slope_inter	posts/slope_inter/slope_inter.rmd	trivial	T1	Steigung mal 10 Stunden rechnen: Das ist Schulmathematik zu Geraden.
+small-wide-normal	posts/small-wide-normal/index.qmd	normal	-	Man muss wissen, dass eine schmale Posterior-Verteilung mehr Sicherheit bedeutet.
+smape	posts/smape/smape.rmd	normal	-	Eigenschaften der Kennzahl SMAPE muss man kennen.
+smartphone1	posts/smartphone1/index.qmd	normal	-	Lange Fallstudie, aber lauter Standardschritte mit genannten Funktionen.
+smartphone_addict	posts/smartphone_addict/index.qmd	normal	-	Aufgabe ist unvollständig, eine Frage fehlt; daher keine Kennzeichnung.
+sophie-kann-fliegen	posts/sophie-kann-fliegen/index.qmd	normal	-	Die Notation der bedingten Wahrscheinlichkeit muss man verstehen.
+stan-glm-chains-schoice	posts/stan-glm-chains-schoice/stan-glm-chains-schoice.rmd	normal	-	Zweck mehrerer MCMC-Ketten ist gelerntes Fachwissen.
+stan-glm-intercept-schoice	posts/stan-glm-intercept-schoice/stan-glm-intercept-schoice.rmd	normal	-	Formel `~ 1` und Bedeutung des Intercepts muss man kennen.
+stan_glm01	posts/stan_glm01/stan_glm01.rmd	normal	-	Ein einzelner Standardaufruf von `stan_glm()` mit Priori-Argument ist zu schreiben.
+stan_glm01a	posts/stan_glm01a/index.rmd	normal	-	Prioris aus einem kurzen `stan_glm()`-Aufruf in Notation übersetzen.
+stan_glm_parameterzahl	posts/stan_glm_parameterzahl/stan_glm_parameterzahl.rmd	normal	-	Parameter zählen: Intercept, vier Dummy-Gewichte und Sigma sind Standardwissen.
+stan_glm_parameterzahl_simple	posts/stan_glm_parameterzahl_simple/stan_glm_parameterzahl_simple.rmd	normal	-	Parameter zählen: Intercept, vier Dummy-Gewichte und Sigma sind Standardwissen.
+stan_glm_prioriwerte	posts/stan_glm_prioriwerte/stan_glm_prioriwerte.rmd	schwer	S4	Priori-Code, Dummy-Kodierung, Normalverteilung und Sigma-Voreinstellung sind zu verknüpfen.
+stan_glm_priors_null	posts/stan_glm_priors_null/stan_glm_priors_null.rmd	normal	-	Vier kurze Wissensfragen zu Funktionsnamen, flachen Prioris und Parameterzahl.
+stand-regr	posts/stand-regr/index.qmd	normal	-	Ein Regressionsgewicht bei z-standardisierten Variablen ist zu deuten.
+statistischer-vs-kausaler-effekt-schoice	posts/statistischer-vs-kausaler-effekt-schoice/statistischer-vs-kausaler-effekt-schoice.rmd	trivial	T4	Zusammenhang ist nicht Ursache; die übrigen Optionen sind abwegig.
+step-dummy	posts/step-dummy/step-dummy.rmd	normal	-	Verhalten von `step_dummy()` ist Faktenwissen oder schnell ausprobiert.
+stetige-zv-dichte-schoice	posts/stetige-zv-dichte-schoice/stetige-zv-dichte-schoice.rmd	normal	-	Einzelfrage zum Unterschied von Dichte und Punktwahrscheinlichkeit.
+stichprobenanteil-vs-popanteil	posts/stichprobenanteil-vs-popanteil/stichprobenanteil-vs-popanteil.rmd	trivial	T1	Dass eine Stichprobe zufällig vom wahren Wert abweichen kann, sagt die Alltagslogik.
+stichprobengroesse_genauigkeit	posts/stichprobengroesse_genauigkeit/stichprobengroesse_genauigkeit.rmd	trivial	T1	Dass größere Stichproben genauer schätzen, ist Allgemeinwissen.
+stichprobenmethoden	posts/stichprobenmethoden/stichprobenmethoden.rmd	normal	-	Begriffe wie Cluster- und stratifizierte Stichprobe muss man kennen.
+stichprobenvert-vs-postvert-schoice	posts/stichprobenvert-vs-postvert-schoice/stichprobenvert-vs-postvert-schoice.rmd	normal	-	Zuordnung der bedingten Wahrscheinlichkeiten ist gelerntes Begriffswissen.
+stichprobenziehen1	posts/stichprobenziehen1/stichprobenziehen1.rmd	normal	-	Stichproben ziehen und Mittelwerte vergleichen gelingt mit Standardbefehlen.
+stipro-bayesbox01	posts/stipro-bayesbox01/stipro-bayesbox01.qmd	normal	-	Vorgehen steht im Skript; danach nur einen Anteil in der Stichproben-Bayesbox auszählen.
+stipro-bayesbox02	posts/stipro-bayesbox02/stipro-bayesbox02.qmd	normal	-	Vorgehen steht im Skript; danach nur einen Bereich in der Stichproben-Bayesbox auszählen.
+stipro-beschreiben	posts/stipro-beschreiben/stipro-beschreiben.rmd	normal	-	Deskriptive Kennwerte und ein Histogramm gelingen mit Standardbefehlen.
+stiprovert-life-exp	posts/stiprovert-life-exp/stiprovert-life-exp.rmd	normal	-	Stichproben ziehen, Mittelwert und SD berechnen und Streuung vergleichen ist Standard.
+stochastisch-vs-kausal-unabhaengig-schoice	posts/stochastisch-vs-kausal-unabhaengig-schoice/stochastisch-vs-kausal-unabhaengig-schoice.rmd	trivial	T2	Die richtige Option formuliert nur die in der Frage zitierte Aussage um.
+streudiagramm	posts/streudiagramm/streudiagramm.rmd	normal	-	Korrelation aus einem Streudiagramm zu schätzen braucht Verständnis von r.
+streuung-histogramm	posts/streuung-histogramm/streuung-histogramm.rmd	normal	-	Lage des Medians in einer schiefen Verteilung erkennen, braucht Diagrammverständnis.
+streuung-post	posts/streuung-post/index.qmd	normal	-	Breite des 95%-Intervalls durch vier teilen, ein Standardschritt zur Normalverteilung.
+streuung-post2	posts/streuung-post2/index.qmd	normal	-	Breite des 95%-Intervalls durch rund vier teilen, ein Standardschritt zur Normalverteilung.
+streuung-vs-intervall-schoice	posts/streuung-vs-intervall-schoice/streuung-vs-intervall-schoice.rmd	normal	-	Unterschied von Streuungsmaß und Intervall setzt Begriffe wie HDI und PI voraus.
+struktur_dataframe	posts/struktur_dataframe/struktur_dataframe.rmd	normal	-	Eigenschaften von Vektor und Dataframe in R muss man kennen.
+studie-a-oestrogen-stratifizieren-schoice	posts/studie-a-oestrogen-stratifizieren-schoice/studie-a-oestrogen-stratifizieren-schoice.rmd	normal	-	Konfundierer erkennen und passend stratifizieren ist Kernstoff des Kapitels.
+studie-b-blutdruck-nicht-stratifizieren-schoice	posts/studie-b-blutdruck-nicht-stratifizieren-schoice/studie-b-blutdruck-nicht-stratifizieren-schoice.rmd	normal	-	Mediator erkennen genügt; der Wirkpfad ist im Text beschrieben.
+subitizing	posts/subitizing/subitizing.rmd	normal	-	Genaue Definition des Fachbegriffs Subitizing muss man gelernt haben.
+subjektiv-bayes	posts/subjektiv-bayes/subjektiv-bayes.rmd	normal	-	Ein Beispiel für subjektive Modellannahmen nennen, braucht Kapitelwissen.
+summarise01	posts/summarise01/summarise01.rmd	normal	-	Ein Standardaufruf von `summarise()` mit `max()` genügt.
+summarise02	posts/summarise02/summarise02.rmd	normal	-	Kurze, vorgegebene Schrittfolge mit `group_by()` und `summarise()`.
+summarise03	posts/summarise03/summarise03.rmd	normal	-	Kurze, vorgegebene Schrittfolge mit `group_by()` und `summarise()`.
+summarise04	posts/summarise04/summarise04.rmd	normal	-	Gruppieren und Standardabweichung berechnen gelingt mit Standardbefehlen.
+summarise05	posts/summarise05/summarise05.rmd	normal	-	Gruppieren sowie IQR und MAA berechnen gelingt mit Standardbefehlen.
+summarise06	posts/summarise06/summarise06.rmd	normal	-	Streuungsmaße berechnen und wegen Extremwerten den robusten IQR wählen.
+summarize	posts/summarize/summarize.rmd	normal	-	Zweck der R-Funktion `summarise()` muss man kennen.
+supervisedlearning	posts/supervisedlearning/supervisedlearning.rmd	normal	-	Lernverfahren muss man geleitet oder ungeleitet zuordnen können.
+szenario-charakterisieren1	posts/szenario-charakterisieren1/szenario-charakterisieren1.rmd	normal	-	Regression, Vorhersage und Zahl der Prädiktoren erkennen, braucht Fachbegriffe.
+targets-multiple-data-files	posts/targets-multiple-data-files/targets-multiple-data-files.rmd	schwer	S3	Eine `targets`-Pipeline mit dynamischem Iterieren über Dateien ist selbst zu schreiben.
+taxonomie-bda	posts/taxonomie-bda/taxonomie-bda.rmd	normal	-	Definition von Präskription ist gelerntes Begriffswissen.
+tengku-hanis01	posts/tengku-hanis01/tengku-hanis01.rmd	schwer	S3	Random Forest mit Rezept, Kreuzvalidierung und Tuning in Tidymodels programmieren.
+test-mse1	posts/test-mse1/test-mse1.rmd	normal	-	Regression, Vorhersage und Zahl der Prädiktoren erkennen, braucht Fachbegriffe.
+test-mse2	posts/test-mse2/test-mse2.rmd	normal	-	Verlauf von Train- und Test-Fehler im Diagramm erkennen ist Kernstoff.
+theoretiker-empirismusrationalismus	posts/theoretiker-empirismusrationalismus/theoretiker-empirismusrationalismus.rmd	normal	-	Zuordnung von Philosophen zu Positionen ist gelerntes Faktenwissen.
+there-is-no-package	posts/there-is-no-package/there-is-no-package.rmd	normal	-	Fehlermeldung zu nicht installiertem Paket deuten, braucht R-Grundwissen.
+tidy1	posts/tidy1/tidy1.rmd	normal	-	Tidy-Tabelle erkennen: Neben den Hinweisen braucht man das Konzept Tidyformat.
+tidy_data	posts/tidy_data/tidy_data.rmd	normal	-	Definition des Tidy-Formats muss man kennen.
+tidydata1	posts/tidydata1/tidydata1.rmd	normal	-	Fünf Tabellen laden und die Normalform erkennen, braucht das Tidy-Konzept.
+tidymodels-ames-01	posts/tidymodels-ames-01/tidymodels-ames-01.qmd	normal	-	Lineares Modell mit logarithmierter AV ohne Tuning; R-Quadrat ausgeben ist Standard.
+tidymodels-ames-02	posts/tidymodels-ames-02/tidymodels-ames-02.qmd	normal	-	Lineares Modell mit logarithmierter AV ohne Tuning, Güte im Test-Sample ist Standard.
+tidymodels-ames-03	posts/tidymodels-ames-03/tidymodels-ames-03.qmd	schwer	S2	AV logarithmieren, vorhersagen und die Werte per Exponentialfunktion rücktransformieren.
+tidymodels-ames-04	posts/tidymodels-ames-04/tidymodels-ames-04.qmd	normal	-	Lineares Modell ohne Tuning; die Funktion `last_fit()` ist vorgegeben.
+tidymodels-ames-05	posts/tidymodels-ames-05/tidymodels-ames-05.qmd	schwer	S3	kNN-Modell mit Rezept, Kreuzvalidierung und Tuning in Tidymodels programmieren.
+tidymodels-error1	posts/tidymodels-error1/tidymodels-error1.qmd	schwer	S3	Fehlersuche in mehrstufiger Pipeline; die Ursache in der AV ist nicht offensichtlich.
+tidymodels-lasso	posts/tidymodels-lasso/tidymodels-lasso.qmd	schwer	S3	Lasso mit Rezept, Kreuzvalidierung und Tuning in Tidymodels programmieren.
+tidymodels-lasso2	posts/tidymodels-lasso2/tidymodels-lasso2.qmd	normal	-	Minimaler Lasso-Workflow ohne Tuning, Kreuzvalidierung und Datenaufteilung.
+tidymodels-lasso3	posts/tidymodels-lasso3/tidymodels-lasso3.qmd	schwer	S3	Lasso mit Tuning programmieren und die verbleibenden Prädiktoren auslesen.
+tidymodels-penguins01	posts/tidymodels-penguins01/tidymodels-penguins01.qmd	normal	-	Einfacher Standard-Workflow mit linearem Modell und ohne Tuning.
+tidymodels-penguins02	posts/tidymodels-penguins02/tidymodels-penguins02.rmd	normal	-	Einfacher Standard-Workflow mit kNN-Modell, ausdrücklich ohne Tuning.
+tidymodels-penguins03	posts/tidymodels-penguins03/tidymodels-penguins03.rmd	schwer	S3	kNN-Workflow mit Kreuzvalidierung und Tuning von K programmieren.
+tidymodels-penguins04	posts/tidymodels-penguins04/tidymodels-penguins04.rmd	schwer	S3	kNN-Workflow mit wiederholter Kreuzvalidierung und Tuning von K programmieren.
+tidymodels-penguins05	posts/tidymodels-penguins05/tidymodels-penguins05.rmd	schwer	S3	kNN-Workflow mit wiederholter Kreuzvalidierung und eigenem Tuning-Bereich programmieren.
+tidymodels-penguins06	posts/tidymodels-penguins06/tidymodels-penguins06.qmd	schwer	S3	Zwei Resampling-Szenarien mit Tuning selbst programmieren und vergleichen.
+tidymodels-penguins07	posts/tidymodels-penguins07/tidymodels-penguins07.qmd	schwer	S3	Entscheidungsbaum mit Kreuzvalidierung und Tuning von Cp programmieren.
+tidymodels-poly01	posts/tidymodels-poly01/tidymodels-poly01.rmd	schwer	S3	Polynomgrad als Tuningparameter im Rezept definieren und per Kreuzvalidierung bestimmen.
+tidymodels-poly02	posts/tidymodels-poly02/tidymodels-poly02.qmd	schwer	S3	Polynomgrad im Rezept tunen, Modell finalisieren und im Test-Set prüfen.
+tidymodels-remove-na	posts/tidymodels-remove-na/tidymodels-remove-na.qmd	normal	-	Kurzes Rezept mit `step_naomit()` schreiben ist ein Standardschritt.
+tidymodels-remove-na2	posts/tidymodels-remove-na2/tidymodels-remove-na2.qmd	normal	-	In einem kurzen Rezept fehlt nur die Variablenauswahl in `step_naomit()`.
+tidymodels-simple1	posts/tidymodels-simple1/tidymodels-simple1.rmd	normal	-	Ein einzelner Standardaufruf für ein lineares Modell in Tidymodels genügt.
+tidymodels-simple2	posts/tidymodels-simple2/tidymodels-simple2.rmd	normal	-	Kurzer Lasso-Aufruf mit vorgegebener Penalisierung, ohne Tuning und Resampling.
+tidymodels-simple3	posts/tidymodels-simple3/tidymodels-simple3.rmd	normal	-	Kurzer Modellaufruf mit Bayes-Engine, ohne Tuning und Resampling.
+tidymodels-simple4	posts/tidymodels-simple4/tidymodels-simple4.rmd	normal	-	Kurzer Random-Forest-Aufruf mit vorgegebenem `mtry`, ohne Tuning und Resampling.
+tidymodels-simple5	posts/tidymodels-simple5/tidymodels-simple5.rmd	schwer	S3	Random Forest mit Rezept, fehlenden Werten und Tuning von `mtry` programmieren.
+tidymodels-tree1	posts/tidymodels-tree1/tidymodels-tree1.rmd	schwer	S3	Entscheidungsbaum und Bagging mit drei Tuningparametern programmieren und vergleichen.
+tidymodels-tree2	posts/tidymodels-tree2/tidymodels-tree2.rmd	schwer	S3	Entscheidungsbaum mit Tuning programmieren und die Berechnung parallelisieren.
+tidymodels-tree3	posts/tidymodels-tree3/tidymodels-tree3.rmd	schwer	S3	Entscheidungsbaum mit Tuning programmieren und schwache Kandidaten vorzeitig auslassen.
+tidymodels-tree4	posts/tidymodels-tree4/tidymodels-tree4.rmd	schwer	S3	Entscheidungsbaum mit Anova-Grid-Search und Parallelisierung programmieren.
+tidymodels-tree5	posts/tidymodels-tree5/tidymodels-tree5.rmd	schwer	S3	Random Forest mit Anova-Grid-Search und Parallelisierung programmieren.
+tidymodels-vorlage	posts/tidymodels-vorlage/tidymodels-vorlage.rmd	schwer	S3	Vollständige prädiktive Analyse mit Kreuzvalidierung und Tuning selbst schreiben.
+tidymodels-vorlage2	posts/tidymodels-vorlage2/tidymodels-vorlage2.qmd	schwer	S3	Vollständige Vorlage mit Kreuzvalidierung und Tuning selbst schreiben.
+tidymodels-vorlage3	posts/tidymodels-vorlage3/tidymodels-vorlage3.qmd	normal	-	Standard-Workflow ausdrücklich ohne Tuning und Kreuzvalidierung.
+tidymodels01	posts/tidymodels01/tidymodels01.rmd	normal	-	Minimaler Code für ein lineares Modell und den RMSE genügt.
+tidymodels1	posts/tidymodels1/tidymodels1.rmd	schwer	S3	Langer Tidymodels-Code mit Random Forest und Tuning ist genau zu verstehen.
+tidymodels2	posts/tidymodels2/tidymodels2.rmd	schwer	S3	Fehlerursache in den Variablenrollen eines Rezepts finden und demonstrieren.
+tidymodels3	posts/tidymodels3/tidymodels3.rmd	schwer	S2	AV logarithmieren, vorhersagen und die Werte per Exponentialfunktion rücktransformieren.
+tidymodels_workflowset01	posts/tidymodels_workflowset01/tidymodels_workflowset01.qmd	normal	-	Aufgabe ist leer, es gibt keine Frage; daher keine Kennzeichnung.
+tidytext	posts/tidytext/tidytext.qmd	normal	-	Kurze Pipe mit `unnest_tokens()` lesen, braucht Grundwissen zu Tidytext.
+titanic_casestudy	posts/titanic_casestudy/titanic_casestudy.rmd	normal	-	Mosaikplot und Modellausgabe lesen; vier getrennte Standardfragen.
+tmdb01	posts/tmdb01/tmdb01.rmd	schwer	S3	Random Forest mit Rezept und Tuning programmieren und bei Kaggle einreichen.
+tmdb02	posts/tmdb02/tmdb02.qmd	schwer	S3	Entscheidungsbaum und Random Forest mit Tuning für Kaggle programmieren.
+tmdb03	posts/tmdb03/tmdb03.qmd	schwer	S2,S3	Mehrere Algorithmen im Workflow-Set tunen, Merkmale erzeugen, Logarithmus anwenden.
+tmdb04	posts/tmdb04/tmdb04.qmd	schwer	S2	Budget und Umsatz logarithmieren, Nullwerte behandeln und Vorhersagen rücktransformieren.
+tmdb05	posts/tmdb05/tmdb05.qmd	schwer	S3	Boosting-Modell mit mehreren Tuningparametern selbst programmieren.
+tmdb06	posts/tmdb06/tmdb06.rmd	normal	-	Lineares Modell mit vorgegebenen Prädiktoren, ohne Tuning und Vorverarbeitung.
+tmdb07	posts/tmdb07/tmdb07.rmd	schwer	S3	Regularisiertes lineares Modell mit Kreuzvalidierung und Tuning programmieren.
+tmdb08	posts/tmdb08/tmdb08.rmd	schwer	S3	Regularisierte Regression mit Rezept und Tuning für Kaggle programmieren.
+torten_kritik	posts/torten_kritik/torten_kritik.rmd	trivial	T2	Der Hinweis auf die menschliche Wahrnehmung passt nur zur Option über das Auge.
+totale-wahrscheinlichkeit-maschinen-schoice	posts/totale-wahrscheinlichkeit-maschinen-schoice/totale-wahrscheinlichkeit-maschinen-schoice.rmd	normal	-	Satz der totalen Wahrscheinlichkeit in einem Schritt anwenden, ist Standardstoff.
+totale-wskt1	posts/totale-wskt1/totale-wskt1.qmd	normal	-	Satz der totalen Wahrscheinlichkeit mit gegebenen Werten anwenden, ist Standardstoff.
+trefferquote-nullmodell-schoice	posts/trefferquote-nullmodell-schoice/trefferquote-nullmodell-schoice.rmd	normal	-	Vergleich mit dem Nullmodell ist ein einzelner Denkschritt aus dem Kapitel.
+trefferquote-vs-nullmodell-num	posts/trefferquote-vs-nullmodell-num/trefferquote-vs-nullmodell-num.rmd	normal	-	Zwei einfache Anteile berechnen und abziehen; das Nullmodell ist im Text erklärt.
+ttest-als-regr	posts/ttest-als-regr/ttest-als-regr.rmd	normal	-	Skalenniveaus des t-Tests und die Entsprechung zur Regression müssen gelernt sein.
+ttest-als-regr_var1	posts/ttest-als-regr_var1/ttest-als-regr_var1.rmd	normal	-	Fachbegriffe für die Skalenniveaus von UV und AV sind nötig.
+ttest-als-regr_var2	posts/ttest-als-regr_var2/ttest-als-regr_var2.rmd	normal	-	Man muss das Skalenniveau der AV des t-Tests kennen.
+ttest-aussagen	posts/ttest-aussagen/ttest-aussagen.rmd	normal	-	Begriffswissen zu Skalenniveaus und Einordnung des t-Tests, ein Denkschritt.
+ttest-skalenniveau	posts/ttest-skalenniveau/ttest-skalenniveau.rmd	normal	-	Skalenniveaus von UV und AV sind mit Fachbegriffen zuzuordnen.
+tutorium-kausal	posts/tutorium-kausal/index.qmd	normal	-	DAG mit drei Knoten und nur einer Konfundierung, direkt ablesbar mit Kapitelwissen.
+twitter01	posts_buggy/twitter01/twitter01.rmd	normal	-	Anmeldung und ein Standardaufruf von search_tweets() genügen.
+twitter02	posts_buggy/twitter02/twitter02.qmd	normal	-	Ein Funktionsaufruf mit passenden Argumenten genügt, Hilfe nachschlagen reicht.
+twitter03	posts_buggy/twitter03/twitter03.qmd	normal	-	Ein Funktionsaufruf mit Suchoperatoren für Likes und Retweets genügt.
+twitter04	posts_buggy/twitter04/twitter04.qmd	schwer	S3	Mehrstufige Textmining-Pipeline mit Tokenisieren, Stopwörtern, regulären Ausdrücken und Zählen ist zu schreiben.
+twitter05	posts_buggy/twitter05/twitter05.qmd	schwer	S3	Textaufbereitung und Sentimentanalyse mit Lexikon-Join sind als mehrstufige Pipeline zu schreiben.
+twitter06	posts_buggy/twitter06/twitter06.rmd	schwer	S3	Eigene Funktionen für Textaufbereitung und Sentimentanalyse, angewandt auf mehrere Konten.
+twitter07	posts_buggy/twitter07/twitter07.rmd	schwer	S3	Eigene Download-Funktion schreiben und mit map() auf viele Konten anwenden.
+twitter08	posts/twitter08/twitter08.rmd	schwer	S3	Eigene Download-Funktion, Iteration mit map() und Umformen verschachtelter Listen.
+twitter1	posts/twitter1/twitter1.rmd	normal	-	Die Antworten sind dem besprochenen Fachartikel zu entnehmen.
+typ-fehler-r-01	posts/typ-fehler-r-01/typ-fehler-r-01.rmd	normal	-	Fehlende schließende Klammer finden, erfordert etwas R-Syntax.
+typ-fehler-r-02	posts/typ-fehler-r-02/typ-fehler-r-02.rmd	normal	-	Eine typische R-Fehlermeldung ist richtig zu deuten.
+typ-fehler-r-03	posts/typ-fehler-r-03/typ-fehler-r-03.rmd	normal	-	Man muss wissen, dass R Groß- und Kleinschreibung unterscheidet.
+typ-fehler-r-04	posts/typ-fehler-r-04/typ-fehler-r-04.rmd	normal	-	Falsch gesetzte Klammer bei c() und na.rm erfordert R-Syntaxwissen.
+typ-fehler-r-05	posts/typ-fehler-r-05/typ-fehler-r-05.rmd	normal	-	Man muss den Vergleichsoperator == statt = kennen.
+typ-fehler-r-06a	posts/typ-fehler-r-06a/typ-fehler-r-06a.rmd	normal	-	Überzählige Klammer in einem verschachtelten R-Aufruf finden.
+typ-fehler-r-07	posts/typ-fehler-r-07/typ-fehler-r-07.qmd	trivial	T4	Das fehlende Anführungszeichen sieht man auch ohne R, die übrigen Optionen sind abwegig.
+typ-fehler-r-08-name-clash	posts/typ-fehler-r-08-name-clash/typ-fehler-r-08-name-clash.qmd	normal	-	Namenskollision von select() in zwei Paketen ist zu erkennen.
+uebergewissheit-punktschaetzer-schoice	posts/uebergewissheit-punktschaetzer-schoice/uebergewissheit-punktschaetzer-schoice.rmd	normal	-	Einzelfrage zur Parameterungewissheit bei Vorhersagen, im Kapitel erklärt.
+umrechnung-r-b	posts/umrechnung-r-b/umrechnung-r-b.rmd	normal	-	Der Zusammenhang von r und b muss bekannt sein, die Rechnung ist minimal.
+ungewiss-arten-regr	posts/ungewiss-arten-regr/ungewiss-arten-regr.rmd	normal	-	Intervallgrenzen in der R-Ausgabe finden und voneinander abziehen.
+ungewiss-arten-regr_var1	posts/ungewiss-arten-regr_var1/ungewiss-arten-regr_var1.rmd	normal	-	Kennzahlen der Ungewissheit in der stan_glm-Ausgabe sind richtig zuzuordnen.
+ungewissheit-beta-sigma-schoice	posts/ungewissheit-beta-sigma-schoice/ungewissheit-beta-sigma-schoice.rmd	normal	-	Zwei Arten der Ungewissheit sind zu unterscheiden, die Angaben stehen im Text.
+urne1	posts/urne1/urne1.qmd	normal	-	Einfache Pfadregel ohne Zurücklegen, zwei Faktoren multiplizieren.
+urne2	posts/urne2/urne2.qmd	normal	-	Einfache Pfadregel mit Zurücklegen, zwei gleiche Faktoren multiplizieren.
+uv_av_unterscheidung	posts/uv_av_unterscheidung/uv_av_unterscheidung.rmd	normal	-	Die Fachbegriffe UV und AV müssen bekannt sein.
+vage-priori-gefahr-schoice	posts/vage-priori-gefahr-schoice/vage-priori-gefahr-schoice.rmd	trivial	T2,T5	Der Text nennt die unmöglichen Werte bereits, nur die richtige Option greift sie abwägend auf.
+var-vs-stufe	posts/var-vs-stufe/var-vs-stufe.rmd	normal	-	Der Unterschied zwischen Variable und Stufe muss bekannt sein.
+variab-referenzklasse	posts/variab-referenzklasse/variab-referenzklasse.rmd	normal	-	Begriffe Referenzklasse und Induktionsschluss sind nötig, ein Denkschritt.
+variablenwahl	posts/variablenwahl/variablenwahl.rmd	normal	-	Empfehlungen von Gelman zur Variablenwahl muss man kennen.
+variation01	posts/variation01/variation01.rmd	trivial	T1	An den Zahlen in den Tabellen sieht man sofort, welche am stärksten schwanken.
+variation02	posts/variation02/variation02.rmd	normal	-	Streuung in Diagrammen mit unterschiedlich skalierten Achsen ist zu vergleichen.
+vektor_erstellung	posts/vektor_erstellung/vektor_erstellung.rmd	normal	-	Reines Wissen zum R-Befehl c().
+vektorielles_rechnen_transfer	posts/vektorielles_rechnen_transfer/vektorielles_rechnen_transfer.rmd	normal	-	Kurzer verschachtelter R-Ausdruck mit einfacher Rechnung.
+vektorindizieren	posts/vektorindizieren/vektorindizieren.rmd	normal	-	Logisches Indizieren eines Vektors in Basis-R muss man kennen.
+vektorisierung_logik	posts/vektorisierung_logik/vektorisierung_logik.rmd	normal	-	Mittelwert eines logischen Vektors, Umwandlung von TRUE in 1 muss man kennen.
+verifikationismus	posts/verifikationismus/verifikationismus.rmd	normal	-	Reines Begriffswissen aus der Wissenschaftstheorie.
+verschachtelte_funktionen	posts/verschachtelte_funktionen/verschachtelte_funktionen.rmd	normal	-	Auswertungsreihenfolge verschachtelter R-Aufrufe muss man kennen.
+verteilungen-quiz-01	posts/verteilungen-quiz-01/verteilungen-quiz-01.qmd	trivial	T1	Dass sich das Modell nicht auf genau einen Wert festlegt, ist offensichtlich.
+verteilungen-quiz-01-b	posts/verteilungen-quiz-01-b/verteilungen-quiz-01-b.rmd	normal	-	Definition der Zufallsvariablen muss man kennen.
+verteilungen-quiz-02	posts/verteilungen-quiz-02/verteilungen-quiz-02.rmd	normal	-	Breite eines 50%-Intervalls ist mit der Post-Verteilung abzugleichen.
+verteilungen-quiz-02-b	posts/verteilungen-quiz-02-b/verteilungen-quiz-02-b.rmd	normal	-	Begriffswissen zu Arten von Zufallsvariablen.
+verteilungen-quiz-03	posts/verteilungen-quiz-03/verteilungen-quiz-03.rmd	normal	-	Symmetrie der Normalverteilung um den Mittelwert muss bekannt sein.
+verteilungen-quiz-03-b	posts/verteilungen-quiz-03-b/verteilungen-quiz-03-b.rmd	normal	-	Der Fachbegriff diskret muss bekannt sein.
+verteilungen-quiz-04	posts/verteilungen-quiz-04/verteilungen-quiz-04.rmd	normal	-	Symmetrie und Normalverteilung sind begrifflich zu unterscheiden.
+verteilungen-quiz-04-b	posts/verteilungen-quiz-04-b/verteilungen-quiz-04-b.rmd	normal	-	Definition der Verteilungsfunktion muss man kennen.
+verteilungen-quiz-05	posts/verteilungen-quiz-05/verteilungen-quiz-05.rmd	normal	-	Symmetrie ist auf Randwahrscheinlichkeiten anzuwenden, ein Denkschritt.
+verteilungen-quiz-06	posts/verteilungen-quiz-06/verteilungen-quiz-06.rmd	normal	-	Normalverteilung ist symmetrisch um den Mittelwert, eine Notation ist zu lesen.
+verteilungen-quiz-07	posts/verteilungen-quiz-07/verteilungen-quiz-07.rmd	normal	-	Normalverteilung ist symmetrisch um den Mittelwert, eine Notation ist zu lesen.
+verteilungen-quiz-08	posts/verteilungen-quiz-08/verteilungen-quiz-08.rmd	normal	-	Die 68-95-99.7-Regel ist einmal anzuwenden.
+verteilungen-quiz-09	posts/verteilungen-quiz-09/verteilungen-quiz-09.rmd	normal	-	Die 68-95-99.7-Regel ist einmal anzuwenden.
+verteilungen-quiz-10	posts/verteilungen-quiz-10/verteilungen-quiz-10.rmd	normal	-	Punktwahrscheinlichkeit bei stetigen Variablen, eine einzelne Begriffsfrage.
+verteilungen-quiz-11	posts/verteilungen-quiz-11/verteilungen-quiz-11.rmd	normal	-	Lage von Mittelwert, Median und Modus bei beliebigen Verteilungen muss man kennen.
+verteilungen-quiz-12	posts/verteilungen-quiz-12/verteilungen-quiz-12.rmd	normal	-	Lagemaße bei symmetrischen unimodalen Verteilungen muss man kennen.
+verteilungen-quiz-13	posts/verteilungen-quiz-13/verteilungen-quiz-13.rmd	normal	-	Zusammenhang von Schiefe, Mittelwert und Median muss man kennen.
+verteilungen-quiz-14	posts/verteilungen-quiz-14/verteilungen-quiz-14.rmd	normal	-	Definition des Perzentilintervalls muss man kennen.
+verteilungen-quiz-15	posts/verteilungen-quiz-15/verteilungen-quiz-15.rmd	normal	-	Unterschied zwischen HDI und PI muss man kennen.
+verteilungen-quiz-16	posts/verteilungen-quiz-16/verteilungen-quiz-16.rmd	normal	-	Das 50%-Quantil der Normalverteilung ist der Mittelwert.
+verteilungen-quiz-17	posts/verteilungen-quiz-17/verteilungen-quiz-17.rmd	normal	-	Kurze Simulation mit rnorm() oder Symmetrieargument genügt.
+verteilungen-quiz-18	posts/verteilungen-quiz-18/verteilungen-quiz-18.rmd	normal	-	Kurze Simulation mit rnorm() und Anteil positiver Werte genügt.
+verteilungen1	posts/verteilungen1/verteilungen1.rmd	normal	-	Mittelwert und Streuung in Diagrammen von Normalverteilungen erkennen.
+verteilungen2a	posts/verteilungen2a/verteilungen2a.rmd	normal	-	Parameter der Normalverteilung aus einem Diagramm ablesen, Fachwissen nötig.
+verteilungsfunktion-penguins	posts/verteilungsfunktion-penguins/index.qmd	normal	-	Mehrere Standarddiagramme mit je einem Aufruf, Begriffe werden in einer Tabelle zugeordnet.
+verteilungsfunktion-wuerfel-schoice	posts/verteilungsfunktion-wuerfel-schoice/verteilungsfunktion-wuerfel-schoice.rmd	normal	-	Definition der Verteilungsfunktion muss man kennen, die Rechnung ist einfach.
+vier-atome-uebersicht-schoice	posts/vier-atome-uebersicht-schoice/vier-atome-uebersicht-schoice.rmd	normal	-	Gelerntes Wissen zu Konfundierer, Kollider und Mediator wird abgefragt.
+vier_oder_acht	posts/vier_oder_acht/index.qmd	trivial	T1	Dass vier von acht Würfen Kopf wahrscheinlicher sind als acht, sagt die Alltagslogik.
+vis-gapminder	posts/vis-gapminder/vis-gapminder.rmd	normal	-	Viele Teilaufgaben, aber jeweils einfache Standardaufrufe für Diagramme.
+vis-mariokart-variab	posts/vis-mariokart-variab/vis-mariokart-variab.rmd	normal	-	Ein Standardaufruf für ein Histogramm oder Dichtediagramm genügt.
+vis-mtcars	posts/vis-mtcars/vis-mtcars.rmd	normal	-	Viele Teilaufgaben, aber jeweils einfache Standardaufrufe für Diagramme.
+vis-penguins	posts/vis-penguins/vis-penguins.rmd	normal	-	Viele Teilaufgaben, aber jeweils einfache Standardaufrufe für Diagramme.
+viz-geom-point	posts/viz-geom-point/viz-geom-point.rmd	trivial	T2	Datensatz, Punkte und beide Achsen stehen wörtlich im Code, übrig bleibt eine Option.
+viz-geom-point10	posts/viz-geom-point10/viz-geom-point10.rmd	normal	-	Die Bausteine der Grammatik von ggplot2 muss man kennen.
+viz-geom-point2	posts/viz-geom-point2/viz-geom-point2.rmd	normal	-	Kurzer ggplot-Aufruf, Achsenzuordnung und Syntaxfehler sind zu prüfen.
+viz-geom-point5	posts/viz-geom-point5/viz-geom-point5.rmd	normal	-	Reines Faktenwissen zu Erweiterungen von ggplot2.
+viz-geom-point6	posts/viz-geom-point6/viz-geom-point6.rmd	normal	-	Die Syntax für Anteile in geom_bar() muss man kennen.
+viz-geom-point7	posts/viz-geom-point7/viz-geom-point7.rmd	normal	-	Wirkung von stat_summary() muss man kennen.
+viz-geom-point9	posts/viz-geom-point9/viz-geom-point9.rmd	normal	-	Kurzer ggplot-Code, die Wirkung von coord_quickmap() ist zu erkennen.
+voll-normal	posts/voll-normal/index.qmd	normal	-	Produkt unabhängiger Wahrscheinlichkeiten, ein Rechenschritt mit Potenz.
+vollstaendiges-ereignissystem-schoice	posts/vollstaendiges-ereignissystem-schoice/vollstaendiges-ereignissystem-schoice.rmd	normal	-	Fachbegriff mit den Bedingungen disjunkt und vollständig ist anzuwenden.
+vollstandardisiertes-modell-interpretation-schoice	posts/vollstandardisiertes-modell-interpretation-schoice/vollstandardisiertes-modell-interpretation-schoice.rmd	normal	-	Standardisierter Koeffizient ist in SD-Einheiten zu deuten.
+vorhersage-interaktion-berechnen-schoice	posts/vorhersage-interaktion-berechnen-schoice/vorhersage-interaktion-berechnen-schoice.rmd	trivial	T6	Alle Werte sind nur in die vollständig angegebene Formel einzusetzen.
+vorhersage-yb-berechnen-schoice	posts/vorhersage-yb-berechnen-schoice/vorhersage-yb-berechnen-schoice.rmd	trivial	T6	Der Wert 1 ist nur in die angegebene Gleichung einzusetzen.
+vorhersageintervall1	posts/vorhersageintervall1/vorhersageintervall1.rmd	trivial	T2	Der Text sagt, dass das Vorhersageintervall zwei Unsicherheiten statt nur einer berücksichtigt.
+vorteil-parameterschaetzung-schoice	posts/vorteil-parameterschaetzung-schoice/vorteil-parameterschaetzung-schoice.rmd	trivial	T3,T4	Schätzen heißt Größe angeben, die übrigen Optionen sind offensichtlich überzogen.
+vorteil_skripte	posts/vorteil_skripte/vorteil_skripte.rmd	trivial	T1,T4	Dass Aufgeschriebenes dokumentiert und wiederholbar ist, sagt der Alltagsverstand.
+wachstum_corona	posts/wachstum_corona/wachstum_corona.rmd	schwer	S2,W1	Man muss selbst auf die logarithmierte Achse kommen, die Verzerrung widerspricht der Intuition.
+warum-bayes	posts/warum-bayes/warum-bayes.rmd	trivial	T1	Irgendein Grund genügt und ist sofort online zu finden; der Autor vermerkt „zu leicht“.
+warum-exponential-fuer-sigma-schoice	posts/warum-exponential-fuer-sigma-schoice/warum-exponential-fuer-sigma-schoice.rmd	normal	-	Wertebereich von Normalverteilung und Streuung ist zu kennen, ein Denkschritt.
+weinhaendler	posts/weinhaendler/weinhaendler.qmd	schwer	S3,S4	Gittermethode, Stichproben und PPV selbst programmieren, Parameter und Beobachtung unterscheiden.
+wertberechnen	posts/wertberechnen/wertberechnen.rmd	normal	-	Wenige Zuweisungen in R sind der Reihe nach nachzuvollziehen.
+wertberechnen2	posts/wertberechnen2/wertberechnen2.rmd	normal	-	Einige Zuweisungen in R sind der Reihe nach nachzuvollziehen.
+wertpruefen	posts/wertpruefen/wertpruefen.rmd	normal	-	Den Vergleichsoperator == in R muss man kennen.
+wertzuweisen	posts/wertzuweisen/wertzuweisen.rmd	normal	-	Den Zuweisungspfeil in R muss man kennen.
+wertzuweisen_mc	posts/wertzuweisen_mc/wertzuweisen_mc.rmd	normal	-	Kenntnis der Zuweisungssyntax in R ist nötig.
+wfsets1	posts/wfsets1/wfsets1.qmd	schwer	S3	Workflow-Set mit zwei Rezepten, Kreuzvalidierung und Test-Güte ist in tidymodels zu schreiben.
+wfsets_penguins01	posts/wfsets_penguins01/wfsets_penguins01.rmd	schwer	S3	Workflow-Set mit zwei Algorithmen und Tuning ist in tidymodels zu schreiben.
+wfsets_penguins02	posts/wfsets_penguins02/wfsets_penguins02.rmd	schwer	S3	Workflow-Set mit Tuning und eigenen Parameterwerten ist in tidymodels zu schreiben.
+wikipedia	posts/wikipedia/index.qmd	schwer	S3,W3	Eine Simulation der Zufallsaufteilung ist für eine neue Situation selbst zu entwerfen.
+wildemojis	posts_buggy/wildemojis/wildemojis.qmd	normal	-	Emojis werden mit einem vorgegebenen Lexikon gezählt, im Kern ein Funktionsaufruf.
+wissschreib1	posts/wissschreib1/wissschreib1.rmd	normal	-	Beurteilung eines wissenschaftlichen Textauszugs, die Antwortoptionen fehlen allerdings.
+within-design-analysis1	posts/within-design-analysis1/within-design-analysis1.rmd	schwer	S1,W2	Differenzen bilden, passendes Modell wählen und Hypothesen prüfen, ohne vorgegebenen Weg.
+within-design-analysis2	posts/within-design-analysis2/within-design-analysis2.rmd	schwer	S1,W2	Daten im 2x2-Design umformen, Verfahren wählen und Hypothesen prüfen, ohne vorgegebenen Weg.
+wozu-balkendiagramm	posts/wozu-balkendiagramm/wozu-balkendiagramm.rmd	normal	-	Einsatzzweck des Balkendiagramms ist gelerntes Wissen, Mittelwerte sind ein naheliegender Irrtum.
+wozu-streudiagramm	posts/wozu-streudiagramm/wozu-streudiagramm.rmd	normal	-	Skalenniveaus und Einsatzzweck des Streudiagramms muss man kennen.
+wrangle1	posts/wrangle1/wrangle1.rmd	trivial	T2	Alle Spalten sind im Aufgabentext aufgelistet, estimated_dep_time fehlt dort.
+wrangle10	posts/wrangle10/wrangle10.rmd	normal	-	Gruppierter Mittelwert mit kurzer dplyr-Syntax, die Sortierung der Gruppen ist zu beachten.
+wrangle2	posts/wrangle2/wrangle2.rmd	normal	-	Abkürzungen für Variablentypen in R muss man kennen.
+wrangle3	posts/wrangle3/wrangle3.rmd	normal	-	Gemeinsame Eigenschaften der dplyr-Funktionen muss man kennen.
+wrangle4	posts/wrangle4/wrangle4.rmd	normal	-	Syntax von filter() mit Datensatz und Vergleichsoperator muss man kennen.
+wrangle5	posts/wrangle5/wrangle5.rmd	normal	-	Den Vergleichsoperator == in R muss man kennen.
+wrangle6	posts/wrangle6/wrangle6.rmd	normal	-	Logische Operatoren in R muss man kennen.
+wrangle7	posts/wrangle7/wrangle7.rmd	normal	-	Verhalten von filter() bei TRUE, FALSE und NA muss man kennen.
+wrangle8	posts/wrangle8/wrangle8.rmd	normal	-	Varianten der Spaltenauswahl mit select() muss man kennen.
+wrangle9	posts/wrangle9/wrangle9.rmd	normal	-	Kurzer Ausdruck zum vektoriellen Rechnen in R.
+wskt-aus-logit-num	posts/wskt-aus-logit-num/wskt-aus-logit-num.rmd	schwer	S2,W5	Ein Logit ist ohne angegebene Formel per Exponentialfunktion in eine Wahrscheinlichkeit umzurechnen.
+wskt-df-r	posts/wskt-df-r/wskt-df-r.qmd	normal	-	Mengenoperationen an vier Zeilen mit filter() und count() abzählen.
+wskt-mtcars-1l	posts/wskt-mtcars-1l/wskt-mtcars-1l.qmd	normal	-	Standardmodell mit stan_glm() und kurze Auszählung der Post-Verteilung.
+wskt-mtcars-5meilen	posts/wskt-mtcars-5meilen/index.qmd	trivial	T2	Die Analyse samt Ergebnis und Antwortsatz steht bereits im Aufgabentext.
+wskt-quiz01	posts/wskt-quiz01/wskt-quiz01.qmd	normal	-	Definition der Unabhängigkeit muss man kennen.
+wskt-quiz02	posts/wskt-quiz02/wskt-quiz02.qmd	normal	-	Definition der Unabhängigkeit muss man kennen.
+wskt-quiz03	posts/wskt-quiz03/wskt-quiz03.qmd	normal	-	Eine Potenz von 1/2 ist zu berechnen und mit 0.01 zu vergleichen.
+wskt-quiz04	posts/wskt-quiz04/wskt-quiz04.qmd	normal	-	Symmetrie der Binomialverteilung bei p gleich 1/2, die Notation muss bekannt sein.
+wskt-quiz05	posts/wskt-quiz05/wskt-quiz05.qmd	normal	-	Vertauschte bedingte Wahrscheinlichkeiten sind zu unterscheiden, die Notation ist nötig.
+wskt-quiz06	posts/wskt-quiz06/wskt-quiz06.qmd	normal	-	Der Einfluss der Grundrate ist zu erkennen, gerechnet werden muss nicht.
+wskt-quiz07	posts/wskt-quiz07/wskt-quiz07.qmd	normal	-	Bayes-Formel muss man kennen, der fehlende Nenner ist zu bemerken.
+wskt-quiz08	posts/wskt-quiz08/wskt-quiz08.qmd	normal	-	Anteil in den Daten mit zwei Parameterwerten vergleichen, ein Denkschritt.
+wskt-quiz09	posts/wskt-quiz09/wskt-quiz09.qmd	normal	-	Dichte der Gleichverteilung muss man kennen.
+wskt-quiz10	posts/wskt-quiz10/wskt-quiz10.qmd	normal	-	Dichte der Gleichverteilung muss man kennen.
+wskt-quiz11	posts/wskt-quiz11/wskt-quiz11.qmd	normal	-	Die 68-95-99.7-Regel oder ein Aufruf von pnorm() genügt.
+wskt-quiz12	posts/wskt-quiz12/wskt-quiz12.qmd	normal	-	Definition des Likelihoods muss man kennen.
+wskt-quiz13	posts/wskt-quiz13/wskt-quiz13.qmd	normal	-	Definition der Post-Verteilung muss man kennen.
+wskt-quiz14	posts/wskt-quiz14/wskt-quiz14.qmd	normal	-	Multiplikationssatz für gemeinsame Wahrscheinlichkeiten muss man kennen.
+wskt-quiz15	posts/wskt-quiz15/wskt-quiz15.qmd	normal	-	Multiplikationssatz für gemeinsame Wahrscheinlichkeiten muss man kennen.
+wskt-quiz16	posts/wskt-quiz16/wskt-quiz16.qmd	normal	-	Definition der bedingten Wahrscheinlichkeit muss man kennen.
+wskt-quiz17	posts/wskt-quiz17/wskt-quiz17.qmd	normal	-	Post ist proportional zu Priori mal Likelihood, ein Denkschritt.
+wskt-quiz18	posts/wskt-quiz18/wskt-quiz18.qmd	normal	-	Wirkung einer Priori-Wahrscheinlichkeit von 1 ist zu überlegen, ein Denkschritt.
+wskt-quiz19	posts/wskt-quiz19/wskt-quiz19.qmd	normal	-	Der Begriff Fat Tails muss bekannt sein.
+wskt-quiz20	posts/wskt-quiz20/wskt-quiz20.qmd	normal	-	Verhältnis von Deskriptiv- und Inferenzstatistik muss man kennen.
+wskt-schluckspecht	posts/wskt-schluckspecht/wskt-schluckspecht.qmd	normal	-	Mediansplit, Standardmodell mit stan_glm() und kurze Auszählung der Post-Verteilung.
+wskt-schluckspecht2	posts/wskt-schluckspecht2/index.qmd	normal	-	Gegebene Bayes-Ausgabe deuten, das Modell ist schon berechnet und erläutert.
+wskt-schluckspecht2a	posts/wskt-schluckspecht2a/index.qmd	normal	-	Gegebene Bayes-Ausgabe deuten, das Modell ist schon berechnet und erläutert.
+wuerfel01	posts/wuerfel01/wuerfel01.rmd	normal	-	Günstige Würfelpaare abzählen und durch 36 teilen.
+wuerfel02	posts/wuerfel02/wuerfel02.rmd	normal	-	Günstige Würfelpaare für mindestens 10 Augen abzählen und durch 36 teilen.
+wuerfel03	posts/wuerfel03/wuerfel03.rmd	normal	-	Günstige Würfelpaare oder Gegenereignis abzählen und durch 36 teilen.
+wuerfel04	posts/wuerfel04/wuerfel04.rmd	normal	-	Kurze Simulation mit zwei Aufrufen von sample() und Auszählen der Summe.
+wuerfel05	posts/wuerfel05/wuerfel05.qmd	normal	-	Produkt zweier unabhängiger Wahrscheinlichkeiten, ein Rechenschritt.
+wuerfel06	posts/wuerfel06/wuerfel06.qmd	schwer	S1	Pasch-Wahrscheinlichkeit, Gegenereignis, Potenz und Komplement sind ohne Hinweis zu verketten.
+wuerfel06a	posts/wuerfel06a/wuerfel06a.qmd	schwer	S1	Pasch-Wahrscheinlichkeit, Gegenereignis, Potenz und Komplement sind ohne Hinweis zu verketten.
+xlsx-online-import	posts/xlsx-online-import/index.qmd	normal	-	Ein Standardaufruf zum Datenimport aus dem Internet genügt.
+yaml	posts/yaml/yaml.rmd	normal	-	Man muss das YAML-Format vom Sehen kennen.
+z-standardisierung-vergleich-schoice	posts/z-standardisierung-vergleich-schoice/z-standardisierung-vergleich-schoice.rmd	normal	-	Zweck der z-Standardisierung beim Vergleich von Koeffizienten muss man kennen.
+z-wert-nicht-norm-verteilt	posts/z-wert-nicht-norm-verteilt/z-wert-nicht-norm-verteilt.rmd	normal	-	Unvollständiges Fragment mit fremden Antwortoptionen, daher keine Kennzeichnung.
+z_transformation_effekt	posts/z_transformation_effekt/z_transformation_effekt.rmd	normal	-	Mittelwert 0 und SD 1 nach z-Transformation ist gelerntes Wissen.
+z_wert_interpretation	posts/z_wert_interpretation/z_wert_interpretation.rmd	normal	-	Bedeutung des z-Werts in Standardabweichungen muss man kennen.
+zentrieren-mit-interaktion-schoice	posts/zentrieren-mit-interaktion-schoice/zentrieren-mit-interaktion-schoice.rmd	normal	-	Einzelfrage zur Wirkung des Zentrierens auf den Achsenabschnitt, im Kapitel erklärt.
+zentrierung	posts/zentrierung/zentrierung.rmd	normal	-	Bedeutung des Achsenabschnitts nach dem Zentrieren, ein Denkschritt.
+ziel-bayes	posts/ziel-bayes/index.qmd	normal	-	Notation und Zweck des Bayes-Theorems muss man kennen.
+zielart-beschreiben-definition-schoice	posts/zielart-beschreiben-definition-schoice/zielart-beschreiben-definition-schoice.rmd	trivial	T1	Ein Mittelwert der Anwesenden fasst nur vorhandene Daten zusammen, das ist Alltagslogik.
+zielart-vorhersagen-punkt-bereich-schoice	posts/zielart-vorhersagen-punkt-bereich-schoice/zielart-vorhersagen-punkt-bereich-schoice.rmd	trivial	T2	Der Text sagt selbst, dass das Modell Punkte voraussagt, als Zahl oder Bereich.
+zielarten-stat-schoice	posts/zielarten-stat-schoice/zielarten-stat-schoice.rmd	trivial	T2,T3	Der Text betont das Bewirken, nur eine Option nennt die Kausalität.
+ziele-erklaeren-argument	posts/ziele-erklaeren-argument/ziele-erklaeren-argument.rmd	normal	-	Ein Gegenargument mit eigenem Beispiel zu Vorhersagen und Erklären ist zu formulieren.
+ziele-statistik	posts/ziele-statistik/ziele-statistik.rmd	normal	-	Die drei Ziele der Statistik muss man gelernt haben.
+ziele_statistik	posts/ziele_statistik/ziele_statistik.rmd	normal	-	Die drei Ziele der Statistik muss man gelernt haben.
+zipf1	posts/zipf1/zipf1.rmd	schwer	S2,W5	Viele Aussagen zu Potenzgesetzen und Log-Log-Diagrammen sind mathematisch zu prüfen.
+zitieren-buch1	posts/zitieren-buch1/zitieren-buch1.rmd	normal	-	Zitierregeln der DGPs muss man kennen.
+zitieren-buchkapitel1	posts/zitieren-buchkapitel1/zitieren-buchkapitel1.rmd	normal	-	Zitierregeln der DGPs muss man kennen.
+zitieren-paper1	posts/zitieren-paper1/zitieren-paper1.rmd	normal	-	Zitierregeln der DGPs muss man kennen.
+zitieren-thesis1	posts/zitieren-thesis1/zitieren-thesis1.rmd	normal	-	Zitierregeln der DGPs muss man kennen.
+zitieren3	posts/zitieren3/zitieren3.rmd	normal	-	Details der APA-Zitierregeln muss man kennen.
+zuordnung_regr_formel1	posts/zuordnung_regr_formel1/index.qmd	normal	-	Die Regressionsformel in R muss man lesen und einer Forschungsfrage zuordnen können.
+zusammenhang-kategorial	posts/zusammenhang-kategorial/zusammenhang-kategorial.rmd	normal	-	Ein Zusammenhang ist aus einem Balkendiagramm mit Gruppen abzulesen.
+zuweisung_operator	posts/zuweisung_operator/zuweisung_operator.rmd	normal	-	Den empfohlenen Zuweisungsoperator in R muss man kennen.
+zwei-arten-ungewissheit-schoice	posts/zwei-arten-ungewissheit-schoice/zwei-arten-ungewissheit-schoice.rmd	normal	-	Parameterungewissheit und Ungewissheit der Einzelbeobachtung sind zu unterscheiden.
+zweihochx	posts/zweihochx/zweihochx.rmd	trivial	T6	In die angegebene Formel 2^x ist nur eine Zahl einzusetzen.
+zweihochzehn	posts/zweihochzehn/zweihochzehn.rmd	trivial	T6	In die angegebene Formel 2^x ist nur die Zahl 10 einzusetzen.
+zwert-berechnen	posts/zwert-berechnen/zwert-berechnen.rmd	normal	-	Die Formel des z-Werts muss man kennen, die Rechnung ist einfach.
+zwert-berechnen2	posts/zwert-berechnen2/zwert-berechnen2.rmd	normal	-	Die Formel des z-Werts muss man kennen, die Rechnung ist einfach.
+zwert1	posts/zwert1/zwert1.rmd	normal	-	Die Formel des z-Werts muss man kennen, die Rechnung ist einfach.
+zwert2a	posts/zwert2a/zwert2a.rmd	normal	-	Quantile der Standardnormalverteilung und die Richtung der Fläche sind zu prüfen.
+zwielichter-dozent-bayes	posts/zwielichter-dozent-bayes/zwielichter-dozent-bayes.rmd	schwer	S3,S4	Gittermethode, Stichproben, Intervalle und PPV sind selbst zu programmieren und zu deuten.

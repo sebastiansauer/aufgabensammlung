@@ -6,6 +6,7 @@ expoints: 1
 categories:
 - textmining
 - twitter
+- schwer
 date: '2022-10-28'
 slug: twitter04
 title: twitter04
@@ -145,4 +146,5 @@ Categories:
 
 - textmining
 - twitter
+- schwer
 

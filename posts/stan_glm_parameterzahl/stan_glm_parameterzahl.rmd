@@ -169,7 +169,7 @@ Meta-information
 exname: stan_glm_parameterzahl
 extype: num
 expoints: 1
-exsolution: `r sol`
+exsolution: 6
 extol: 0
 exshuffle: false
 

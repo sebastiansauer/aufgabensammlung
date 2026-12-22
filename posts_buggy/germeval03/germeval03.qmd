@@ -12,6 +12,7 @@ categories:
 - tidymodels
 - sentiment
 - string
+- schwer
 date: '2023-11-16'
 slug: germeval03
 title: germeval03-sent-textfeatures-rand-for
@@ -200,4 +201,5 @@ Categories:
 - tidymodels
 - sentiment
 - string
+- schwer
 

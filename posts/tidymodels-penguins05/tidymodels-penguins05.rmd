@@ -6,6 +6,7 @@ categories:
 - yacsda
 - statlearning
 - num
+- schwer
 date: '2023-05-17'
 slug: tidymodels-penguins05
 title: tidymodels-penguins05
@@ -223,4 +224,5 @@ Categories:
 - yacsda
 - statlearning
 - num
+- schwer
 

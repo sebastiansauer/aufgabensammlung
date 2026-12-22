@@ -4,6 +4,7 @@ categories:
 - statlearning
 - tidymodels
 - num
+- schwer
 date: '2023-05-17'
 slug: tidymodels-poly02
 title: tidymodels-poly02
@@ -194,4 +195,5 @@ Categories:
 - statlearning
 - tidymodels
 - num
+- schwer
 

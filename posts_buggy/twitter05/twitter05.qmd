@@ -7,6 +7,7 @@ categories:
 - textmining
 - twitter
 - computer
+- schwer
 date: '2022-10-28'
 slug: twitter05
 title: twitter05
@@ -152,4 +153,5 @@ Categories:
 - textmining
 - twitter
 - computer
+- schwer
 

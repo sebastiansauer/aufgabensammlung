@@ -7,7 +7,7 @@ execute:
   echo: false
 ---
 
-<!-- UNFERTIG -->
+
 
 
 ```{r libs, include = FALSE}
@@ -120,7 +120,7 @@ d <- read_csv(d_path)
 
 ```{r init-result-objects}
 questions <- solutions <- explanations <- answer_options <- item_stems <- rep(list(""), 3)
-type <- rep(list("numeric"), 3)
+type <- rep(list("num"), 3)
 ```
 
 
@@ -139,7 +139,7 @@ m1 <- stan_glm(stress ~ Country,
                chains = 1, # spart Zeit
                data = d2)  
 
-rope1 <- rope(m1, range = c(-.10, 10)) %>% 
+rope1 <- rope(m1, range = c(-.10, .10)) %>% 
   as_tibble() %>%
   filter(Parameter == "CountryGermany") %>% 
   pull(ROPE_Percentage)
@@ -149,15 +149,15 @@ rope1 <- rope(m1, range = c(-.10, 10)) %>%
 
 ```{r}
 #  a)
-item_stems[[1]] <- "Geben Sie den Anteil der Post-Verteilung an, die außerhalb des Rope liegt. "
+item_stems[[1]] <- "Geben Sie den Anteil der Post-Verteilung an, der außerhalb des Rope liegt. "
 questions[[1]] <- paste0(item_stems[[1]])
-solutions[[1]] <- explanations[[1]] <- rope1
+solutions[[1]] <- explanations[[1]] <- round(1 - rope1, 2)
 ```
 
 
 
 ```{r ex-b}
-post2 <- post_interval(m3, prob = .89, pars = "CountryGermany")
+post2 <- posterior_interval(m1, prob = .89, pars = "CountryGermany")
 post2
 
 breite <- post2[2] - post2[1]
@@ -171,12 +171,14 @@ breite %>% round(2)
 #  b)
 item_stems[[2]] <- "Nennen Sie die Breite des 89%-Post-PI zum gesuchten Effekt. "
 questions[[2]] <- paste0(item_stems[[2]])
-solutions[[2]] <- explanations[[2]] <- breite
+solutions[[2]] <- explanations[[2]] <- round(breite, 3)
 ```
 
 
 ```{r ex-c}
-r2_md <- bayes_R2(m1) %>% median
+# Liegt die Post-Verteilung (fast) komplett im Rope, so ist der Unterschied vernachlässigbar klein:
+vernachlaessigbar <- as.integer(rope1 >= .95)
+vernachlaessigbar
 ```
 
 
@@ -184,10 +186,10 @@ r2_md <- bayes_R2(m1) %>% median
 
 ```{r  eval = TRUE}
 #  c)
-item_stems[[3]] <- "Im Hinblick auf die Rope-Methode: Ist der Unterschied vernachlässigbar klein? "
+item_stems[[3]] <- "Im Hinblick auf die Rope-Methode: Ist der Unterschied vernachlässigbar klein? Geben Sie `1` für ja und `0` für nein ein. "
 
 questions[[3]] <- paste0(item_stems[[3]])
-solutions[[3]] <- explanations[[3]] <- r2_md
+solutions[[3]] <- explanations[[3]] <- vernachlaessigbar
 
 ```
 
@@ -266,6 +268,7 @@ exname: post4
 extype: cloze
 exsolution: `r paste(solutions, collapse = "|")`
 exclozetype: `r paste(type, collapse = "|")`
+extol: 0.02|0.005|0
 exshuffle: false
 expoints: 1
 

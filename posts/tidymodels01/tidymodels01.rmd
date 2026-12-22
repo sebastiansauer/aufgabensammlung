@@ -80,8 +80,9 @@ fit1_lm <- extract_fit_engine(fit1)
 Mit diesem Objekt können wir dann wie gewohnt arbeiten:
 
 ```{r}
-rmse_vec(truth = mtcars$mpg,
-         estimate = fitted(fit1_lm))
+sol <- rmse_vec(truth = mtcars$mpg,
+                estimate = fitted(fit1_lm))
+sol
 ```
 
 Oder so:
@@ -111,6 +112,7 @@ Meta-information
 exname: tidymodels01
 extype: num
 exsolution: `r exams::fmt(sol)`
+extol: 0.01
 exshuffle: false
 expoints: 1
 categories:

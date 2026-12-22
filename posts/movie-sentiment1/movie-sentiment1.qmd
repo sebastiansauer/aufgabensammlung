@@ -5,6 +5,7 @@ categories:
 - schoice
 - paper
 - dyn
+- schwer
 date: '2023-11-16'
 slug: movie-sentiment1
 title: movie-sentiment1
@@ -598,4 +599,5 @@ Categories:
 - textmining
 - imdb
 - schoice
+- schwer
 

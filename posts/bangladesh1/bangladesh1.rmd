@@ -3,6 +3,7 @@ title: bangladesh1
 date: '2026-07-14'
 categories:
 - computer
+- schwer
 ---
 
 ```{r libs, include = FALSE}
@@ -162,7 +163,7 @@ b)
 Berechnen wir die PPV:
 
 ```{r echo = TRUE}
-preds_b <- post_predict(m1,
+preds_b <- posterior_predict(m1,
                              newdata = tibble(dist100 = c(1, 1), 
                                               arsenic = c(0.5, 1)))
 ```
@@ -211,6 +212,7 @@ exname: bangladesh1
 extype: cloze
 exclozetype: num|num
 exsolution: `r sol_a`|`r sol_b`
+extol: 0.02
 exshuffle: false
 expoints: 1
 

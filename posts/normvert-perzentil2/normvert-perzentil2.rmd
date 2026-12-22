@@ -29,9 +29,9 @@ Question
 
 
 
-Geben Sie den (am besten passenden) Wert der Verteilungsfunktion $F$ für das im Folgenden dargestellten Quantil $q$ an.
+Geben Sie den (am besten passenden) Wert der Verteilungsfunktion $F$ für das im Folgenden dargestellte Quantil $q$ an.
 
-Gehen Sie von dieser Verteilung aus: $\mathcal{N}(\mu = `r mu`, \sigma = `r sigma`)$.
+Gehen Sie von dieser Verteilung aus: $\mathcal{N}(0, 1)$.
 
 
 

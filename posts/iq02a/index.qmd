@@ -55,7 +55,8 @@ Lösung: Die gesuchte Wahrscheinlichkeit beträgt ca. 2% bzw. 0.02.
 
 
 ```{r}
-pnorm(130, mean = 100, sd = 15, lower.tail = FALSE)
+sol <- pnorm(130, mean = 100, sd = 15, lower.tail = FALSE)
+sol
 ```
 
 
@@ -81,8 +82,8 @@ Meta-information
 exname: iq02a
 extype: num
 expoints: 1
-exsolution: `r sol`
-extol: 0.03
+exsolution: `r round(sol, 2)`
+extol: 0.01
 exshuffle: false
 
 

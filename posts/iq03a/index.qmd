@@ -58,7 +58,8 @@ Lösung: Die Wahrscheinlichkeit für "nicht überdurchschnittlich intelligent" b
 
 
 ```{r}
-pnorm(100, mean = 100, sd = 15)
+sol <- pnorm(100, mean = 100, sd = 15)
+sol
 ```
 
 

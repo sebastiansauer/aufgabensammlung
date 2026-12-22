@@ -7,6 +7,7 @@ exshuffle: no
 categories:
 - causal
 - dag
+- schwer
 date: '2022-12-19'
 slug: randomdag1
 title: randomdag1
@@ -221,4 +222,5 @@ Categories:
 
 - causal
 - dag
+- schwer
 

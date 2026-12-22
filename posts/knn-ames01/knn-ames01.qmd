@@ -3,6 +3,7 @@ categories:
 - statlearning
 - tidymodels
 - num
+- schwer
 date: '2023-05-17'
 slug: knn-ames01
 title: knn-ames01
@@ -185,4 +186,5 @@ Categories:
 - statlearning
 - tidymodels
 - num
+- schwer
 

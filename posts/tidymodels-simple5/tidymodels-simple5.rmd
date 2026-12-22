@@ -6,6 +6,7 @@ categories:
 - statlearning
 - simple
 - trees
+- schwer
 ---
 
 Question
@@ -38,6 +39,9 @@ library(tidymodels)
 library(tictoc)
 data(penguins, package = "palmerpenguins")
 d <- penguins
+
+# Fehlende Werte in der AV entfernen:
+d2 <- d %>% drop_na(body_mass_g)
 ```
 
 
@@ -52,7 +56,7 @@ rec_simple <-
   step_novel(all_nominal_predictors())
 ```
 
-`Ranger` verkraftet keine fehlenden Werten, daher entfernen wir sie vorab.
+`Ranger` verkraftet keine fehlenden Werte. In der AV haben wir sie daher vorab entfernt, in den Prädiktoren ersetzen (imputieren) wir sie.
 
 *Achtung*: `step_novel` ist wichtig, wie [Julia Silge in diesem SO-Post erklärt](https://stackoverflow.com/questions/68012946/error-missing-data-in-columns-when-using-tidymodels-workflow-to-predict-test).
 
@@ -93,6 +97,7 @@ wf_rf <-
 
 
 ```{r}
+set.seed(42)
 tic()
 fit1 <-
   tune_grid(object = wf_rf,
@@ -117,15 +122,14 @@ collect_metrics(fit1)
 
 
 ```{r}
-show_best(fit1)
+show_best(fit1, metric = "rmse")
 ```
 
 
 ```{r echo=FALSE}
 sol <-
-  show_best(fit1) %>% 
-  filter(mean == min(mean)) %>% 
-  pull(mtry)
+  show_best(fit1, metric = "rmse", n = 1) %>% 
+  pull(mean)
 ```
 
 
@@ -142,7 +146,8 @@ Meta-information
 
 exname: tidymodels-simple5
 extype: num
-exsolution: `r exams__fmt(sol)`
+exsolution: `r exams::fmt(sol)`
+extol: `r exams::fmt(0.05 * sol)`
 exshuffle: false
 expoints: 1
 categories:

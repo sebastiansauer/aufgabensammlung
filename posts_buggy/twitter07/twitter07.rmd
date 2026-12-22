@@ -8,6 +8,7 @@ categories:
 - twitter
 - programming
 - computer
+- schwer
 date: '2022-11-19'
 slug: twitter07
 title: twitter07
@@ -134,4 +135,5 @@ Categories:
 - twitter
 - programming
 - computer
+- schwer
 

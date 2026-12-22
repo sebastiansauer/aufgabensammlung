@@ -85,7 +85,8 @@ Meta-information
 
 exname: tidymodels-simple2
 extype: num
-exsolution: `r exams__fmt(sol)`
+exsolution: `r exams::fmt(sol)`
+extol: 0.01
 exshuffle: false
 expoints: 1
 categories:

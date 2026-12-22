@@ -14,28 +14,28 @@ Eine häufige Aufgabe in der Analyse von Daten (großer und kleiner Bestände) i
 Das Diagramm stellt einen Antijoin dar.
 
 ```{r echo = FALSE, results = "show", fig.height = 3.5, fig.width = 5.8, fig.path = "", fig.cap = ""}
-pathToImages <- paste0(here::here(),"/img/")
+exams::include_supplement("antijoin.png", recursive = TRUE)
 knitr::include_graphics("antijoin.png")
 
 ```
 
 
-Im Textmining werden Antijoins z.B. verwendet, um Stopwörter zu extrahieren. Welche Aussage dazu ist korrekt?
+Im Textmining werden Antijoins z.B. verwendet, um Stopwörter zu entfernen. Welche Aussage dazu ist korrekt?
 
 Answerlist
 ----------
 * Die Funktion `anti_join()` vereinigt zwei Vektoren bzw. nimmt Vektoren als Input.
 * Es bleiben nur die Zeilen übrig, welche in beiden Tabellen vorkommen.
 * Es bleiben nur die Spalten übrig, welche in beiden Tabellen vorkommen.
-* Es bleiben nur die Zeilen übrig, die in *keiner* der beiden Tabellen vorkommen.
-* Es bleiben nur die Spalten übrig, die in *keiner* der beiden Tabellen vorkommen.
+* Es bleiben nur die Zeilen der ersten Tabelle übrig, die in der zweiten *nicht* vorkommen.
+* Es bleiben nur die Spalten der ersten Tabelle übrig, die in der zweiten *nicht* vorkommen.
 
 
 
 Solution
 ========
 
-D: Es bleiben nur die Zeilen übrig, die in *keiner* der beiden Tabellen vorkommen.
+D: Es bleiben nur die Zeilen der ersten Tabelle übrig, die in der zweiten *nicht* vorkommen (die dort also keine Entsprechung haben).
 
 
 Aufgabenname: `antijoin`

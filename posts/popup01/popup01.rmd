@@ -5,6 +5,7 @@ categories:
 - eda
 - datawrangling
 - computer
+- schwer
 ---
 
 ```{r, echo = FALSE}

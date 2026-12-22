@@ -4,6 +4,7 @@ categories:
 - simulation
 - normal-distribution
 - num
+- schwer
 date: '2023-11-08'
 slug: iq09
 title: iq09
@@ -87,4 +88,5 @@ Categories:
 - simulation
 - normal-distribution
 - num
+- schwer
 

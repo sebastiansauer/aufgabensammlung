@@ -5,7 +5,8 @@ categories:
 - statlearning
 - tmdb
 - random-forest
-- num
+- string
+- schwer
 date: '2023-05-17'
 slug: tmdb05
 title: tmdb05
@@ -127,7 +128,7 @@ rec1 <-
   recipe(revenue ~ ., data = d_train) %>% 
   #update_role(id, new_role = "id") %>% 
   #step_novel() %>% 
-  step_impute_bag() %>% 
+  step_impute_bag(all_predictors()) %>% 
   step_center(all_numeric_predictors()) %>% 
   step_scale(all_numeric_predictors())
 rec1
@@ -265,7 +266,7 @@ Dran denken: Wenn Sie das Modell aus irgendwelchen Gründen neu fitten, müssen 
 
 
 ```{r}
-bestmodel_params <- select_best(fit_boost1)
+bestmodel_params <- select_best(fit_boost1, metric = "rmse")
 ```
 
 
@@ -316,10 +317,9 @@ Aufgabenname: `tmdb05`
 Meta-information
 ================
 exname: tmdb05
-extype: num
+extype: string
 expoints: 1
-exsolution: `r if (exists("y")) y`
-extol: 1
+exsolution: NA
 exshuffle: false
 
 
@@ -332,5 +332,6 @@ Categories:
 - statlearning
 - tmdb
 - random-forest
-- num
+- string
+- schwer
 

@@ -5,6 +5,7 @@ categories:
 - R
 - probability
 - bayes
+- schwer
 ---
 
 ```{r global-knitr-options, include=FALSE, message=FALSE}

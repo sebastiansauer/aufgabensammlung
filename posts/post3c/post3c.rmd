@@ -78,8 +78,8 @@ preds <- setdiff(vars, av)
 
 
 question_df <-
-  tibble(questions = c("Geben Sie den Anteil der des 95%-PI (der Post-Verteilung) an, das innerhalb des ROPE liegt!",
-               "Geben Sie den Anteil der des 95%-PI (der Post-Verteilung) an, das außerhalb des ROPE liegt!"),
+  tibble(questions = c("Geben Sie den Anteil des 95%-HDI (der Post-Verteilung) an, der innerhalb des ROPE liegt!",
+               "Geben Sie den Anteil des 95%-HDI (der Post-Verteilung) an, der außerhalb des ROPE liegt!"),
          id = c(1,2),
          type = c("innerhalb", "ausserhalb")
   )
@@ -122,7 +122,7 @@ Im Folgenden wird *ein* Prädiktor aus der Menge der UV näher betrachtet.
 Der gewählte Prädiktor im Fokus ist: ``r pred_focus``.
 
 
-*Aufgabe*: **`r question_chosen`**
+*Aufgabe*: **`r question_chosen_df$questions`**
 
 
 *Hinweise*:
@@ -131,9 +131,8 @@ Der gewählte Prädiktor im Fokus ist: ``r pred_focus``.
 - Runden Sie auf eine Dezimalstelle (R-Funktion `round(x, 1)`).
 - Verwenden Sie Methoden der Bayes-Statistik für inferenzstatistische Analysen.
 - Geben Sie keine Prozentzahlen an, sondern Anteile (also nicht "50%", sondern "0.5" etc.)
-- Findet sich in einer Auswahlliste möglicher Antworten nicht die exakte Lösung, wählen Sie die am besten passende.
 - Beziehen Sie sich im Zweifel auf den Stoff, so wie im Unterricht behandelt.
-- Gehen Sie von einem 89%-HDI aus, was der Standard in der R-Funktion `rope()` ist.
+- Gehen Sie von einem 95%-HDI aus, was der Standard in der R-Funktion `rope()` ist.
 - Lesen Sie sorgfältig, ob die Frage nach "innerhalb" oder "außerhalb" abzielt.
 
 
@@ -242,8 +241,9 @@ Aufgabenname: `post3c`
 Meta-information
 ================
 exname: post3c
-extype: schoice
+extype: num
 exsolution: `r sol`
+extol: 0.1
 exshuffle: false
 expoints: 1
 categories:

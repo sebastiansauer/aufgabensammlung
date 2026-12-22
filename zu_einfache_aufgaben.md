@@ -1,5 +1,7 @@
 # Zu einfache Aufgaben
 
+> **Überholt (22. Dezember 2026):** Alle Aufgaben wurden mit den jetzigen Optionen neu eingestuft. Maßgeblich sind `schwierigkeit_kriterien.md` und `schwierigkeit_einstufung.tsv`. Diese Datei zeigt den Stand davor.
+
 Geprüft wurden alle Aufgaben aus `aufgaben_tabelle.tsv` (ca. 1185 Dateien), jeweils Aufgabentext, Optionen und Lösung.
 
 "Zu einfach" = ohne Nachdenken lösbar: Die Lösung steht im Text, oder sie ist auch ohne Statistikwissen sofort klar (Alltagslogik, absurde Distraktoren, richtige Option fällt durch Länge/Formulierung auf).

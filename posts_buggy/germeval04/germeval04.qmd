@@ -12,6 +12,7 @@ categories:
 - tidymodels
 - sentiment
 - string
+- schwer
 date: '2023-11-16'
 slug: germeval04
 title: germeval04
@@ -224,4 +225,5 @@ Categories:
 - tidymodels
 - sentiment
 - string
+- schwer
 

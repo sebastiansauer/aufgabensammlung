@@ -5,6 +5,7 @@ categories:
 - tidymodels
 - wfsets
 - template
+- schwer
 date: '2023-11-30'
 title: wfsets1
 execute: 
@@ -42,6 +43,10 @@ Berechnen Sie die Vorhersagegüte (RMSE) für folgende Lernalgorithmen mittesl `
 
 Modellgleichung: `body_mass_g ~ bill_length_mm, data = d_train`.
 
+Berichten Sie den RMSE des besten Modells im Test-Sample.
+
+Fixieren Sie die Zufallszahlen auf den Startwert 42.
+
 Nutzen Sie minimale Vorverarbeitung im Rahmen zweier Rezepte.
 
 Nutzen Sie ein *Workflowset.*
@@ -72,6 +77,7 @@ d <-
 
 
 ```{r}
+set.seed(42)
 d_split <- initial_split(d)
 d_train <- training(d_split)
 d_test <- testing(d_split)
@@ -195,6 +201,14 @@ fit_final <-
 collect_metrics(fit_final)
 ```
 
+```{r}
+sol <- 
+  collect_metrics(fit_final) %>% 
+  filter(.metric == "rmse") %>% 
+  pull(.estimate)
+sol
+```
+
 
 Aufgabenname: `wfsets1`
 
@@ -204,5 +218,6 @@ Meta-information
 exname: wfsets1
 extype: num
 expoints: 1
-exsolution: `r if (exists("sol")) fmt(sol)`
+exsolution: `r exams::fmt(sol)`
+extol: `r exams::fmt(0.05 * sol)`
 exshuffle: false
