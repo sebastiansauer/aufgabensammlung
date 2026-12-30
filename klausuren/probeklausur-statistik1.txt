@@ -27,7 +27,7 @@ posts/pipe_vorteil/pipe_vorteil.rmd
 posts/arrange_minus/arrange_minus.rmd  # statt praxis_datenjudo
 
 # 040-verbildlichen
-posts/boxplot_schiefe/boxplot_schiefe.rmd  # statt anscombe_logik
+posts/boxplot-schiefe/boxplot-schiefe.rmd  # statt anscombe_logik
 posts/normal_rechnen/normal_rechnen.rmd
 posts/plot_wahl/plot_wahl.rmd
 posts/scatter_ellipse/scatter_ellipse.rmd  # statt achsen_trick

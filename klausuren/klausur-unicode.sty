@@ -51,4 +51,13 @@
 \DeclareUnicodeCharacter{1F608}{}
 \DeclareUnicodeCharacter{1F47C}{}
 
+%% Bildbreite: natürliche Größe, höchstens Zeilenbreite (klausur_latex_kopf)
+\RequirePackage{graphicx}
+\def\klausurbreite{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+%% Mehrere Bilder direkt hintereinander (fig.show = "hold"): Umbruch erlauben,
+%% sonst laufen sie über den Rand
+\AtBeginDocument{%
+  \let\klausurbild\includegraphics
+  \renewcommand{\includegraphics}[2][]{\klausurbild[#1]{#2}\ifhmode\hfil\penalty0\hfilneg\fi}}
+
 \endinput

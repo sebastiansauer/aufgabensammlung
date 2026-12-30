@@ -109,3 +109,35 @@ klausur_struktur <- function(datei) {
   )
   list(kopf = kopf, info = info)
 }
+
+# Mit fig.alt, out.width oder fig.align schreibt knitr Abbildungen als HTML
+# (<div class="figure">, <embed>, <img>) statt als Markdown. Im PDF fehlen sie
+# dann ohne Fehlermeldung. Diese Optionen gelten deshalb beim Rendern für die
+# Klausur nicht; in den Aufgaben bleiben sie stehen (Blog, Buch).
+# Einmal vor dem ersten exams2*()- bzw. xexams()-Aufruf ausführen.
+klausur_bilder_sichern <- function() {
+  knitr::opts_hooks$set(fig.width = function(options) {  # läuft bei jedem Chunk
+    options$fig.alt <- NULL
+    options$out.width <- NULL
+    options$out.height <- NULL
+    options$fig.align <- "default"
+    # Ohne Unterschrift setzt knitr "plot of chunk ..." ein; LaTeX macht daraus
+    # eine Gleitabbildung, die von ihrer Aufgabe wegrutscht.
+    if (is.null(options$fig.cap)) options$fig.cap <- ""
+    # Mit Cache überspringt knitr in der zweiten Variante das Zeichnen: Das
+    # Bild fehlt, und LaTeX bricht ab
+    options$cache <- 0
+    # include_graphics() leitet aus dpi eine Breite ab, also wieder <img>
+    if (any(grepl("include_graphics", options$code))) options$dpi <- NA
+    options
+  })
+}
+
+# LaTeX-Kopf für exams2nops(): " ist kein babel-Kurzbefehl (sonst wird aus
+# `"NA"` im PDF NNA"), und zu breite Bilder werden auf Zeilenbreite verkleinert
+# (\klausurbreite steht in klausur-unicode.sty). Kein \makeatother hier: Die
+# nops-Vorlage braucht @ danach noch, sonst fehlen Titel und Klausur-ID.
+klausur_latex_kopf <- c(
+  "\\AtBeginDocument{\\shorthandoff{\"}}",
+  "\\setkeys{Gin}{width=\\klausurbreite}"
+)

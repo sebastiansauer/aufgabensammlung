@@ -73,6 +73,7 @@ source(file.path(repo, "klausuren", "klausur_aufgaben.R"))
 liste <- klausur_finden(args_pos[1], repo)
 setwd(repo)  # Aufgabenpfade in der Liste sind relativ zur Repo-Wurzel
 pfade <- klausur_aufgaben(liste)  # prüft fehlende/doppelte/buggy Aufgaben
+klausur_bilder_sichern()  # sonst fehlen Abbildungen mit fig.alt/out.width
 name <- sub("\\.txt$", "", basename(liste))
 # Texte für das Deckblatt landen in LaTeX: Sonderzeichen schützen
 # (& % $ # _ { } ~ ^; Backslashes werden nicht verändert)
@@ -159,6 +160,7 @@ klausur <- exams::exams2nops(
   duplex = TRUE,
   seed = seeds,
   usepackage = c("hyperref", "klausur-unicode"),
+  header = klausur_latex_kopf,  # Anführungszeichen, Bildbreite
   encoding = "UTF-8"
 )
 
@@ -172,7 +174,8 @@ loesung <- exams::exams2pdf(
   dir = ziel_dir,
   name = paste0(name, "-loesung"),
   template = file.path(repo, "klausuren", "vorlage-loesung.tex"),
-  header = list(Date = datum, Titel = titel, ID = function(i) as.character(i)),
+  header = list(Date = datum, Titel = titel, ID = function(i) as.character(i),
+                AtBeginDocument = "\\shorthandoff{\"}"),
   seed = seeds,
   usepackage = c("hyperref", "klausur-unicode"),
   encoding = "UTF-8",

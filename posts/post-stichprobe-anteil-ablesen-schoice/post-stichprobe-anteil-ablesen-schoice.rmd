@@ -105,7 +105,7 @@ Solution
 ========
 Die Post-Wahrscheinlichkeit wird aus der Stichprobe als Anteil geschätzt: Man zählt alle Stichproben, deren Wert die Bedingung erfüllt, und teilt durch die Gesamtzahl `r format(n_samples, big.mark = " ")`. Gesucht ist $p `r operator` `r sprintf("%.1f", schwelle)`$; der Balken bei `r sprintf("%.1f", schwelle)` gehört also dazu. Insgesamt liegen `r round(sol * n_samples)` Stichproben in diesem Bereich (davon `r n_gleich` genau bei `r sprintf("%.1f", schwelle)`):
 
-$$Pr(p `r operator` `r sprintf("%.1f", schwelle)`) \approx \frac{`r round(sol * n_samples)`}{`r n_samples`} = `r antworten[1]`$$
+$$Pr(p `r operator` `r sprintf("%.1f", schwelle)`) \approx \frac{`r round(sol * n_samples)`}{`r format(n_samples, scientific = FALSE)`} = `r antworten[1]`$$
 
 Woher die falschen Optionen kommen:
 
