@@ -55,7 +55,6 @@ Solution
 
 
 
- **B**
  
 Die *pd* gibt an, mit welcher Wahrscheinlichkeit ein Parameter das gleiche Vorzeichen hat wie sein Median und variiert zwischen 50% (maximale Unsicherheit über die Richtung) und 100% (vollständige Gewissheit über die Richtung des Effekts).
 
@@ -80,4 +79,4 @@ exname: pd1
 extype: schoice
 expoints: 1
 exsolution: 01000
-exshuffle: FALSE
+exshuffle: TRUE
