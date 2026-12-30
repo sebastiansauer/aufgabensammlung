@@ -29,7 +29,7 @@
 #   --leerseiten=<zahl>   leere Seiten für Notizen am Ende, Standard: halb so
 #                     viele wie Aufgaben (wie in R/exams).
 #   --je-variante=<zahl>  Exemplare je Variante, jedes mit eigener Klausur-ID.
-#                     Pflicht bei Freitextaufgaben (extype string): Auf deren
+#                     Pflicht bei Freitextaufgaben (extype string, num): Auf deren
 #                     Bogen steht nur die Klausur-ID, keine Matrikelnummer. Bei
 #                     kopierten Varianten wäre er niemandem zuzuordnen.
 #
@@ -53,9 +53,9 @@
 # hält fest, mit welchem Stand der Aufgaben gerendert wurde.
 #
 # exams2nops verlangt: höchstens 45 Aufgaben, je höchstens 5 Antwort-
-# optionen, schoice/mchoice; dazu höchstens 3 Freitextaufgaben (string), die
+# optionen, schoice/mchoice; dazu höchstens 3 Freitextaufgaben (string, num), die
 # hier am Ende der Liste stehen müssen. Das wird vorab geprüft.
-# Punkte: schoice/mchoice je 1, Freitext nach expoints der Aufgabe.
+# Punkte: jede Aufgabe zählt 1 Punkt, auch Freitext (expoints wird ignoriert).
 
 args <- commandArgs(trailingOnly = TRUE)
 opt_text <- function(name, standard = NULL) {
@@ -118,19 +118,17 @@ message("Prüfe ", length(pfade), " Aufgaben ...")
 fehler <- character()
 saetze <- setNames(rep(NA_integer_, length(pfade)), pfade)  # Zahlensätze je Aufgabe
 freitext <- setNames(rep(FALSE, length(pfade)), pfade)
-punkte <- setNames(rep(1, length(pfade)), pfade)
 for (p in pfade) {
   e <- tryCatch({
     x <- suppressWarnings(exams::xexams(
       p, driver = list(sweave = list(quiet = TRUE), read = NULL)))
     m <- x[[1]][[1]]$metainfo
     if (!is.null(m$saetze)) saetze[p] <- as.integer(m$saetze)
-    if (m$type == "string") {
+    if (m$type %in% c("string", "num")) {
       freitext[p] <- TRUE
-      if (length(m$points) == 1) punkte[p] <- m$points
       NULL
     } else if (!m$type %in% c("schoice", "mchoice")) {
-      sprintf("Typ %s (exams2nops braucht schoice, mchoice oder string)", m$type)
+      sprintf("Typ %s (exams2nops braucht schoice, mchoice, string oder num)", m$type)
     } else if (length(m$solution) > 5) {
       sprintf("%d Antwortoptionen (exams2nops erlaubt höchstens 5)",
               length(m$solution))
@@ -200,7 +198,7 @@ klausur <- exams::exams2nops(
   logo = NULL,  # kein R-Logo auf dem Deckblatt
   date = datum,
   reglength = reglength,
-  points = unname(punkte),
+  points = 1,
   showpoints = FALSE,
   samepage = TRUE,
   duplex = TRUE,
@@ -249,7 +247,7 @@ klausur <- klausur[erste]
 antworten <- function(x) {
   t(sapply(x, function(variante) {
     sapply(variante, function(a) {
-      if (a$metainfo$type == "string") "-" else
+      if (a$metainfo$type %in% c("string", "num")) "-" else
         paste(as.integer(a$metainfo$solution), collapse = "")
     })
   }))
@@ -326,7 +324,7 @@ freitext_zeilen <- if (any(freitext)) c(
   "Freitextaufgaben (Antwort je Variante, Bewertung siehe Lösungen):",
   unlist(lapply(seq_len(sum(freitext)), function(i) {
     j <- which(freitext)[i]
-    c(sprintf("%2d  %s (%g Punkte)", j, aufgaben[j], punkte[j]),
+    c(sprintf("%2d  %s", j, aufgaben[j]),
       sprintf("      Var. %d: %s", seq_len(n_var),
               vapply(freitext_loesung(klausur), `[`, "", i)))
   }))
@@ -352,7 +350,7 @@ protokoll <- c(
     sprintf("Exemplare:      %d je Variante, jedes mit eigener Klausur-ID", je_variante),
     sprintf("  Variante %d:   %s bis %s", seq_len(n_var), ids[erste],
             ids[erste + je_variante - 1L])),
-  sprintf("Punkte:         %g", sum(punkte)),
+  sprintf("Punkte:         %g", length(pfade)),
   sprintf("Seed:           %d", seed),
   sprintf("Gerendert am:   %s", format(Sys.time(), "%Y-%m-%d %H:%M")),
   sprintf("R:              %s", R.version.string),
