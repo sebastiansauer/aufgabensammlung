@@ -16,7 +16,8 @@
 
 # Privater Ordner für echte Klausuren. Dieses Repo ist öffentlich; Klausurlisten,
 # gerenderte Klausuren und noch geheime Aufgaben liegen deshalb im privaten Repo
-# rexams-exams neben diesem Repo (anderer Ort: Umgebungsvariable KLAUSUR_PRIVAT).
+# rexams-exams neben diesem Repo, auch mit Nummer davor wie 24_rexams-exams
+# (anderer Ort: Umgebungsvariable KLAUSUR_PRIVAT).
 # Geheime Aufgaben stehen dort wie hier in posts/<name>/<name>.rmd und in den
 # Listen auch mit genau diesem Pfad: Zieht die Aufgabe nach der Klausur in dieses
 # Repo um, bleibt die Liste gültig. Rückgabe: Pfad oder NULL.
@@ -26,8 +27,14 @@ klausur_privat <- function(repo = getwd()) {
     if (!dir.exists(p)) stop("KLAUSUR_PRIVAT gibt es nicht: ", p, call. = FALSE)
     return(normalizePath(p))
   }
-  p <- file.path(dirname(normalizePath(repo)), "rexams-exams")
-  if (dir.exists(p)) normalizePath(p) else NULL
+  p <- list.files(dirname(normalizePath(repo)), "^([0-9]+_)?rexams-exams$",
+                  full.names = TRUE)
+  p <- p[dir.exists(p)]
+  if (length(p) > 1) {
+    stop("Mehrere private Ordner, bitte KLAUSUR_PRIVAT setzen:\n  ",
+         paste(p, collapse = "\n  "), call. = FALSE)
+  }
+  if (length(p)) normalizePath(p) else NULL
 }
 
 # Klausurlisten im privaten Ordner, ohne die Kopien in eingefrorenen Originalen.
