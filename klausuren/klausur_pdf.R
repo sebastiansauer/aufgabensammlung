@@ -25,7 +25,9 @@
 #   --institution=<text>  Institution auf dem Deckblatt (optional).
 #   --datum=<JJJJ-MM-TT>  Klausurdatum auf dem Deckblatt, Standard: heute.
 #   --reglength=<zahl>    Stellen der Matrikelnummer auf dem Antwortbogen,
-#                     Standard: 7 (wie in R/exams).
+#                     Standard: 8 (R/exams hätte 7).
+#   --leerseiten=<zahl>   leere Seiten für Notizen am Ende, Standard: halb so
+#                     viele wie Aufgaben (wie in R/exams).
 #
 # Ergebnis in pdf/<liste>/ neben der Liste, also klausuren/pdf/<liste>/ (in
 # .gitignore) oder im privaten Ordner:
@@ -58,14 +60,15 @@ opt_zahl <- function(name, standard) {
 }
 n_var <- opt_zahl("n", 2L)
 seed <- opt_zahl("seed", 1L)
-reglength <- opt_zahl("reglength", 7L)
+reglength <- opt_zahl("reglength", 8L)
+leerseiten <- opt_zahl("leerseiten", NULL)  # NULL: Standard von exams2nops()
 datum <- opt_text("datum", format(Sys.Date()))
 args_pos <- args[!grepl("^--", args)]
 aufruf <- paste("Aufruf: Rscript klausuren/klausur_pdf.R <klausurliste.txt>",
                 "[--n=2] [--seed=1] [--titel=...] [--kurs=...] [--institution=...]",
-                "[--datum=JJJJ-MM-TT] [--reglength=7]")
+                "[--datum=JJJJ-MM-TT] [--reglength=8] [--leerseiten=<zahl>]")
 if (length(args_pos) != 1 || is.na(n_var) || n_var < 1 || is.na(seed) ||
-    is.na(reglength) || is.na(as.Date(datum, optional = TRUE))) {
+    is.na(reglength) || isTRUE(is.na(leerseiten)) || isTRUE(leerseiten < 0) || is.na(as.Date(datum, optional = TRUE))) {
   stop(aufruf, call. = FALSE)
 }
 
@@ -78,6 +81,7 @@ liste <- klausur_finden(args_pos[1], repo)
 setwd(repo)  # Aufgabenpfade in der Liste sind relativ zur Repo-Wurzel
 pfade <- klausur_aufgaben(liste)  # prüft fehlende/doppelte/buggy Aufgaben
 klausur_bilder_sichern()  # sonst fehlen Abbildungen mit fig.alt/out.width
+klausur_webhinweise_entfernen()  # Verweis auf die Datenwerk-Hinweise
 name <- sub("\\.txt$", "", basename(liste))
 # Texte für das Deckblatt landen in LaTeX: Sonderzeichen schützen
 # (& % $ # _ { } ~ ^; Backslashes werden nicht verändert)
@@ -169,6 +173,7 @@ klausur <- exams::exams2nops(
   showpoints = FALSE,
   samepage = TRUE,
   duplex = TRUE,
+  blank = leerseiten,
   seed = seeds,
   usepackage = c("hyperref", "klausur-unicode"),
   header = klausur_latex_kopf,  # Anführungszeichen, Bildbreite
@@ -276,7 +281,8 @@ protokoll <- c(
                  name, n_var, seed, datum),
          optional("titel", if (identical(titel_roh, name)) "" else titel_roh),
          optional("kurs", kurs_roh), optional("institution", institution_roh),
-         if (reglength != 7L) sprintf(" --reglength=%d", reglength) else ""),
+         sprintf(" --reglength=%d", reglength),
+         if (!is.null(leerseiten)) sprintf(" --leerseiten=%d", leerseiten) else ""),
   "",
   "Aufgaben (Prüfsumme md5 der Datei zum Zeitpunkt des Renderns):",
   aufgaben_zeilen,

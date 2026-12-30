@@ -198,6 +198,29 @@ klausur_bilder_sichern <- function() {
   })
 }
 
+# Viele Aufgaben verweisen auf die Hinweise-Seite des Datenwerks. Auf Papier ist
+# das nutzlos, im Blog soll es bleiben: Der Listenpunkt fällt nur beim Rendern
+# für den Druck weg, ebenso ein danach leeres "Hinweise:".
+klausur_ohne_webhinweis <- function(text) {
+  z <- strsplit(paste(text, collapse = "\n"), "\n", fixed = TRUE)[[1]]
+  weg <- grepl("^\\s*[-*]\\s.*[Hh]inweise.*(datenwerk/Hinweise|des Datenwerk)", z)
+  if (!any(weg)) return(text)
+  z <- z[!weg]
+  for (i in rev(grep("^\\s*\\**Hinweise?:?\\**:?\\s*$", z))) {
+    rest <- z[-seq_len(i)]
+    rest <- rest[nzchar(trimws(rest))]
+    if (!length(rest) || grepl("^(Answerlist|Solution)\\s*$", rest[1])) z <- z[-i]
+  }
+  paste(z, collapse = "\n")
+}
+# Einmal vor dem ersten exams2*()- bzw. xexams()-Aufruf ausführen.
+klausur_webhinweise_entfernen <- function() {
+  # Mit einem eigenen Hook stellt knitr die Markdown-Ausgabe nicht mehr selbst
+  # ein; ohne render_markdown() erscheinen R-Chunks als Fließtext statt als Code
+  knitr::render_markdown()
+  knitr::knit_hooks$set(document = klausur_ohne_webhinweis)
+}
+
 # LaTeX-Kopf für exams2nops(): " ist kein babel-Kurzbefehl (sonst wird aus
 # `"NA"` im PDF NNA"), und zu breite Bilder werden auf Zeilenbreite verkleinert
 # (\klausurbreite steht in klausur-unicode.sty). Kein \makeatother hier: Die
