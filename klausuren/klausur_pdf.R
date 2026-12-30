@@ -6,8 +6,9 @@
 #   Rscript klausuren/klausur_pdf.R klausur-start-bayes-2026-ws
 #   Rscript klausuren/klausur_pdf.R klausur-start-bayes-2026-ws --n=4 --seed=20270205 \
 #     --titel="Klausur Start:Bayes!" --datum=2027-02-05
-# (die Liste wird relativ zum aktuellen Ordner oder in klausuren/ gesucht,
-# die Endung .txt ist optional)
+# (die Liste wird relativ zum aktuellen Ordner, in klausuren/ und im privaten
+# Ordner gesucht, siehe klausur_privat() in klausur_aufgaben.R; die Endung .txt
+# ist optional)
 #
 # Optionen:
 #   --n=<zahl>        Varianten (Klausurgruppen), Standard: 2. Jede Variante
@@ -26,7 +27,8 @@
 #   --reglength=<zahl>    Stellen der Matrikelnummer auf dem Antwortbogen,
 #                     Standard: 7 (wie in R/exams).
 #
-# Ergebnis in klausuren/pdf/<liste>/ (der Ordner ist in .gitignore):
+# Ergebnis in pdf/<liste>/ neben der Liste, also klausuren/pdf/<liste>/ (in
+# .gitignore) oder im privaten Ordner:
 #   <liste>1.pdf, <liste>2.pdf, ...        Klausurvarianten (exams2nops)
 #   <liste>.rds                            Metadaten für nops_eval()
 #   <liste>-loesung1.pdf, ...              Lösungen je Variante
@@ -135,7 +137,7 @@ if (any(saetze < n_var, na.rm = TRUE)) {
 
 # --- Ausgabeordner -----------------------------------------------------------
 
-ziel_dir <- file.path(repo, "klausuren", "pdf", name)
+ziel_dir <- file.path(klausur_ausgabe(liste, "pdf"), name)
 unlink(ziel_dir, recursive = TRUE)
 dir.create(ziel_dir, recursive = TRUE)
 
@@ -217,19 +219,26 @@ if (!identical(klausur_saetze_gezogen(klausur), saetze_soll) ||
 
 # --- Protokoll ---------------------------------------------------------------
 
-git_commit <- tryCatch(
-  system2("git", c("-C", shQuote(repo), "rev-parse", "--short", "HEAD"),
-          stdout = TRUE, stderr = FALSE),
-  error = function(e) NA_character_, warning = function(w) NA_character_)
-git_sauber <- tryCatch(
-  length(system2("git", c("-C", shQuote(repo), "status", "--porcelain", "--",
-                          shQuote(pfade)), stdout = TRUE, stderr = FALSE)) == 0,
-  error = function(e) NA, warning = function(w) NA)
+# Commit eines Repos und Warnung, wenn die benutzten Dateien davon abweichen
+git_stand <- function(ordner, dateien) {
+  commit <- tryCatch(
+    system2("git", c("-C", shQuote(ordner), "rev-parse", "--short", "HEAD"),
+            stdout = TRUE, stderr = FALSE),
+    error = function(e) NA_character_, warning = function(w) NA_character_)
+  sauber <- tryCatch(
+    length(system2("git", c("-C", shQuote(ordner), "status", "--porcelain", "--",
+                            shQuote(dateien)), stdout = TRUE, stderr = FALSE)) == 0,
+    error = function(e) NA, warning = function(w) NA)
+  paste0(commit, if (isTRUE(sauber)) "" else
+    "  (ACHTUNG: Aufgabendateien mit nicht committeten Änderungen)")
+}
+ist_privat <- startsWith(pfade, "/")
 
-aufgaben <- sub("^posts/([^/]+)/.*$", "\\1", pfade)
+aufgaben <- klausur_name(pfade)
 breite <- max(nchar(aufgaben))
 aufgaben_zeilen <- sprintf("%2d  %-*s  %s  %s", seq_along(pfade), breite,
-                           aufgaben, unname(tools::md5sum(pfade)), pfade)
+                           aufgaben, unname(tools::md5sum(pfade)),
+                           klausur_pfad_kurz(pfade))
 loesungs_zeilen <- c(
   sprintf("%2s  %-*s  %s", "Nr", breite, "Aufgabe",
           paste(sprintf("%-8s", paste0("Var. ", seq_len(n_var))), collapse = " ")),
@@ -257,9 +266,10 @@ protokoll <- c(
   sprintf("Gerendert am:   %s", format(Sys.time(), "%Y-%m-%d %H:%M")),
   sprintf("R:              %s", R.version.string),
   sprintf("R/exams:        %s", as.character(utils::packageVersion("exams"))),
-  sprintf("Git-Commit:     %s%s", git_commit,
-          if (isTRUE(git_sauber)) "" else
-            "  (ACHTUNG: Aufgabendateien mit nicht committeten Änderungen)"),
+  sprintf("Git-Commit:     %s", git_stand(repo, pfade[!ist_privat])),
+  if (any(ist_privat)) {
+    sprintf("Privates Repo:  %s", git_stand(klausur_privat(repo), pfade[ist_privat]))
+  },
   "",
   "Neu erzeugen mit:",
   paste0(sprintf("  Rscript klausuren/klausur_pdf.R %s --n=%d --seed=%d --datum=%s",

@@ -6,11 +6,12 @@
 # oder aus klausuren/:
 #   Rscript klausur_html.R probeklausur-start-bayes-2026.txt
 # Die Liste darf auch nur mit Namen angegeben werden (sie wird dann in
-# klausuren/ gesucht, die Endung .txt ist optional):
+# klausuren/ und im privaten Ordner gesucht, siehe klausur_privat() in
+# klausur_aufgaben.R; die Endung .txt ist optional):
 #   Rscript klausuren/klausur_html.R probeklausur-start-bayes-2026
 #
-# Ergebnis: klausuren/html/<liste>.html, eine einzige Datei (Bilder eingebettet,
-# Formeln als MathML). HTML-Dateien sind in .gitignore.
+# Ergebnis: html/<liste>.html neben der Liste, eine einzige Datei (Bilder
+# eingebettet, Formeln als MathML). klausuren/html/ ist in .gitignore.
 #
 # Pro Aufgabe zeigt die Ansicht Nummer, Name, Pfad und Kapitel (aus den
 # Abschnittskommentaren der Liste), die Frage, die Antwortoptionen in der
@@ -63,7 +64,7 @@ verarbeite <- function(pfad) {
 }
 
 set.seed(1)
-ergebnisse <- lapply(info$pfad, function(p) {
+ergebnisse <- lapply(pfade, function(p) {
   message("Rendere ", p)
   verarbeite(p)
 })
@@ -171,8 +172,8 @@ img { max-width: 100%; height: auto; }
   "</body></html>"
 )
 
-dir.create("klausuren/html", showWarnings = FALSE)
-ziel <- file.path("klausuren/html", paste0(titel, ".html"))
+dir.create(klausur_ausgabe(liste, "html"), showWarnings = FALSE)
+ziel <- file.path(klausur_ausgabe(liste, "html"), paste0(titel, ".html"))
 writeLines(html, ziel, useBytes = TRUE)
 message("\nGeschrieben: ", normalizePath(ziel), "  (", length(ergebnisse), " Aufgaben, ",
         n_fehler, " Fehler)")

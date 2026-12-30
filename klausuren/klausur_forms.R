@@ -5,11 +5,12 @@
 # Aufruf aus einem beliebigen Ordner, z. B.:
 #   Rscript klausuren/klausur_forms.R klausuren/probeklausur-start-bayes-2026.txt
 #   Rscript klausuren/klausur_forms.R probeklausur-start-bayes-2026 --open
-# (die Liste wird relativ zum aktuellen Ordner oder in klausuren/ gesucht,
-# die Endung .txt ist optional)
+# (die Liste wird relativ zum aktuellen Ordner, in klausuren/ und im privaten
+# Ordner gesucht, siehe klausur_privat() in klausur_aufgaben.R; die Endung .txt
+# ist optional)
 #
-# Ergebnis: klausuren/html/<liste>-forms.html, eine einzige Datei
-# (HTML-Dateien sind in .gitignore).
+# Ergebnis: html/<liste>-forms.html neben der Liste, eine einzige Datei
+# (klausuren/html/ ist in .gitignore).
 #
 # Die Antwortoptionen werden wie in der Klausur gemischt (exshuffle); die
 # Zufallsziehung ist über set.seed(1) reproduzierbar. Zwischenüberschriften
@@ -34,10 +35,10 @@ source(file.path(repo, "klausuren", "klausur_aufgaben.R"))
 
 liste <- klausur_finden(args[1], repo)
 setwd(repo)  # Aufgabenpfade in der Liste sind relativ zur Repo-Wurzel
-invisible(klausur_aufgaben(liste))  # prüft fehlende/doppelte/buggy Aufgaben
+pfade <- klausur_aufgaben(liste)  # prüft fehlende/doppelte/buggy Aufgaben
 
 struktur <- klausur_struktur(liste)
-struktur$info$pfad_abs <- normalizePath(struktur$info$pfad)
+struktur$info$pfad_abs <- normalizePath(pfade)
 titel <- sub("\\.txt$", "", basename(liste))
 
 # --- Rmd-Dokument im Temp-Ordner bauen und rendern -------------------------
@@ -91,8 +92,8 @@ rmd <- c(
 )
 writeLines(rmd, file.path(bau, "quiz.Rmd"), useBytes = TRUE)
 
-dir.create(file.path(repo, "klausuren", "html"), showWarnings = FALSE)
-ziel <- file.path(repo, "klausuren", "html", paste0(titel, "-forms.html"))
+dir.create(klausur_ausgabe(liste, "html"), showWarnings = FALSE)
+ziel <- file.path(klausur_ausgabe(liste, "html"), paste0(titel, "-forms.html"))
 
 rmarkdown::render(
   file.path(bau, "quiz.Rmd"),

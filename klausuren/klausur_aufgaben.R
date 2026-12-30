@@ -1,7 +1,8 @@
 # Liest eine Klausurliste (klausuren/*.txt) ein und prüft sie.
 #
 # Rückgabe: Vektor der Aufgabenpfade in Klausurreihenfolge, direkt
-# verwendbar für exams2moodle(), exams2pdf() usw.
+# verwendbar für exams2moodle(), exams2pdf() usw. Aufgaben aus dem privaten
+# Ordner (siehe klausur_privat()) haben dabei einen absoluten Pfad.
 #
 # Fehler, wenn eine Datei fehlt oder eine Aufgabe doppelt vorkommt.
 # Warnung, wenn eine Aufgabe laut aufgaben_tabelle.tsv buggy ist.
@@ -13,12 +14,62 @@
 # Übersicht, welche Aufgabe in welchen Klausuren steckt:
 #   klausuren_uebersicht()
 
+# Privater Ordner für echte Klausuren. Dieses Repo ist öffentlich; Klausurlisten,
+# gerenderte Klausuren und noch geheime Aufgaben liegen deshalb im privaten Repo
+# rexams-exams neben diesem Repo (anderer Ort: Umgebungsvariable KLAUSUR_PRIVAT).
+# Geheime Aufgaben stehen dort wie hier in posts/<name>/<name>.rmd und in den
+# Listen auch mit genau diesem Pfad: Zieht die Aufgabe nach der Klausur in dieses
+# Repo um, bleibt die Liste gültig. Rückgabe: Pfad oder NULL.
+klausur_privat <- function(repo = getwd()) {
+  p <- Sys.getenv("KLAUSUR_PRIVAT")
+  if (nzchar(p)) {
+    if (!dir.exists(p)) stop("KLAUSUR_PRIVAT gibt es nicht: ", p, call. = FALSE)
+    return(normalizePath(p))
+  }
+  p <- file.path(dirname(normalizePath(repo)), "rexams-exams")
+  if (dir.exists(p)) normalizePath(p) else NULL
+}
+
+# Klausurlisten im privaten Ordner, ohne die Kopien in eingefrorenen Originalen.
+# Klausurliste = .txt mit mindestens einer Zeile, die mit posts/ beginnt.
+klausur_listen_privat <- function(privat) {
+  if (is.null(privat)) return(character())
+  d <- list.files(privat, "\\.txt$", recursive = TRUE)
+  d <- file.path(privat, d[!grepl("_ORIGINAL[^/]*/|^__Archiv/", d)])
+  d[vapply(d, function(f) {
+    any(grepl("^\\s*posts/", readLines(f, warn = FALSE), useBytes = TRUE))
+  }, logical(1))]
+}
+
+# Pfade aus der Liste (posts/...) -> Dateien: zuerst in repo, sonst im privaten
+# Ordner (absoluter Pfad). NA, wenn es die Aufgabe nirgends gibt.
+klausur_pfade_finden <- function(pfade, repo = getwd(), privat = klausur_privat(repo)) {
+  hier <- file.exists(file.path(repo, pfade))
+  if (is.null(privat)) return(ifelse(hier, pfade, NA_character_))
+  p <- file.path(privat, pfade)
+  dort <- file.exists(p)
+  beide <- hier & dort
+  verschieden <- pfade[beide][unname(tools::md5sum(file.path(repo, pfade[beide]))) !=
+                                unname(tools::md5sum(p[beide]))]
+  if (length(verschieden)) {
+    stop("Diese Aufgaben gibt es hier und im privaten Ordner, aber mit ",
+         "verschiedenem Inhalt:\n  ", paste(verschieden, collapse = "\n  "),
+         call. = FALSE)
+  }
+  ifelse(hier, pfade, ifelse(dort, p, NA_character_))
+}
+
+# .../posts/<name>/<datei> -> posts/<name>/<datei> bzw. <name>
+klausur_pfad_kurz <- function(pfad) sub("^.*/(posts/[^/]+/[^/]+)$", "\\1", pfad)
+klausur_name <- function(pfad) sub("^posts/([^/]+)/.*$", "\\1", klausur_pfad_kurz(pfad))
+
 klausur_aufgaben <- function(datei, tabelle = "aufgaben_tabelle.tsv") {
   zeilen <- readLines(datei, warn = FALSE, encoding = "UTF-8")
   zeilen <- trimws(sub("#.*$", "", zeilen))  # Kommentare entfernen
   pfade <- zeilen[zeilen != ""]
 
-  fehlend <- pfade[!file.exists(pfade)]
+  gefunden <- klausur_pfade_finden(pfade)
+  fehlend <- pfade[is.na(gefunden)]
   if (length(fehlend) > 0) {
     stop("Diese Aufgaben gibt es nicht:\n  ",
          paste(fehlend, collapse = "\n  "), call. = FALSE)
@@ -40,14 +91,15 @@ klausur_aufgaben <- function(datei, tabelle = "aufgaben_tabelle.tsv") {
     }
   }
 
-  pfade
+  gefunden
 }
 
 klausuren_uebersicht <- function(ordner = "klausuren") {
-  dateien <- list.files(ordner, pattern = "\\.txt$", full.names = TRUE)
+  dateien <- c(list.files(ordner, pattern = "\\.txt$", full.names = TRUE),
+               klausur_listen_privat(klausur_privat()))
   dateien <- dateien[basename(dateien) != "vorlage.txt"]
   teile <- lapply(dateien, function(d) {
-    data.frame(pfad = klausur_aufgaben(d),
+    data.frame(pfad = klausur_pfad_kurz(klausur_aufgaben(d)),
                klausur = sub("\\.txt$", "", basename(d)))
   })
   do.call(rbind, c(list(data.frame(pfad = character(),
@@ -56,18 +108,31 @@ klausuren_uebersicht <- function(ordner = "klausuren") {
 
 # --- Hilfen für die Render-Skripte (klausur_html.R, klausur_forms.R) -------
 
-# Klausurliste suchen: relativ zum aktuellen Ordner, sonst in klausuren/;
-# die Endung .txt ist optional. Gibt den absoluten Pfad zurück.
+# Klausurliste suchen: relativ zum aktuellen Ordner, sonst in klausuren/, sonst
+# (nur mit Namen) irgendwo im privaten Ordner; die Endung .txt ist optional.
+# Gibt den absoluten Pfad zurück.
 klausur_finden <- function(name, repo) {
   kandidaten <- c(name, paste0(name, ".txt"),
                   file.path(repo, "klausuren", name),
                   file.path(repo, "klausuren", paste0(name, ".txt")))
   gefunden <- kandidaten[file.exists(kandidaten) & !dir.exists(kandidaten)]
   if (length(gefunden) == 0) {
+    gefunden <- klausur_listen_privat(klausur_privat(repo))
+    gefunden <- gefunden[basename(gefunden) %in% c(name, paste0(name, ".txt"))]
+    if (length(gefunden) > 1) {
+      stop("Mehrere Klausurlisten heißen ", name, ", bitte den Pfad angeben:\n  ",
+           paste(gefunden, collapse = "\n  "), call. = FALSE)
+    }
+  }
+  if (length(gefunden) == 0) {
     stop("Klausurliste nicht gefunden: ", name, call. = FALSE)
   }
   normalizePath(gefunden[1])
 }
+
+# Ausgabeordner: immer neben der Liste. So landet eine private Klausur nie in
+# diesem öffentlichen Repo. art: "pdf", "html" oder "moodle"
+klausur_ausgabe <- function(liste, art) file.path(dirname(liste), art)
 
 # Liest Kopfkommentar, Abschnitte und Zeilenkommentare einer Klausurliste.
 # Rückgabe: list(kopf = Zeilen des Kopfkommentars,
@@ -149,7 +214,7 @@ klausur_latex_kopf <- c(
 # Anzahl und gezogenen Satz in der Meta-information:
 #   exextra[saetze,numeric]: 4
 #   exextra[satz,numeric]: `r satz`
-# (Muster: posts/m1-koeffizienten-varianten-schoice). Allein gerendert ist der
+# (saetze ist ein data.frame mit einer Zeile je Satz). Allein gerendert ist der
 # Satz zufällig. Für eine Klausur sucht klausur_saetze_zuordnen() Seeds, mit
 # denen Variante 1 Satz 1 bekommt, Variante 2 Satz 2 usw.; gibt es mehr
 # Varianten als Sätze, geht es wieder bei Satz 1 los.

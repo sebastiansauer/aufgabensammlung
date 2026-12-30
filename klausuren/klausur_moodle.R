@@ -4,8 +4,9 @@
 # Aufruf aus einem beliebigen Ordner, z. B.:
 #   Rscript klausuren/klausur_moodle.R klausuren/probeklausur-start-bayes-2026.txt
 #   Rscript klausuren/klausur_moodle.R probeklausur-start-bayes-2026 --n=5
-# (die Liste wird relativ zum aktuellen Ordner oder in klausuren/ gesucht,
-# die Endung .txt ist optional)
+# (die Liste wird relativ zum aktuellen Ordner, in klausuren/ und im privaten
+# Ordner gesucht, siehe klausur_privat() in klausur_aufgaben.R; die Endung .txt
+# ist optional)
 #
 # Optionen:
 #   --n=<zahl>  Varianten pro Aufgabe (Standard: 10). Jede Variante mischt die
@@ -13,7 +14,8 @@
 #               Aufgaben neue Zahlen. Moodle wählt pro Person eine Variante.
 #   --seed=<zahl>  Zufallsstart (Standard: 1), für reproduzierbaren Export.
 #
-# Ergebnis: klausuren/moodle/<liste>.xml (der Ordner ist in .gitignore).
+# Ergebnis: moodle/<liste>.xml neben der Liste (klausuren/moodle/ ist in
+# .gitignore).
 #
 # Aufbau in Moodle: Jede Aufgabe bekommt eine eigene Unterkategorie
 # "<liste>/<Nr> <Aufgabenname>" mit ihren n Varianten. Im Test fügt man pro
@@ -46,7 +48,7 @@ liste <- klausur_finden(args[1], repo)
 setwd(repo)  # Aufgabenpfade in der Liste sind relativ zur Repo-Wurzel
 pfade <- klausur_aufgaben(liste)  # prüft fehlende/doppelte/buggy Aufgaben
 titel <- sub("\\.txt$", "", basename(liste))
-namen <- sub("^posts/([^/]+)/.*$", "\\1", pfade)
+namen <- klausur_name(pfade)
 
 # --- Vorab jede Aufgabe einzeln prüfen -------------------------------------
 
@@ -67,7 +69,7 @@ if (length(fehler)) {
 
 # --- Export ------------------------------------------------------------------
 
-ziel_dir <- file.path(repo, "klausuren", "moodle")
+ziel_dir <- klausur_ausgabe(liste, "moodle")
 dir.create(ziel_dir, showWarnings = FALSE)
 
 message("Exportiere mit ", n_var, " Variante(n) pro Aufgabe ...")
@@ -89,6 +91,11 @@ ziel <- file.path(ziel_dir, paste0(titel, ".xml"))
 # Fragenamen kürzen: exams2moodle bildet sie aus dem Pfad
 # ("R1 Q26 : posts_<name>_<name>" bzw. "..._index"); übrig bleibt "<name>"
 xml <- readLines(ziel, warn = FALSE, encoding = "UTF-8")
+# (bei privaten Aufgaben steht der absolute Pfad davor)
+privat <- klausur_privat(repo)
+if (!is.null(privat)) {
+  xml <- gsub(paste0(gsub("/", "_", privat, fixed = TRUE), "_"), "", xml, fixed = TRUE)
+}
 xml <- gsub("posts_([^<]+?)_(\\1|index)(\\.[A-Za-z]+)?\\b", "\\1", xml, perl = TRUE)
 writeLines(xml, ziel, useBytes = TRUE)
 
