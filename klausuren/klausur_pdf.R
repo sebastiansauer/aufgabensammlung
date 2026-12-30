@@ -14,6 +14,8 @@
 #                     mischt die Antwortoptionen neu (exshuffle) bzw. zieht bei
 #                     dynamischen Aufgaben neue Zahlen; die Reihenfolge der
 #                     Aufgaben ist in allen Varianten gleich (wie in der Liste).
+#                     Aufgaben mit festen Zahlensätzen: Variante 1 bekommt
+#                     Satz 1, Variante 2 Satz 2 usw. (klausur_aufgaben.R).
 #   --seed=<zahl>     Zufallsstart, Standard: 1. Gleiche Liste + gleiche
 #                     Aufgabendateien + gleicher Seed (+ gleiche R/exams-
 #                     Version) ergeben dieselben Varianten.
@@ -98,11 +100,13 @@ if (length(pfade) > 45) {
 
 message("Prüfe ", length(pfade), " Aufgaben ...")
 fehler <- character()
+saetze <- setNames(rep(NA_integer_, length(pfade)), pfade)  # Zahlensätze je Aufgabe
 for (p in pfade) {
   e <- tryCatch({
     x <- suppressWarnings(exams::xexams(
       p, driver = list(sweave = list(quiet = TRUE), read = NULL)))
     m <- x[[1]][[1]]$metainfo
+    if (!is.null(m$saetze)) saetze[p] <- as.integer(m$saetze)
     if (!m$type %in% c("schoice", "mchoice")) {
       sprintf("Typ %s (exams2nops braucht schoice oder mchoice)", m$type)
     } else if (length(m$solution) > 5) {
@@ -123,6 +127,11 @@ if (length(fehler)) {
 set.seed(seed)
 seeds <- matrix(sample.int(.Machine$integer.max, n_var * length(pfade)),
                 nrow = n_var, ncol = length(pfade))
+seeds <- klausur_saetze_zuordnen(seeds, saetze)
+if (any(saetze < n_var, na.rm = TRUE)) {
+  message("Hinweis: weniger Zahlensätze als Varianten (Sätze wiederholen sich) bei:\n",
+          paste0("  ", pfade[which(saetze < n_var)], collapse = "\n"))
+}
 
 # --- Ausgabeordner -----------------------------------------------------------
 
@@ -197,6 +206,15 @@ if (!identical(unname(a_klausur), unname(a_loesung))) {
        call. = FALSE)
 }
 
+# Hat jede Variante den vorgesehenen Zahlensatz, in Klausur und Lösung?
+saetze_soll <- outer(seq_len(n_var), unname(saetze), klausur_satz_soll)
+if (!identical(klausur_saetze_gezogen(klausur), saetze_soll) ||
+    !identical(klausur_saetze_gezogen(loesung), saetze_soll)) {
+  stop("Die Zahlensätze sind nicht wie vorgesehen auf die Varianten verteilt. ",
+       "Zieht die Aufgabe ihren Satz als erste Zufallszahl? Die PDFs in ",
+       ziel_dir, " nicht verwenden.", call. = FALSE)
+}
+
 # --- Protokoll ---------------------------------------------------------------
 
 git_commit <- tryCatch(
@@ -217,6 +235,14 @@ loesungs_zeilen <- c(
           paste(sprintf("%-8s", paste0("Var. ", seq_len(n_var))), collapse = " ")),
   sprintf("%2d  %-*s  %s", seq_along(pfade), breite, aufgaben,
           apply(a_klausur, 2, function(sp) paste(sprintf("%-8s", sp), collapse = " ")))
+)
+mit_saetzen <- which(!is.na(saetze))
+satz_zeilen <- if (length(mit_saetzen)) c(
+  "",
+  "Zahlensatz je Variante (Aufgaben mit mehreren Zahlensätzen):",
+  sprintf("%2d  %-*s  %s", mit_saetzen, breite, aufgaben[mit_saetzen],
+          apply(saetze_soll[, mit_saetzen, drop = FALSE], 2,
+                function(sp) paste(sprintf("%-8d", sp), collapse = " ")))
 )
 optional <- function(name, wert) {
   if (nzchar(wert)) sprintf(" --%s=%s", name, shQuote(wert)) else ""
@@ -246,7 +272,8 @@ protokoll <- c(
   aufgaben_zeilen,
   "",
   "Richtige Antworten je Variante (0/1 je Option, in der gemischten Reihenfolge):",
-  loesungs_zeilen
+  loesungs_zeilen,
+  satz_zeilen
 )
 writeLines(protokoll, file.path(ziel_dir, paste0(name, "-protokoll.txt")),
            useBytes = TRUE)

@@ -53,8 +53,8 @@ auch Erwartungswert genannt).
 
 Über die Hypothese soll anhand folgender Entscheidungsregel $R$ entschieden werden:
 
-- $Pr(H|D) > .95 \rightarrow H $ annehmen
-- $Pr(H|D) < .05 \rightarrow H $ verwerfen
+- $Pr(H|D) > .95 \rightarrow H$ annehmen
+- $Pr(H|D) < .05 \rightarrow H$ verwerfen
 - ansonsten: *keine Entscheidung* bzgl. $H$ aufgrund uneindeutiger Evidenz
 
 Zur Erinnerung: $Pr(H|D)$ benennt die Posterior-Verteilung.

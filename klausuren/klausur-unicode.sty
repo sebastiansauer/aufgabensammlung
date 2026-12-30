@@ -1,9 +1,9 @@
-%% klausur-unicode.sty -- Unicode-Zeichen aus den Aufgaben für pdflatex.
+%% klausur-unicode.sty -- Unicode-Zeichen, Bilder und Codeblöcke für pdflatex.
 %% Wird von klausuren/klausur_pdf.R geladen (usepackage, TEXINPUTS).
 %% Neue Zeichen, an denen pdflatex scheitert ("Unicode character ...
 %% not set up for use with LaTeX"), hier ergänzen.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{klausur-unicode}[2026/11/28 Unicode-Zeichen fuer Klausur-PDFs]
+\ProvidesPackage{klausur-unicode}[2026/12/30 Unicode-Zeichen und Codebloecke fuer Klausur-PDFs]
 
 %% Leerzeichen
 \DeclareUnicodeCharacter{202F}{\,}           % schmales geschütztes Leerzeichen
@@ -44,6 +44,14 @@
 \DeclareUnicodeCharacter{03C1}{\ensuremath{\rho}}
 \DeclareUnicodeCharacter{03C3}{\ensuremath{\sigma}}
 
+%% Symbole aus R-Ausgaben (tidyverse-Meldungen, tibble)
+\DeclareUnicodeCharacter{2500}{-}
+\DeclareUnicodeCharacter{2501}{-}
+\DeclareUnicodeCharacter{2502}{\textbar}
+\DeclareUnicodeCharacter{2139}{i}
+\DeclareUnicodeCharacter{2714}{v}
+\DeclareUnicodeCharacter{2716}{x}
+
 %% Emojis und Variantenwähler: im PDF weglassen
 \DeclareUnicodeCharacter{FE0F}{}
 \DeclareUnicodeCharacter{26C8}{}
@@ -59,5 +67,50 @@
 \AtBeginDocument{%
   \let\klausurbild\includegraphics
   \renewcommand{\includegraphics}[2][]{\klausurbild[#1]{#2}\ifhmode\hfil\penalty0\hfilneg\fi}}
+
+%% Codeblöcke (```r und Chunks mit echo = TRUE): pandoc setzt sie in die
+%% Umgebungen Shaded/Highlighting und die Befehle \...Tok. R/exams definiert
+%% sie nicht ("Environment Shaded undefined"). Für den Druck ohne Farben, nur
+%% Kommentare kursiv; zu lange Zeilen werden umbrochen (fvextra).
+\RequirePackage{fvextra}
+\@ifundefined{Shaded}{\newenvironment{Shaded}{}{}}{}
+\@ifundefined{Highlighting}{%
+  \DefineVerbatimEnvironment{Highlighting}{Verbatim}{%
+    commandchars=\\\{\},breaklines,breakanywhere}}{}
+%% R-Ausgaben und Blöcke ohne Sprachangabe (verbatim): etwas kleiner, damit
+%% breite Tabellen auf die Seite passen; was noch zu lang ist, wird umbrochen
+\AtBeginDocument{\RecustomVerbatimEnvironment{verbatim}{Verbatim}{%
+  fontsize=\footnotesize,breaklines,breakanywhere}}
+\providecommand{\AlertTok}[1]{#1}
+\providecommand{\AnnotationTok}[1]{\textit{#1}}
+\providecommand{\AttributeTok}[1]{#1}
+\providecommand{\BaseNTok}[1]{#1}
+\providecommand{\BuiltInTok}[1]{#1}
+\providecommand{\CharTok}[1]{#1}
+\providecommand{\CommentTok}[1]{\textit{#1}}
+\providecommand{\CommentVarTok}[1]{\textit{#1}}
+\providecommand{\ConstantTok}[1]{#1}
+\providecommand{\ControlFlowTok}[1]{#1}
+\providecommand{\DataTypeTok}[1]{#1}
+\providecommand{\DecValTok}[1]{#1}
+\providecommand{\DocumentationTok}[1]{\textit{#1}}
+\providecommand{\ErrorTok}[1]{#1}
+\providecommand{\ExtensionTok}[1]{#1}
+\providecommand{\FloatTok}[1]{#1}
+\providecommand{\FunctionTok}[1]{#1}
+\providecommand{\ImportTok}[1]{#1}
+\providecommand{\InformationTok}[1]{#1}
+\providecommand{\KeywordTok}[1]{#1}
+\providecommand{\NormalTok}[1]{#1}
+\providecommand{\OperatorTok}[1]{#1}
+\providecommand{\OtherTok}[1]{#1}
+\providecommand{\PreprocessorTok}[1]{#1}
+\providecommand{\RegionMarkerTok}[1]{#1}
+\providecommand{\SpecialCharTok}[1]{#1}
+\providecommand{\SpecialStringTok}[1]{#1}
+\providecommand{\StringTok}[1]{#1}
+\providecommand{\VariableTok}[1]{#1}
+\providecommand{\VerbatimStringTok}[1]{#1}
+\providecommand{\WarningTok}[1]{#1}
 
 \endinput

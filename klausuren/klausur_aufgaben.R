@@ -141,3 +141,45 @@ klausur_latex_kopf <- c(
   "\\AtBeginDocument{\\shorthandoff{\"}}",
   "\\setkeys{Gin}{width=\\klausurbreite}"
 )
+
+# Aufgaben mit mehreren festen Zahlensätzen --------------------------------
+#
+# Eine Aufgabe kann mehrere geprüfte Zahlensätze enthalten. Sie zieht ihren
+# Satz mit satz <- sample(<Anzahl>, 1) als ERSTER Zufallsziehung und meldet
+# Anzahl und gezogenen Satz in der Meta-information:
+#   exextra[saetze,numeric]: 4
+#   exextra[satz,numeric]: `r satz`
+# (Muster: posts/m1-koeffizienten-varianten-schoice). Allein gerendert ist der
+# Satz zufällig. Für eine Klausur sucht klausur_saetze_zuordnen() Seeds, mit
+# denen Variante 1 Satz 1 bekommt, Variante 2 Satz 2 usw.; gibt es mehr
+# Varianten als Sätze, geht es wieder bei Satz 1 los.
+
+# Satz, den Variante v (1, 2, ...) bei k Sätzen bekommen soll
+klausur_satz_soll <- function(v, k) (v - 1L) %% k + 1L
+
+# seeds: Matrix Variante x Aufgabe; saetze: Anzahl Sätze je Aufgabe (NA = keine).
+# Seeds von Aufgaben ohne Sätze bleiben unverändert.
+klausur_saetze_zuordnen <- function(seeds, saetze) {
+  for (j in which(!is.na(saetze))) {
+    for (v in seq_len(nrow(seeds))) {
+      s <- seeds[v, j]
+      repeat {
+        set.seed(s)
+        if (sample(saetze[j], 1) == klausur_satz_soll(v, saetze[j])) break
+        s <- if (s >= .Machine$integer.max) 1L else s + 1L
+      }
+      seeds[v, j] <- s
+    }
+  }
+  seeds
+}
+
+# Gezogene Sätze aus dem Ergebnis von exams2nops()/exams2pdf():
+# Matrix Variante x Aufgabe, NA bei Aufgaben ohne Sätze
+klausur_saetze_gezogen <- function(x) {
+  do.call(rbind, lapply(unname(x), function(variante) {
+    vapply(unname(variante), function(a) {
+      if (is.null(a$metainfo$satz)) NA_integer_ else as.integer(a$metainfo$satz)
+    }, integer(1))
+  }))
+}
