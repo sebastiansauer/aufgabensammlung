@@ -38,19 +38,25 @@ knitr::opts_chunk$set(fig.pos = 'H',
 Question
 ========
 
-Welche der folgenden Zeilen zeigt den Likelihood?
-
+Welche der folgenden Zeilen aus einem Regressionsmodell mit normalverteilter AV zeigt den Likelihood?
 
 
 *Quelle*: McElreath, R. (2020). *Statistical rethinking: A Bayesian course with examples in R and Stan* (2. Aufl.). Taylor and Francis, CRC Press.
+
+
+
 
 
 Answerlist
 ----------
 * $\mu \sim \mathcal{N}(0, 10)$
 * $\sigma \sim \mathcal{U}(0, 1)$
-* $y_i = \beta_0 + \beta_1\cdot x$
+* $\mu_i = \beta_0 + \beta_1 \cdot x_i$
 * $y_i \sim \mathcal{N}(\mu, \sigma)$
+* $y = \mathcal{N}(\mu, \sigma)$
+* $\sigma \sim \mathcal{E}(1)$
+* $y \sim \mathcal{E}(1)$
+
 
 
 
@@ -58,6 +64,13 @@ Answerlist
 
 Solution
 ========
+
+
+Man könnte den Likelihood auch so schreiben:
+
+$y_i \mid \mu, \sigma \sim \mathcal{N}(\mu, \sigma)$,
+
+was noch deutlicher macht, dass der Likelihood die Wahrscheinlichkeit der Daten ($y$) ausdrückt, gegeben die Modellparameter ($\mu, \sigma$).
 
 
 Aufgabenname: `rethink4e1`
@@ -68,18 +81,13 @@ Answerlist
 ----------
 
 
-* Falsch. Priori-Verteilung.
-* Falsch. Priori-Verteilung.
+* Falsch. Priori-Verteilung von $\mu$.
+* Falsch. Priori-Verteilung von $\sigma$.
 * Falsch. Regressionsformel.
 * Wahr. Likelihood.
-
-Man könnte den Likelihood auch so schreiben:
-
-$L = y_i| \mu, \sigma \sim N(\mu, \sigma)$,
-
-was noch deutlicher macht, dass die Likelihood die Wahrscheinlichkeit der Daten (y) ausdrückt, gegeben der Modellparameter ($\mu, \sigma)$.
-
-
+* Falsch. Statt des Gleichheitszeichens muss $\sim$ stehen („ist verteilt nach“).
+* Falsch. Priori-Verteilung von $\sigma$.
+* Falsch. Die AV soll normalverteilt sein, nicht exponentialverteilt.
 
 
 
@@ -88,8 +96,8 @@ Meta-information
 exname: rethink4e1
 extype: schoice
 expoints: 1
-exsolution: 0001
-exshuffle: TRUE
+exsolution: 0001000
+exshuffle: 5
 
 
 ---
