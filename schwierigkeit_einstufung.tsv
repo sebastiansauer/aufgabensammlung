@@ -211,7 +211,7 @@ ds-quiz2	posts/ds-quiz2/ds-quiz2.rmd	normal	-	Einzelne Wissensaussagen zum masch
 dummykodier	posts/dummykodier/dummykodier.rmd	normal	-	Die Regel k minus 1 für Dummy-Variablen muss bekannt sein.
 durch3-durch5	posts/durch3-durch5/durch3-durch5.rmd	normal	-	Zwei einfache Bedingungen mit dem Modulo-Operator in R formulieren.
 effectsize-groups	posts/effectsize-groups/effectsize-groups.rmd	normal	-	Effektstärken mit einzelnen Standardfunktionen aus dem Paket effectsize berechnen.
-effekt-definition-nicht-kausal-schoice	posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.rmd	normal	-	Die Definition des Begriffs Effekt aus dem Kapitel muss bekannt sein.
+effekt-definition-nicht-kausal-schoice	posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.rmd	leicht	-	Die Definition des Begriffs Effekt aus dem Kapitel muss bekannt sein.
 einhoerner-fliegen	posts/einhoerner-fliegen/index.qmd	normal	-	Bedingte Wahrscheinlichkeit verstehen und erkennen, dass die Angaben nicht ausreichen.
 einsamkeit-modellierung	posts/einsamkeit-modellierung/index.qmd	schwer	S1,S4	Veränderungsdesign mit zwei Interventionen: Deltavariablen bilden, Bayesmodelle schätzen und Hypothesen beurteilen.
 elementarereignis-muenzwurf-schoice	posts/elementarereignis-muenzwurf-schoice/elementarereignis-muenzwurf-schoice.rmd	normal	-	Der Fachbegriff Elementarereignis (einelementige Menge) muss bekannt sein.
@@ -379,7 +379,7 @@ induktive-verallgemeinerung	posts/induktive-verallgemeinerung/induktive-verallge
 inferenz-fuer-alle	posts/inferenz-fuer-alle/inferenz-fuer-alle.rmd	normal	-	Grundverständnis von Zweck und Grenzen der Inferenzstatistik nötig.
 inferenz-ungewissheit-notwendig-schoice	posts/inferenz-ungewissheit-notwendig-schoice/inferenz-ungewissheit-notwendig-schoice.rmd	trivial	T1	Dass eine Stichprobe nicht die ganze Population zeigt, ist Alltagslogik.
 interaktion	posts/interaktion/interaktion.rmd	normal	-	Nicht-parallele Geraden als Interaktionseffekt deuten, zentraler Kapitelinhalt.
-interaktion-falsch-interpretiert-schoice	posts/interaktion-falsch-interpretiert-schoice/interaktion-falsch-interpretiert-schoice.rmd	schwer	W4,W5	Haupteffekt im Interaktionsmodell gilt nur bei `hp=0`; Distraktor ist die klassische Fehldeutung.
+interaktion-falsch-interpretiert-schoice	posts/interaktion-falsch-interpretiert-schoice/interaktion-falsch-interpretiert-schoice.rmd	normal	-	Einstufung durch die Lehrperson. Haupteffekt im Interaktionsmodell gilt nur bei `hp=0`; Distraktor ist die klassische Fehldeutung.
 interaktion-konzept-schoice	posts/interaktion-konzept-schoice/interaktion-konzept-schoice.rmd	normal	-	Einzelfrage zur Definition der Interaktion über unterschiedliche Steigungen.
 interaktionseffekt1	posts/interaktionseffekt1/interaktionseffekt1.rmd	normal	-	Diagramm mit annähernd parallelen Geraden als fehlende Interaktion erkennen.
 intercept_m	posts/intercept_m/intercept_m.rmd	trivial	T2	Der Hinweis nennt die Stelle x=0; nur eine Option handelt von null Stunden.
@@ -451,7 +451,7 @@ ki_filter_reihenfolge	posts/ki_filter_reihenfolge/ki_filter_reihenfolge.rmd	norm
 klausur-raten	posts/klausur-raten/klausur-raten.qmd	normal	-	Binomialwahrscheinlichkeit mit einem Standardaufruf von dbinom berechnen.
 klausuren-bestehen	posts/klausuren-bestehen/klausuren-bestehen.qmd	normal	-	Gegenwahrscheinlichkeit oder Additionssatz bei Unabhängigkeit, zwei kurze Schritte.
 klausuren-bestehen-schoice	posts/klausuren-bestehen-schoice/klausuren-bestehen-schoice.rmd	normal	-	Gegenwahrscheinlichkeit oder Additionssatz bei Unabhängigkeit, zwei kurze Schritte.
-kleine-grosse-welt-schoice	posts/kleine-grosse-welt-schoice/kleine-grosse-welt-schoice.rmd	normal	-	Das Begriffspaar kleine und große Welt muss man gelernt haben.
+kleine-grosse-welt-schoice	posts/kleine-grosse-welt-schoice/kleine-grosse-welt-schoice.rmd	leicht	-	Das Begriffspaar kleine und große Welt muss man gelernt haben.
 knn-ames01	posts/knn-ames01/knn-ames01.qmd	schwer	S3	Vollständigen tidymodels-Workflow mit Tuning und Kreuzvalidierung selbst schreiben.
 kochrezept-forschungsfrage-phasen-schoice	posts/kochrezept-forschungsfrage-phasen-schoice/kochrezept-forschungsfrage-phasen-schoice.rmd	trivial	T2	Die Reihenfolge der Phasen steht in der Frage; nur eine Option passt dazu.
 koeffizienten-kausal-ohne-fundierung-schoice	posts/koeffizienten-kausal-ohne-fundierung-schoice/koeffizienten-kausal-ohne-fundierung-schoice.rmd	normal	-	Voraussetzungen kausaler Deutung kennen; Distraktoren zu Signifikanz und Kontrollvariablen sind plausibel.
@@ -519,7 +519,7 @@ logist-regr-grenzgewicht-num	posts/logist-regr-grenzgewicht-num/logist-regr-gren
 logist-regr-logit-vorhersage-num	posts/logist-regr-logit-vorhersage-num/logist-regr-logit-vorhersage-num.rmd	normal	-	Gewicht zentrieren und in die lineare Gleichung einsetzen, zwei Schritte.
 logist-regr-wskt-vorhersage-num	posts/logist-regr-wskt-vorhersage-num/logist-regr-wskt-vorhersage-num.rmd	schwer	S1,S2	Zentrieren, Logit berechnen und per Exponentialfunktion in Wahrscheinlichkeit umrechnen.
 logit-aus-wskt-num	posts/logit-aus-wskt-num/logit-aus-wskt-num.rmd	schwer	S2	Odds bilden und den natürlichen Logarithmus selbst anwenden; Formel ist nicht angegeben.
-logit-grenzwert-berechnen-schoice	posts/logit-grenzwert-berechnen-schoice/logit-grenzwert-berechnen-schoice.rmd	schwer	S2,W5	Grenze p = 0.5 als Logit null erkennen und die Gleichung umstellen.
+logit-grenzwert-berechnen-schoice	posts/logit-grenzwert-berechnen-schoice/logit-grenzwert-berechnen-schoice.rmd	normal	-	Einstufung durch die Lehrperson. Grenze p = 0.5 als Logit null erkennen und die Gleichung umstellen.
 logit-in-wahrscheinlichkeit-schoice	posts/logit-in-wahrscheinlichkeit-schoice/logit-in-wahrscheinlichkeit-schoice.rmd	normal	-	Die Rechenwege stehen in den Optionen; die logistische Funktion muss nur erkannt werden.
 logression1	posts/logression1/logression1.rmd	normal	-	Wissen, dass Koeffizienten der logistischen Regression auf der Logit-Skala liegen.
 logx	posts/logx/logx.rmd	schwer	S2	Man muss den Logarithmus zur Basis 2 kennen und selbst anwenden.
@@ -563,7 +563,7 @@ mittelwert-berechnen	posts/mittelwert-berechnen/mittelwert-berechnen.rmd	trivial
 modalitaetsspezifisch	posts/modalitaetsspezifisch/modalitaetsspezifisch.rmd	normal	-	Der Fachbegriff „modalitätsspezifisch“ muss bekannt sein.
 modell-definition-schoice	posts/modell-definition-schoice/modell-definition-schoice.rmd	trivial	T1,T4	Vereinfachtes Abbild ist Allgemeinwissen, die übrigen Optionen sind überzogen absolut.
 modell_gleichung	posts/modell_gleichung/modell_gleichung.rmd	trivial	T4	Nur eine Option beschreibt die Summe aus Modellwert und Fehler, der Rest ist abwegig.
-modelldef	posts/modelldef/modelldef.rmd	normal	-	Modelldefinition auf formale Fehler prüfen, die Standardform ist aus dem Kapitel bekannt.
+modelldef	posts/modelldef/modelldef.rmd	schwer	-	Einstufung durch die Lehrperson. Modelldefinition auf formale Fehler prüfen, die Standardform ist aus dem Kapitel bekannt.
 modelldef-regrformel	posts/modelldef-regrformel/index.qmd	normal	-	Nur die Zeile für den Erwartungswert ist in R-Formelschreibweise zu übersetzen.
 modelldef2	posts/modelldef2/modelldef2.rmd	normal	-	Modelldefinitionen auf formale Fehler prüfen, Standardform ist bekannt.
 modellguete-testset	posts/modellguete-testset/modellguete-testset.rmd	normal	-	Mittelwert im Train-Sample und RMSE im Test-Sample mit kurzen Standardaufrufen.
@@ -715,7 +715,7 @@ post-frage-p-vs-q-schoice	posts/post-frage-p-vs-q-schoice/post-frage-p-vs-q-scho
 post-groesse	posts/post-groesse/post-groesse.qmd	normal	-	Intervallbreite aus Mittelwert und SD einer Normalverteilung per Standardaufruf bestimmen.
 post-proportional-priori-schoice	posts/post-proportional-priori-schoice/post-proportional-priori-schoice.rmd	normal	-	Ein Gedankenschritt an der gegebenen Formel: konstante Likelihood ändert die Form nicht.
 post-stichprobe-anteil-ablesen-schoice	posts/post-stichprobe-anteil-ablesen-schoice/post-stichprobe-anteil-ablesen-schoice.rmd	normal	-	Passende Balken summieren und als Post-Wahrscheinlichkeit durch die Stichprobenzahl teilen.
-post-stichprobe-aussagen-pruefen-schoice	posts/post-stichprobe-aussagen-pruefen-schoice/post-stichprobe-aussagen-pruefen-schoice.rmd	normal	-	Gleichartiges Auszählen von Anteilen für mehrere Behauptungen, ein Konzept.
+post-stichprobe-aussagen-pruefen-schoice	posts/post-stichprobe-aussagen-pruefen-schoice/post-stichprobe-aussagen-pruefen-schoice.rmd	schwer	-	Einstufung durch die Lehrperson. Gleichartiges Auszählen von Anteilen für mehrere Behauptungen, ein Konzept.
 post-stichprobe-luecke-schoice	posts/post-stichprobe-luecke-schoice/post-stichprobe-luecke-schoice.rmd	normal	-	Zwei Argumente von `slice_sample()` füllen; Standardcode aus dem Kapitel.
 post-verteilung-vollstaendig-zusammenfassen-schoice	posts/post-verteilung-vollstaendig-zusammenfassen-schoice/post-verteilung-vollstaendig-zusammenfassen-schoice.rmd	trivial	T2	Der Informationsverlust durch Zusammenfassen steht schon im Aufgabentext.
 post-wskt-achsenabschnitt-schoice	posts/post-wskt-achsenabschnitt-schoice/post-wskt-achsenabschnitt-schoice.rmd	trivial	T6	Nur Trefferzahl 200 durch die genannte Gesamtzahl 4000 teilen.
@@ -1226,7 +1226,7 @@ zielart-beschreiben-definition-schoice	posts/zielart-beschreiben-definition-scho
 zielart-vorhersagen-punkt-bereich-schoice	posts/zielart-vorhersagen-punkt-bereich-schoice/zielart-vorhersagen-punkt-bereich-schoice.rmd	trivial	T2	Der Text sagt selbst, dass das Modell Punkte voraussagt, als Zahl oder Bereich.
 zielarten-stat-schoice	posts/zielarten-stat-schoice/zielarten-stat-schoice.rmd	trivial	T2,T3	Der Text betont das Bewirken, nur eine Option nennt die Kausalität.
 ziele-erklaeren-argument	posts/ziele-erklaeren-argument/ziele-erklaeren-argument.rmd	normal	-	Ein Gegenargument mit eigenem Beispiel zu Vorhersagen und Erklären ist zu formulieren.
-ziele-statistik	posts/ziele-statistik/ziele-statistik.rmd	normal	-	Die drei Ziele der Statistik muss man gelernt haben.
+ziele-statistik	posts/ziele-statistik/ziele-statistik.rmd	trivial	-	Einstufung durch die Lehrperson. Die drei Ziele der Statistik muss man gelernt haben.
 ziele_statistik	posts/ziele_statistik/ziele_statistik.rmd	normal	-	Die drei Ziele der Statistik muss man gelernt haben.
 zipf1	posts/zipf1/zipf1.rmd	schwer	S2,W5	Viele Aussagen zu Potenzgesetzen und Log-Log-Diagrammen sind mathematisch zu prüfen.
 zitieren-buch1	posts/zitieren-buch1/zitieren-buch1.rmd	normal	-	Zitierregeln der DGPs muss man kennen.

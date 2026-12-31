@@ -193,7 +193,7 @@ ds-quiz2	posts/ds-quiz2/ds-quiz2.rmd	mchoice	nein	nein		ds1, tidymodels, statlea
 dummykodier	posts/dummykodier/dummykodier.rmd	schoice	nein	nein		regression, schoice, quiz, paper	090-regression2.qmd		ja		
 durch3-durch5	posts/durch3-durch5/durch3-durch5.rmd	string	nein	nein		R, challenge, string, paper	020-R.qmd		ja		
 effectsize-groups	posts/effectsize-groups/effectsize-groups.rmd	string	nein	nein		null	keines		nein	Render-Test: Error in `d_to_cles()`: ! konnte Funktion "d_to_cles" nicht finden	
-effekt-definition-nicht-kausal-schoice	posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.rmd	schoice	nein	nein		statistik-grundlagen, paper	010-rahmen.qmd	0200-zielarten.qmd	ja		
+effekt-definition-nicht-kausal-schoice	posts/effekt-definition-nicht-kausal-schoice/effekt-definition-nicht-kausal-schoice.rmd	schoice	nein	nein		statistik-grundlagen, paper	010-rahmen.qmd	0200-zielarten.qmd	ja		leicht
 einhoerner-fliegen	posts/einhoerner-fliegen/index.qmd	(fehlt)	nein	nein		probability, paper	keines		ja		
 einsamkeit-modellierung	posts/einsamkeit-modellierung/index.qmd	string	nein	nein		bayes, regression, fopro, yacsda, computer, schwer	keines		ja		schwer
 elementarereignis-muenzwurf-schoice	posts/elementarereignis-muenzwurf-schoice/elementarereignis-muenzwurf-schoice.rmd	schoice	nein	nein		wahrscheinlichkeit, paper	keines	0300-Wskt.qmd	ja		
@@ -351,7 +351,7 @@ induktive-verallgemeinerung	posts/induktive-verallgemeinerung/induktive-verallge
 inferenz-fuer-alle	posts/inferenz-fuer-alle/inferenz-fuer-alle.rmd	string	nein	nein		qm2, inference, uncertainty, paper	keines	0250-inferenz.qmd	ja		
 inferenz-ungewissheit-notwendig-schoice	posts/inferenz-ungewissheit-notwendig-schoice/inferenz-ungewissheit-notwendig-schoice.rmd	schoice	nein	nein		inferenz, paper, trivial	keines	0250-inferenz.qmd	ja		trivial
 interaktion	posts/interaktion/interaktion.rmd	schoice	nein	nein		regression, schoice, quiz, paper	090-regression2.qmd		ja		
-interaktion-falsch-interpretiert-schoice	posts/interaktion-falsch-interpretiert-schoice/interaktion-falsch-interpretiert-schoice.rmd	schoice	nein	nein		bayes, paper, schwer	090-regression2.qmd	1200-abschluss.qmd	ja		schwer
+interaktion-falsch-interpretiert-schoice	posts/interaktion-falsch-interpretiert-schoice/interaktion-falsch-interpretiert-schoice.rmd	schoice	nein	nein		bayes, paper	090-regression2.qmd	1200-abschluss.qmd	ja		
 interaktion-konzept-schoice	posts/interaktion-konzept-schoice/interaktion-konzept-schoice.rmd	schoice	nein	nein		bayes, paper	090-regression2.qmd	1000-metrische-AV.qmd	ja		
 interaktionseffekt1	posts/interaktionseffekt1/interaktionseffekt1.rmd	schoice	ja	nein		interaction, regression, paper	090-regression2.qmd	1000-metrische-AV.qmd	ja		
 intercept_m	posts/intercept_m/intercept_m.rmd	schoice	nein	nein		regression, schoice, quiz, paper, trivial	080-regression1.qmd		ja		trivial
@@ -421,7 +421,7 @@ ki-interpretation-bayes-freq-schoice	posts/ki-interpretation-bayes-freq-schoice/
 klausur-raten	posts/klausur-raten/klausur-raten.qmd	num	ja	nein		probability, dyn, bayes, num, qm2-pruefung2023, qm2	keines		ja		
 klausuren-bestehen	posts/klausuren-bestehen/klausuren-bestehen.qmd	num	nein	nein		R, probability, num, paper	keines	0350-wskt2.qmd	ja		
 klausuren-bestehen-schoice	posts/klausuren-bestehen-schoice/klausuren-bestehen-schoice.rmd	schoice	nein	nein		paper, todo	keines		ja		
-kleine-grosse-welt-schoice	posts/kleine-grosse-welt-schoice/kleine-grosse-welt-schoice.rmd	schoice	nein	nein		bayes, paper	keines	0500-Globusversuch.qmd	ja		
+kleine-grosse-welt-schoice	posts/kleine-grosse-welt-schoice/kleine-grosse-welt-schoice.rmd	schoice	nein	nein		bayes, paper	keines	0500-Globusversuch.qmd	ja		leicht
 knn-ames01	posts/knn-ames01/knn-ames01.qmd	num	nein	ja	R/exams, R-Code-Fehler: `data` must be a data frame, not an <initial_split> object	statlearning, tidymodels, num, schwer	keines		nein	buggy (R/exams-Check)	schwer
 kochrezept-forschungsfrage-phasen-schoice	posts/kochrezept-forschungsfrage-phasen-schoice/kochrezept-forschungsfrage-phasen-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	keines	1200-abschluss.qmd	ja		trivial
 koeffizienten-kausal-ohne-fundierung-schoice	posts/koeffizienten-kausal-ohne-fundierung-schoice/koeffizienten-kausal-ohne-fundierung-schoice.rmd	schoice	nein	nein		bayes, paper	keines	1200-abschluss.qmd	ja		
@@ -522,7 +522,7 @@ mittelwert-berechnen	posts/mittelwert-berechnen/mittelwert-berechnen.rmd	num	ja	
 modalitaetsspezifisch	posts/modalitaetsspezifisch/modalitaetsspezifisch.rmd	schoice	nein	nein		paper, todo	keines		ja		
 modell-definition-schoice	posts/modell-definition-schoice/modell-definition-schoice.rmd	schoice	nein	nein		statistik-grundlagen, paper, trivial	010-rahmen.qmd	0200-zielarten.qmd	ja		trivial
 modell_gleichung	posts/modell_gleichung/modell_gleichung.rmd	schoice	nein	nein		eda, schoice, quiz, paper, trivial	050-zusammenfassen.qmd		ja		trivial
-modelldef	posts/modelldef/modelldef.rmd	schoice	ja	nein		paper, todo	keines		ja		
+modelldef	posts/modelldef/modelldef.rmd	schoice	ja	nein		paper, todo, schwer	keines		ja		schwer
 modelldef-regrformel	posts/modelldef-regrformel/index.qmd	string	nein	nein		bayes, paper, regression	090-regression2.qmd	1000-metrische-AV.qmd	ja		
 modelldef2	posts/modelldef2/modelldef2.rmd	schoice	ja	nein		paper, todo	keines		ja		
 modellguete-testset	posts/modellguete-testset/modellguete-testset.rmd	string	nein	nein		regression, performance, rmse, string, computer	090-regression2.qmd		ja		
@@ -666,7 +666,7 @@ post-frage-p-vs-q-schoice	posts/post-frage-p-vs-q-schoice/post-frage-p-vs-q-scho
 post-groesse	posts/post-groesse/post-groesse.qmd	string	nein	ja	unfertig: Stichprobengröße fehlt, Modell in der Lösung leer	bayes, qm2, post	keines		nein	unfertig (siehe gemeldete_fehler.md)	
 post-proportional-priori-schoice	posts/post-proportional-priori-schoice/post-proportional-priori-schoice.rmd	schoice	nein	nein		bayes, paper	keines		ja		
 post-stichprobe-anteil-ablesen-schoice	posts/post-stichprobe-anteil-ablesen-schoice/post-stichprobe-anteil-ablesen-schoice.rmd	schoice	ja	nein		bayes, probability, paper	keines		ja		
-post-stichprobe-aussagen-pruefen-schoice	posts/post-stichprobe-aussagen-pruefen-schoice/post-stichprobe-aussagen-pruefen-schoice.rmd	schoice	ja	nein		bayes, probability, paper	keines		ja		
+post-stichprobe-aussagen-pruefen-schoice	posts/post-stichprobe-aussagen-pruefen-schoice/post-stichprobe-aussagen-pruefen-schoice.rmd	schoice	ja	nein		bayes, probability, paper, schwer	keines		ja		schwer
 post-stichprobe-luecke-schoice	posts/post-stichprobe-luecke-schoice/post-stichprobe-luecke-schoice.rmd	schoice	nein	nein		bayes, R, paper	keines		ja		
 post-verteilung-vollstaendig-zusammenfassen-schoice	posts/post-verteilung-vollstaendig-zusammenfassen-schoice/post-verteilung-vollstaendig-zusammenfassen-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	keines	1200-abschluss.qmd	ja		trivial
 post-wskt-achsenabschnitt-schoice	posts/post-wskt-achsenabschnitt-schoice/post-wskt-achsenabschnitt-schoice.rmd	schoice	nein	nein		bayes, paper, trivial	keines	0900-lineare-modelle.qmd	ja		trivial
@@ -1157,7 +1157,7 @@ ziel-bayes	posts/ziel-bayes/index.qmd	schoice	nein	nein		bayes, paper	keines		ja
 zielart-beschreiben-definition-schoice	posts/zielart-beschreiben-definition-schoice/zielart-beschreiben-definition-schoice.rmd	schoice	nein	nein		statistik-grundlagen, paper, trivial	010-rahmen.qmd	0200-zielarten.qmd	ja		trivial
 zielart-vorhersagen-punkt-bereich-schoice	posts/zielart-vorhersagen-punkt-bereich-schoice/zielart-vorhersagen-punkt-bereich-schoice.rmd	schoice	nein	nein		statistik-grundlagen, paper, trivial	010-rahmen.qmd	0200-zielarten.qmd	ja		trivial
 zielarten-stat-schoice	posts/zielarten-stat-schoice/zielarten-stat-schoice.rmd	schoice	nein	nein		inferenz, paper, trivial	010-rahmen.qmd	0200-zielarten.qmd	ja		trivial
-ziele-statistik	posts/ziele-statistik/ziele-statistik.rmd	schoice	nein	nein		basics, 2023, schoice, paper, quiz	010-rahmen.qmd	0200-zielarten.qmd	ja		
+ziele-statistik	posts/ziele-statistik/ziele-statistik.rmd	schoice	nein	nein		basics, 2023, schoice, paper, quiz, trivial	010-rahmen.qmd	0200-zielarten.qmd	ja		trivial
 ziele_statistik	posts/ziele_statistik/ziele_statistik.rmd	schoice	nein	nein		rahmen, schoice, quiz, paper	010-rahmen.qmd		ja		
 zipf1	posts/zipf1/zipf1.rmd	schoice	nein	nein		paper, todo, schwer	keines		ja		schwer
 zitieren-buch1	posts/zitieren-buch1/zitieren-buch1.rmd	string	nein	nein		null	keines		ja		
@@ -1219,7 +1219,7 @@ breite-priori-logit-skala-schoice	posts/breite-priori-logit-skala-schoice/breite
 allgemeines-vs-verallgemeinertes-lm-schoice	posts/allgemeines-vs-verallgemeinertes-lm-schoice/allgemeines-vs-verallgemeinertes-lm-schoice.rmd	schoice	nein	nein		regression, paper	keines	1070-logistische-regression.qmd	ja		
 glm-linkfunktion-aufgabe-schoice	posts/glm-linkfunktion-aufgabe-schoice/glm-linkfunktion-aufgabe-schoice.rmd	schoice	nein	nein		regression, paper	keines	1070-logistische-regression.qmd	ja		
 logist-regr-anzahl-parameter-schoice	posts/logist-regr-anzahl-parameter-schoice/logist-regr-anzahl-parameter-schoice.rmd	schoice	nein	nein		regression, paper	keines	1070-logistische-regression.qmd	ja		
-logit-grenzwert-berechnen-schoice	posts/logit-grenzwert-berechnen-schoice/logit-grenzwert-berechnen-schoice.rmd	schoice	nein	nein		regression, paper, schwer	keines	1070-logistische-regression.qmd	ja		schwer
+logit-grenzwert-berechnen-schoice	posts/logit-grenzwert-berechnen-schoice/logit-grenzwert-berechnen-schoice.rmd	schoice	nein	nein		regression, paper	keines	1070-logistische-regression.qmd	ja		
 logit-in-wahrscheinlichkeit-schoice	posts/logit-in-wahrscheinlichkeit-schoice/logit-in-wahrscheinlichkeit-schoice.rmd	schoice	nein	nein		regression	keines	1070-logistische-regression.qmd	ja		
 odds-logit-umrechnen-schoice	posts/odds-logit-umrechnen-schoice/odds-logit-umrechnen-schoice.rmd	schoice	nein	nein		regression, schwer	keines	1070-logistische-regression.qmd	ja		schwer
 odds-ratio-interpretation-schoice	posts/odds-ratio-interpretation-schoice/odds-ratio-interpretation-schoice.rmd	schoice	nein	nein		regression, paper, schwer	keines	1070-logistische-regression.qmd	ja		schwer
