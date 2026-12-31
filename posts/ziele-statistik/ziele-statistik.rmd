@@ -5,6 +5,7 @@ categories:
 - schoice
 - paper
 - quiz
+- trivial
 date: '2023-02-02'
 slug: Ziele-Statistik
 title: Ziele-Statistik
@@ -87,4 +88,5 @@ Categories:
 - basics
 - '2023'
 - schoice
+- trivial
 

@@ -6,6 +6,7 @@ categories:
 - probability
 - paper
 - dyn
+- schwer
 ---
 
 ```{r, include=FALSE}
