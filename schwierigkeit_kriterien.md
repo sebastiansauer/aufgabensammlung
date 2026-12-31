@@ -1,13 +1,15 @@
 # Schwierigkeit der Aufgaben: Kriterien
 
-Drei Stufen: `trivial`, normal (ohne Kennzeichnung) und `schwer`.
+Vier Stufen: `trivial`, `leicht`, normal (ohne Kennzeichnung) und `schwer`.
+Punkte für den Mittelwert einer Klausur: `trivial` 0, `leicht` 0, normal 1, `schwer` 2.
 Gekennzeichnet wird im YAML-Header (Kategorie `trivial` bzw. `schwer`) und in der Spalte `schwierigkeit` von `aufgaben_tabelle.tsv`.
+`leicht` steht nur in den Tabellen (`aufgaben_tabelle.tsv`, `schwierigkeit_einstufung.tsv`), nicht im YAML-Header.
 Die Einstufung jeder Aufgabe mit kurzer Begründung steht in `schwierigkeit_einstufung.tsv`.
 
 ## Maßstab
 
 - **trivial**: Jemand mit Abitur, aber ohne Statistik- oder R-Kurs, löst die Aufgabe *sicher* (nicht nur mit gutem Raten).
-- **normal** und **schwer**: gemessen an Studierenden, die das passende Kapitel gelesen haben.
+- **leicht**, **normal** und **schwer**: gemessen an Studierenden, die das passende Kapitel gelesen haben.
 
 ## Trivial (ein Kriterium genügt)
 
@@ -20,7 +22,12 @@ Die Einstufung jeder Aufgabe mit kurzer Begründung steht in `schwierigkeit_eins
 | T5 | Die richtige Option fällt klar durch Länge oder Formulierung auf (deutlich die längste *und* als einzige abwägend, die übrigen absolut). |
 | T6 | Man muss nur eine Zahl ablesen oder in eine angegebene Formel einsetzen. |
 
-Nicht trivial ist reines Fakten- oder Begriffswissen, das man gelernt haben muss: Das ist leicht, aber normal.
+Nicht trivial ist reines Fakten- oder Begriffswissen, das man gelernt haben muss: Das ist `leicht` oder normal.
+
+## Leicht
+
+Nicht trivial, weil man etwas gelernt haben muss, aber mit dem gelesenen Kapitel ohne Weiteres lösbar.
+`leicht` vergibt die Lehrperson nach eigener Einschätzung. Die Stufe gibt es seit dem 31.12.2026; ältere Aufgaben sind daraufhin nicht durchgesehen.
 
 ## Schwer (ein starkes oder zwei schwächere Kriterien)
 
