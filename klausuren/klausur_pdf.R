@@ -32,6 +32,8 @@
 #                     Pflicht bei Freitextaufgaben (extype string, num): Auf deren
 #                     Bogen steht nur die Klausur-ID, keine Matrikelnummer. Bei
 #                     kopierten Varianten wäre er niemandem zuzuordnen.
+#                     Auch sonst nützlich, um Bögen später eindeutig zuzuordnen.
+#                     Die Variante steht immer auf dem Deckblatt über der Klausur-ID.
 #
 # Ergebnis in pdf/<liste>/ neben der Liste, also klausuren/pdf/<liste>/ (in
 # .gitignore) oder im privaten Ordner:
@@ -205,7 +207,11 @@ klausur <- exams::exams2nops(
   blank = leerseiten,
   seed = seeds[variante_von, , drop = FALSE],
   usepackage = c("hyperref", "klausur-unicode"),
-  header = klausur_latex_kopf,  # Anführungszeichen, Bildbreite
+  # Anführungszeichen, Bildbreite; auf dem Deckblatt steht über der Klausur-ID die
+  # Variante (Kursfeld von exams2nops, hier je Exemplar überschrieben)
+  header = c(as.list(klausur_latex_kopf), list(nopscourse = function(i) {
+    sprintf("(%sVariante %d)", if (nzchar(kurs)) paste0(kurs, ", ") else "", variante_von[i])
+  })),
   encoding = "UTF-8"
 )
 
