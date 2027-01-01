@@ -37,11 +37,11 @@ knitr::opts_chunk$set(fig.pos = 'H',
 Question
 ========
 
-[Eine Studie](https://de.in-mind.org/article/warum-lernen-manchmal-mehr-manchmal-weniger-anstrengend-ist) untersucht, warum Lernen (in Schule oder Studium) im Gehirn Energie verbraucht. Die Annahme dieser Frage basiert darauf, dass Lernen tatsächlich Energie (im Gehirn) verbraucht.
+Eine Studie untersucht, warum Lernen (in Schule oder Studium) im Gehirn Energie verbraucht. Die Annahme dieser Frage basiert darauf, dass Lernen tatsächlich Energie (im Gehirn) verbraucht.
 
 Um letztere Frage zu untersuchen, könnte man ein Experiment entwerfen, in der eine Gruppe lernt und die andere Gruppe fern schaut. Dann misst man den Energieverbrauch im Gehirn mit bestimmten bildgebenden Verfahren.
 
-Was ist in diesem Experiment die UV (independent variable; unabhängige Variable) und was ist die AV (dependent variable, abhängige Variable?
+Was ist in diesem Experiment die UV (independent variable; unabhängige Variable) und was ist die AV (dependent variable; abhängige Variable)?
 
 
 
