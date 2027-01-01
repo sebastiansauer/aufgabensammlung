@@ -28,6 +28,8 @@
 #                     Standard: 8 (R/exams hätte 7).
 #   --leerseiten=<zahl>   leere Seiten für Notizen am Ende, Standard: halb so
 #                     viele wie Aufgaben (wie in R/exams).
+#   --zusammenhalten  keine Aufgabe über zwei Seiten trennen; braucht meist
+#                     mehr Seiten. Ohne die Option bleibt der Umbruch wie bisher.
 #   --je-variante=<zahl>  Exemplare je Variante, jedes mit eigener Klausur-ID.
 #                     Pflicht bei Freitextaufgaben (extype string, num): Auf deren
 #                     Bogen steht nur die Klausur-ID, keine Matrikelnummer. Bei
@@ -73,11 +75,12 @@ seed <- opt_zahl("seed", 1L)
 reglength <- opt_zahl("reglength", 8L)
 je_variante <- opt_zahl("je-variante", NULL)
 leerseiten <- opt_zahl("leerseiten", NULL)  # NULL: Standard von exams2nops()
+zusammenhalten <- "--zusammenhalten" %in% args
 datum <- opt_text("datum", format(Sys.Date()))
 args_pos <- args[!grepl("^--", args)]
 aufruf <- paste("Aufruf: Rscript klausuren/klausur_pdf.R <klausurliste.txt>",
                 "[--n=2] [--seed=1] [--titel=...] [--kurs=...] [--institution=...]",
-                "[--datum=JJJJ-MM-TT] [--reglength=8] [--leerseiten=<zahl>] [--je-variante=<zahl>]")
+                "[--datum=JJJJ-MM-TT] [--reglength=8] [--leerseiten=<zahl>] [--zusammenhalten] [--je-variante=<zahl>]")
 if (length(args_pos) != 1 || is.na(n_var) || n_var < 1 || is.na(seed) ||
     is.na(reglength) || isTRUE(is.na(leerseiten)) || isTRUE(leerseiten < 0) ||
     isTRUE(is.na(je_variante)) || isTRUE(je_variante < 1) || is.na(as.Date(datum, optional = TRUE))) {
@@ -209,7 +212,7 @@ klausur <- exams::exams2nops(
   usepackage = c("hyperref", "klausur-unicode"),
   # Anführungszeichen, Bildbreite; auf dem Deckblatt steht über der Klausur-ID die
   # Variante (Kursfeld von exams2nops, hier je Exemplar überschrieben)
-  header = c(as.list(klausur_latex_kopf), list(nopscourse = function(i) {
+  header = c(as.list(c(klausur_latex_kopf, if (zusammenhalten) klausur_latex_zusammenhalten)), list(nopscourse = function(i) {
     sprintf("(%sVariante %d)", if (nzchar(kurs)) paste0(kurs, ", ") else "", variante_von[i])
   })),
   encoding = "UTF-8"
@@ -373,6 +376,7 @@ protokoll <- c(
          optional("kurs", kurs_roh), optional("institution", institution_roh),
          sprintf(" --reglength=%d", reglength),
          if (!is.null(leerseiten)) sprintf(" --leerseiten=%d", leerseiten) else "",
+         if (zusammenhalten) " --zusammenhalten" else "",
          if (!is.null(je_variante)) sprintf(" --je-variante=%d", je_variante) else ""),
   "",
   "Aufgaben (Prüfsumme md5 der Datei zum Zeitpunkt des Renderns):",

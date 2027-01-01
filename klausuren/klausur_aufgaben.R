@@ -237,6 +237,25 @@ klausur_latex_kopf <- c(
   "\\setkeys{Gin}{width=\\klausurbreite}"
 )
 
+# Zusätzlicher Kopf für klausur_pdf.R --zusammenhalten: Jede Aufgabe steht in einer
+# minipage und wird nie über zwei Seiten getrennt. longtable (Tabellen aus pandoc)
+# geht dort nicht und wird zu einer zentrierten tabular. pandoc schreibt die
+# Fußlinie vor die Datenzeilen; sie wird dort unterdrückt und am Ende gesetzt.
+# Eine Aufgabe, die höher als eine Seite ist, läuft unten hinaus (LaTeX-Meldung
+# "Overfull \\vbox"): PDFs ansehen.
+klausur_latex_zusammenhalten <- c(
+  "\\let\\klausurfusslinie\\bottomrule",
+  paste0(
+    "\\renewenvironment{longtable}[2][]{\\par\\smallskip\\begingroup\\centering",
+    "\\def\\bottomrule{}\\def\\endhead{}\\def\\endfirsthead{}\\def\\endfoot{}\\def\\endlastfoot{}",
+    "\\begin{tabular}{#2}}{\\klausurfusslinie\\end{tabular}\\par\\endgroup\\smallskip}"),
+  paste0(
+    "\\renewenvironment{question}{\\item\\begin{minipage}[t]{\\linewidth}",
+    # minipage setzt die Listentiefe zurück; ohne sie wären die Optionen zu weit gesetzt
+    "\\csname @listdepth\\endcsname=1\\relax",
+    "\\setlength{\\parskip}{0.7ex plus0.1ex minus0.1ex}}{\\end{minipage}\\par\\medskip}")
+)
+
 # Aufgaben mit mehreren festen Zahlensätzen --------------------------------
 #
 # Eine Aufgabe kann mehrere geprüfte Zahlensätze enthalten. Sie zieht ihren
