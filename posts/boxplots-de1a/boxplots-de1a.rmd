@@ -18,6 +18,10 @@ library(exams)
 
 ## convenience functions
 SK <- function(x) diff(diff(fivenum(x)[2:4]))/diff(fivenum(x)[c(2, 4)])
+## ratio of the box heights (hinges, as drawn by boxplot())
+box_ratio <- function(a, b) diff(fivenum(a)[c(2, 4)])/diff(fivenum(b)[c(2, 4)])
+## TRUE if one cannot read off the plot whether the box of A is more than twice as high
+box_unclear <- function(a, b) box_ratio(a, b) > 1.6 & box_ratio(a, b) < 2.4
 trob <- function(a, b)
   (median(a) - median(b))/sqrt(var(a)/length(a) + var(b)/length(b))
 
@@ -72,9 +76,11 @@ while (n_correct != 1){
     outlier <- list(NULL, NULL)
   } else {
     if (any(skewed)) {
-      outlier <- if (skewed[1]) -sign(scale[1]) * runif(sample(1:2, 1), min = 3, max = 4) else NULL
+      # raw skewed samples are right-skewed, so raw outliers are positive (long tail);
+      # dgp() multiplies by scale, a negative scale flips tail and outliers together
+      outlier <- if (skewed[1]) runif(sample(1:2, 1), min = 3, max = 4) else NULL
       outlier <- c(list(outlier), if (skewed[2])
-        list(-sign(scale[1]) * runif(sample((0:1 + !skewed[1]), 1), min = 3, max = 4)) else list(NULL))
+        list(runif(sample((0:1 + !skewed[1]), 1), min = 3, max = 4)) else list(NULL))
     } else {
       outlier <- runif(sample(1:3, 1), min = 3, max = 4)
       outlier <- outlier * sample(c(-1, 1), length(outlier), replace = TRUE)
@@ -91,7 +97,7 @@ while (n_correct != 1){
            n = sample(8:12, 1))
   B <- dgp(location = location[2], scale = scale[2], skewed = skewed[2], outlier = outlier[[2]],
            n = sample(8:12, 1))
-  while((length(unique(location)) < 2 & abs(trob(A, B)) > 0.4) | (abs(SK(A)) > 0.15 & abs(SK(A)) < 0.7) | (abs(SK(B)) > 0.15 & abs(SK(B)) < 0.7)) {
+  while((length(unique(location)) < 2 & abs(trob(A, B)) > 0.4) | (abs(SK(A)) > 0.15 & abs(SK(A)) < 0.7) | (abs(SK(B)) > 0.15 & abs(SK(B)) < 0.7) | box_unclear(A, B)) {
     A <- dgp(location = location[1], scale = scale[1], skewed = skewed[1], outlier = outlier[[1]],
              n = sample(8:12, 1))
     B <- dgp(location = location[2], scale = scale[2], skewed = skewed[2], outlier = outlier[[2]],
@@ -120,18 +126,18 @@ while (n_correct != 1){
   
   
   
-  questions[3] <- "Die Streuung in Stichprobe A ist deutlich größer als in Stichprobe B."
-  solutions[3] <- IQR(A)/IQR(B) > 1.5
+  questions[3] <- "Der Interquartilsabstand in Stichprobe A ist mehr als doppelt so groß wie in Stichprobe B."
+  solutions[3] <- box_ratio(A, B) > 2
   explanations[3] <- paste("Der Interquartilsabstand in Stichprobe A ist",
-                           ifelse(solutions[3], "", "_nicht_"), "deutlich größer als in B.")
+                           if (!solutions[3]) "_nicht_", "mehr als doppelt so groß wie in B.")
   
-  questions[4] <- "Die Schiefe der beiden Stichproben ist ähnlich."
+  questions[4] <- "Beide Verteilungen haben die gleiche Schieferichtung (beide rechtsschief, beide linksschief oder beide etwa symmetrisch)."
   solutions[4] <- SK_A == SK_B
-  explanations[4] <- if (solutions[4]) paste("Die Schiefe der beiden Verteilungen ist ähnlich, beide sind",
+  explanations[4] <- if (solutions[4]) paste("Die Schieferichtung ist gleich, beide Verteilungen sind",
                                              ifelse(abs(SK(A)) < 0.2, "etwa symmetrisch.", ifelse(SK(A) >= 0.2, "rechtsschief.", "linksschief."))) else
-                                               paste("Die Schiefe der beiden Verteilungen ist unterschiedlich. Stichprobe A ist",
-                                                     ifelse(abs(SK(A)) < 0.2, "etwa symmtrisch.", ifelse(SK(A) >= 0.2, "rechtsschief.", "linksschief.")),
-                                                     "Stichprobe B ist", ifelse(abs(SK(B)) < 0.2, "etwa symmetrisch.", ifelse(SK(B) >= 0.2, "rechtsschief.", "linksschief.")))
+                                               paste("Die Schieferichtung ist unterschiedlich. Verteilung A ist",
+                                                     ifelse(abs(SK(A)) < 0.2, "etwa symmetrisch.", ifelse(SK(A) >= 0.2, "rechtsschief.", "linksschief.")),
+                                                     "Verteilung B ist", ifelse(abs(SK(B)) < 0.2, "etwa symmetrisch.", ifelse(SK(B) >= 0.2, "rechtsschief.", "linksschief.")))
   
   i <- sample(1:2, 1)
   j <- sample(1:3, 1)
@@ -160,6 +166,7 @@ Welche der folgenden Aussagen ist korrekt?
 
 *Hinweis*: 
 Die Aussagen sind entweder eindeutig richtig oder eindeutig falsch.
+Beurteilen Sie die Schiefe anhand der Lage des Medians in der Box; Ausreißer bleiben dabei unberücksichtigt.
 
 
 ```{r boxplot, echo = FALSE, results = "hide", fig.height = 4, fig.width = 5, fig.path = "", fig.cap = ""}
