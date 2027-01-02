@@ -109,34 +109,40 @@ d <-
 
 
 
-```{r generate-histograms, echo = FALSE, message = FALSE, comment="", fig.width = 6, fig.asp = 0.7}
-
-# all histograms in one figure, so that the PDF output stays within the page width
-d_hist <-
-  d %>%
-  select(plot_id, data) %>%
-  unnest(data) %>%
-  mutate(plot_id = glue("Diagramm {plot_id}"))
-
-ggplot(d_hist) +
-  aes(x = value) +
-  geom_histogram(bins = 30) +
-  facet_wrap(~ plot_id, scales = "free", ncol = 3)
-
+```{r generate-histograms, echo = FALSE, message = FALSE, fig.width = 2.8, fig.asp = 0.5, fig.show = "hide"}
+for (x in d$data) {
+  print(
+    ggplot(x) +
+      aes(x = value) +
+      geom_histogram(bins = 30) +
+      labs(x = NULL, y = NULL) +
+      theme(text = element_text(size = 8))
+  )
+}
 ```
 
 
-
 ```{r questionlist, echo = FALSE, results = "asis"}
-exams::answerlist(d$plot_id, markup = "markdown")
+# Jedes Diagramm steht direkt in seiner Antwortoption, damit die Zuordnung auch
+# beim Mischen der Optionen stimmt. Im PDF steht der Buchstabe der Option oben
+# neben dem Diagramm, nicht unten.
+bild_option <- function(datei) {
+  if ("pdf" %in% knitr::opts_chunk$get("dev")) {
+    paste0("\\raisebox{\\dimexpr-\\height+1.5ex\\relax}{\\includegraphics[width=6.5cm]{", datei, "}}")
+  } else {
+    paste0("![](", datei, ")")
+  }
+}
+
+dateien <- knitr::fig_chunk("generate-histograms", knitr::opts_chunk$get("dev")[1], number = seq_len(nrow(d)))
+exams::answerlist(bild_option(dateien), markup = "markdown")
 ```
 
 
 Solution
 ========
 
-Das Histogramm ``r d$plot_id[d$is_correct == TRUE]`` zeigt die Eigenschaft ``r sol`
-` am deutlichsten.
+Gesucht ist das Histogramm mit der Eigenschaft „`r sol`“. Bei einer linksschiefen Verteilung läuft der lange Ausläufer nach links (Schiefe kleiner als 0), bei einer rechtsschiefen nach rechts (Schiefe größer als 0); bei einer symmetrischen Verteilung liegt die Schiefe nahe 0.
 
 
 Aufgabenname: `schiefe-erkennen`
@@ -144,7 +150,8 @@ Aufgabenname: `schiefe-erkennen`
 
 
 ```{r solutionlist, echo = FALSE, results = "asis"}
-exams::answerlist(ifelse(d$is_correct, "Wahr", "Falsch"), markup = "markdown")
+exams::answerlist(ifelse(d$is_correct, "Wahr", "Falsch"),
+                  paste0("Schiefe: ", sprintf("%.2f", d$skew)), markup = "markdown")
 ```
 
 

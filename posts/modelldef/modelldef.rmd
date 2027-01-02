@@ -51,7 +51,7 @@ m1 <- stan_glm(y ~ x1, data = d)
 
 
 
-Welches der folgenden *Modelldefinitionen* passt am besten zum obigen R-Befehl (zur Berechnung des Modells `m1`)?
+Welche der folgenden *Modelldefinitionen* passt am besten zum obigen R-Befehl (zur Berechnung des Modells `m1`)?
 
 
 
@@ -76,31 +76,16 @@ def_correct <- c(
 
 
 ```{r}
-print_model_def <- function(mod_def) {
-  # mod_def is expected to be a 8 element string where to adjacent elements are LHS and RHS of one equation
-  
-  eq1 <- paste0(mod_def[1], mod_def[2])
-  eq2 <- paste0(mod_def[3], mod_def[4])
-  eq3 <- paste0(mod_def[5], mod_def[6])
-  eq4 <- paste0(mod_def[7], mod_def[8])
-  
-  output_string1 <- 
-    glue::glue("${eq1}$  ")
-   output_string2 <- 
-    glue::glue("${eq2}$  ")
-    output_string3 <- 
-    glue::glue("${eq3}$  ")
-       output_string4 <- 
-    glue::glue("${eq4}$  ")
-  
-  cat(output_string1)
-  cat("  \n")
-  cat(output_string2)
-  cat("  \n")
-  cat(output_string3)
-  cat("  \n")
-  cat(output_string4)
-  cat("  \n")
+# Modelldefinition als einzeiliges LaTeX-Array: Sie steht direkt in der
+# Antwortoption (R/exams liest jede Option als eine Zeile) und bleibt so auch
+# beim Mischen der Optionen richtig zugeordnet.
+# mod_def: 8 Elemente, je zwei aufeinanderfolgende sind linke und rechte Seite
+als_option <- function(mod_def) {
+  zeilen <- paste0(mod_def[c(1, 3, 5, 7)], mod_def[c(2, 4, 6, 8)])
+  # Ausrichtung oben und Abstand nur im PDF, die HTML-Umwandlung kennt sie nicht
+  pdf <- "pdf" %in% knitr::opts_chunk$get("dev")
+  paste0("$\\begin{array}", if (pdf) "[t]", "{l} ", paste(zeilen, collapse = " \\\\ "),
+         if (pdf) " \\\\[1.5ex]", " \\end{array}$")
 }
 ```
 
@@ -185,49 +170,12 @@ sol_df <-
       "Die Tilde-Zeichen sind fälschlich durch Gleichheitszeichen ersetzt"
     )
   ) %>% 
-  slice_sample(n = nrow(.)) %>% 
-  mutate(id2 = LETTERS[1:5])
+  slice_sample(n = nrow(.))
 ```
-
-
-*Modelldefinition A:*
-
-```{r results = 'asis'}
-print_model_def(sol_df$mod_def[[1]])
-```
-
-
-*Modelldefinition B:*
-
-```{r results = 'asis'}
-print_model_def(sol_df$mod_def[[2]])
-```
-
-
-*Modelldefinition C:*
-
-```{r results = 'asis'}
-print_model_def(sol_df$mod_def[[3]])
-```
-
-
-*Modelldefinition D:*
-
-```{r results = 'asis'}
-print_model_def(sol_df$mod_def[[4]])
-```
-
-
-*Modelldefinition E:*
-
-```{r results = 'asis'}
-print_model_def(sol_df$mod_def[[5]])
-```
-
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-answerlist(sol_df$id2, markup = "markdown")
+answerlist(map_chr(sol_df$mod_def, als_option), markup = "markdown")
 ```
 
 
