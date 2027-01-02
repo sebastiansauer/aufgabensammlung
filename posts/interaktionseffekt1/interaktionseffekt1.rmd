@@ -215,7 +215,7 @@ bild_option <- function(datei) {
   if ("pdf" %in% knitr::opts_chunk$get("dev")) {
     paste0("\\raisebox{\\dimexpr-\\height+1.5ex\\relax}{\\includegraphics[width=7cm]{", datei, "}}")
   } else {
-    paste0("![](", datei, ")")
+    paste0("![](", datei, "){width=3.5in}")
   }
 }
 
