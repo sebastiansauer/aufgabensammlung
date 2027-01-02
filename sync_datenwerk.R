@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# Synchronisiert die Aufgaben aus diesem Repo (Master) in den Blog ../datenwerk/posts.
+# Synchronisiert die Aufgaben aus diesem Repo (Master) in den Blog ../07_datenwerk/posts.
 #
 # Regel: Ein Ordner posts/<slug> kommt in den Blog, es sei denn, die Tabelle
 # aufgaben_tabelle.tsv markiert ihn in der Spalte `blog` mit "nein".
@@ -8,7 +8,7 @@
 # sind, werden dort entfernt. Build-Artefakte (_cache, _files, ...) bleiben
 # unangetastet bzw. werden nicht ueberschrieben.
 #
-# Nach --apply ruft das Skript ../datenwerk/scripts/make-quiz-posts.R auf,
+# Nach --apply ruft das Skript ../07_datenwerk/scripts/make-quiz-posts.R auf,
 # damit die exams2forms-Quiz-Posts (Wrapper + _<name>) wieder entstehen.
 #
 # Aufruf:  Rscript sync_datenwerk.R            # Trockenlauf (zeigt nur an)
@@ -17,7 +17,11 @@
 args  <- commandArgs(trailingOnly = TRUE)
 apply <- "--apply" %in% args
 quelle <- normalizePath("posts")
-ziel   <- normalizePath("../datenwerk/posts", mustWork = TRUE)
+# Der Blog-Ordner heisst 07_datenwerk, auf anderen Rechnern evtl. datenwerk
+blog_ordner <- c("../07_datenwerk", "../datenwerk")
+blog_ordner <- blog_ordner[dir.exists(file.path(blog_ordner, "posts"))]
+if (!length(blog_ordner)) stop("Blog-Repo nicht gefunden (../07_datenwerk/posts oder ../datenwerk/posts).")
+ziel   <- normalizePath(file.path(blog_ordner[1], "posts"), mustWork = TRUE)
 
 tab <- read.delim("aufgaben_tabelle.tsv", quote = "", stringsAsFactors = FALSE)
 tab$slug <- sub("^posts(_buggy)?/([^/]+)/.*$", "\\2", tab$pfad)
