@@ -58,7 +58,7 @@ sol <- sample(sol_set, 1)
 ```
 
 
-Wählen Sie das Diagramm, in dem der vertikale gestrichelte Linie am genauesten die Position des Medians ($Md$) widerspiegelt.
+Wählen Sie das Diagramm, in dem die vertikale gestrichelte Linie am genauesten die Position des Medians ($Md$) widerspiegelt.
 
 
 
@@ -124,36 +124,30 @@ d_selected_distribution <-
 d_selected_long <- 
   d_selected_distribution %>% 
   select(-c(id, skew, `75%`, `25%`)) %>% 
-  pivot_longer(-c(data, iqr)) %>% 
-    mutate(plot_id = LETTERS[1:nrow(.)]) 
+  pivot_longer(-c(data, iqr))
 
 ```
 
 
 
 
-```{r generate-histograms, echo = FALSE, message = FALSE, comment="", warning=FALSE, fig.width = 6, fig.asp = 0.7}
+```{r streuung-histogramm-optionen, echo = FALSE, message = FALSE, warning = FALSE, results = "hide", fig.show = "hide", dpi = 200}
 
-# all diagrams in one figure, so that the PDF output stays within the page width
-d_marks <- 
-  d_selected_long %>% 
-  select(plot_id, value, iqr) %>% 
-  mutate(plot_id = paste("Diagramm", plot_id))
+d_werte <- tibble(value = d_selected_long$data[[1]][[1]])
+iqr <- d_selected_long$iqr[1]
 
-d_dens <- 
-  d_selected_long %>% 
-  select(plot_id, data) %>% 
-  unnest(data) %>% 
-  mutate(plot_id = paste("Diagramm", plot_id))
-
-ggplot(d_dens) +
-  aes(x = value) +
-  geom_rect(data = d_marks, 
-            aes(xmin = value - iqr/2, xmax = value + iqr/2, ymin = 0, ymax = Inf),
-            inherit.aes = FALSE, fill = "red", alpha = .5) +
-  geom_density() +
-  geom_vline(data = d_marks, aes(xintercept = value), linetype = "dashed", color = "red") +
-  facet_wrap(~ plot_id, ncol = 2)
+for (linie in d_selected_long$value) {
+  print(
+    ggplot(d_werte) +
+      aes(x = value) +
+      annotate("rect", xmin = linie - iqr/2, xmax = linie + iqr/2, ymin = 0, ymax = Inf,
+               fill = "red", alpha = .5) +
+      geom_density() +
+      geom_vline(xintercept = linie, linetype = "dashed", color = "red") +
+      # gleiche Achse in allen Optionen
+      coord_cartesian(xlim = range(d_selected_long$value) + c(-iqr/2, iqr/2))
+  )
+}
 
 ```
 
@@ -169,14 +163,18 @@ d_selected_long %>%
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-exams::answerlist(sol_df$plot_id, markup = "markdown")
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:4, function(i) knitr::fig_chunk("streuung-histogramm-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
 
 
 Solution
 ========
 
-Das Diagramm ``r sol_df$plot_id[sol_df$is_correct == TRUE]`` zeigt den Median am genauesten.
+Der Median teilt die Daten in zwei Hälften: Links und rechts der Linie liegt jeweils die Hälfte der Fläche unter der Kurve.
 
 
 Aufgabenname: `streuung-histogramm`
@@ -184,7 +182,9 @@ Aufgabenname: `streuung-histogramm`
 
 
 ```{r solutionlist, echo = FALSE, results = "asis"}
-exams::answerlist(ifelse(sol_df$is_correct, "Wahr", "Falsch"), markup = "markdown")
+erklaerung <- c("0%" = "Die Linie zeigt das Minimum.", "50%" = "Die Linie zeigt den Median.",
+                "100%" = "Die Linie zeigt das Maximum.", avg = "Die Linie zeigt den Mittelwert.")
+exams::answerlist(ifelse(sol_df$is_correct, "Wahr", "Falsch"), erklaerung[sol_df$name], markup = "markdown")
 ```
 
 
@@ -197,7 +197,7 @@ exname: streuung-histogramm
 extype: schoice
 exsolution: `r exams::mchoice2string(sol_df$is_correct, single = TRUE)`
 expoints: 1
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

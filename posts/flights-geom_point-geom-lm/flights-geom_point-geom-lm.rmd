@@ -120,34 +120,37 @@ d <-
               snippet3,
               snippet4,
               snippet5)) %>% 
-  mutate(is_correct = c(T, F, F, F, F)) %>% 
-  sample_n(size = nrow(.)) %>%  # shuffle it
-  mutate(id = LETTERS[1:nrow(.)]) %>% 
-  mutate(snippets_w_id = glue("\n**R-Code {id}** \n{snippets}\n\n"))
+  mutate(is_correct = c(T, F, F, F, F),
+         erklaerung = c("",
+                        "X- und Y-Achse sind vertauscht.",
+                        "Die Regressionsgerade (`geom_smooth()`) fehlt.",
+                        "Auf der Y-Achse steht `arr_delay` statt `dep_delay`.",
+                        "Ohne `method = 'lm'` zeichnet `geom_smooth()` keine Gerade, sondern eine Kurve.")) %>% 
+  sample_n(size = nrow(.))  # shuffle it
 ```
-
-
-
-```{r comment = "", results = "hold"}
-d$snippets_w_id 
-```
-
-
-
-
 
 
 
 ```{r answerlist, results = "asis"}
-answerlist(d$id, markup = "markdown")
+# Der Code steht direkt in den Antwortoptionen. So stimmt alles auch, wenn
+# R/exams die Optionen mischt. R/exams liest jede Option als eine Zeile,
+# deshalb Zeilenumbrüche von Hand.
+pdf <- "pdf" %in% knitr::opts_chunk$get("dev")
+umbruch <- if (pdf) " \\newline " else "<br>"
+einzug <- if (pdf) "\\hspace*{1em}" else "&nbsp;&nbsp;"
+als_option <- function(x) {
+  z <- strsplit(x, "\n", fixed = TRUE)[[1]]
+  z <- z[trimws(z) != ""]
+  paste0(ifelse(startsWith(z, " "), einzug, ""), "`", trimws(z), "`", collapse = umbruch)
+}
+answerlist(vapply(d$snippets, als_option, ""), markup = "markdown")
 ```
-
 
 
 Solution
 ========
 
-Der Code-Auszug ``r d$id[d$is_correct==TRUE]`` ist korrekt.
+Das Diagramm zeigt je Stunde (`hour`, X-Achse) einen Boxplot der Abflugverspätung (`dep_delay`, Y-Achse) und dazu eine Regressionsgerade.
 
 
 Aufgabenname: `flights-geom_point-geom-lm`
@@ -156,7 +159,7 @@ Aufgabenname: `flights-geom_point-geom-lm`
 
 
 ```{r solutionlist, echo = FALSE, results = "asis"}
-answerlist(ifelse(d$is_correct, "Wahr", "Falsch"), markup = "markdown")
+answerlist(ifelse(d$is_correct, "Wahr", "Falsch"), d$erklaerung, markup = "markdown")
 ```
 
 
@@ -166,4 +169,4 @@ exname: flights-geom_point-geom-lm
 extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(d$is_correct, single = TRUE)`
-exshuffle: false
+exshuffle: TRUE

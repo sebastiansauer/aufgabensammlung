@@ -20,19 +20,18 @@ library(mosaic)
 # Random Data
 n <- 10000
 form <- c("linksschiefe", "rechtsschiefe", "bimodale", "symmetrische")
-questions <- c("A", "B", "C", "D")
 fc <- sample(c(1/4, 3/4),1)
 dft <- sample(c(5 * 1:5),1)
 xa <- rbeta(n, 2,1) %>% scale()
 xb <- rbeta(n, 1,2) %>% scale()
 xc <- c(rnorm(n*fc, mean = -2), rnorm(n*(1-fc), mean=2))  %>% scale()
 xd <- rt(n, dft) %>% scale()
-z <- sample(questions, 4)
-data <- data.frame(x = c(xa,xb,xc,xd), z = rep(z, each = n))
+# Reihenfolge der Verteilungen in den Antwortoptionen
+z <- sample(1:4)
+werte <- list(xa, xb, xc, xd)[z]
 
 i <- sample(1:4,1)
-solutions <- rep(FALSE, 4)
-solutions[which(z[i]==questions)] <- TRUE
+solutions <- z == i
 ```
 
 
@@ -42,12 +41,18 @@ Question
 
 Welche der Abbildungen zeigt am deutlichsten eine `r form[i]` Verteilung?
 
-```{r show-plot, echo = FALSE, results="hide", fig.height = 4, fig.width = 6, fig.cap = ""}
-gf_dens(~x|z, data = data)
+```{r schiefe1-optionen, echo = FALSE, results = "hide", fig.show = "hide", fig.height = 2.5, fig.width = 4, dpi = 200}
+for (w in werte) {
+  print(gf_dens(~ x, data = data.frame(x = as.numeric(w))) %>% gf_lims(x = range(unlist(werte))))
+}
 ```
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-exams::answerlist(questions, markup = "markdown")
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:4, function(i) knitr::fig_chunk("schiefe1-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
 
 
@@ -60,7 +65,7 @@ Aufgabenname: `schiefe1`
 
 
 ```{r solutionlist, echo = FALSE, results = "asis"}
-exams::answerlist(ifelse(solutions, "Richtig", "Falsch"), markup = "markdown")
+exams::answerlist(ifelse(solutions, "Richtig", "Falsch"), paste0("Am ehesten eine ", form[z], " Verteilung."), markup = "markdown")
 ```
 
 
@@ -71,7 +76,7 @@ exname: schiefe1
 extype: schoice
 expoints: 1
 exsolution: `r exams::mchoice2string(solutions, single = TRUE)`
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

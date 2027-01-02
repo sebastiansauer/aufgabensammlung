@@ -41,7 +41,7 @@ knitr::opts_chunk$set(fig.pos = 'H',
 Question
 ========
 
-Welches der folgenden Boxplots spiegelt das Histogramm am genauesten wider?
+Welcher der folgenden Boxplots spiegelt das Histogramm am genauesten wider?
 
 Histogramm:
 
@@ -55,8 +55,6 @@ ggplot(d, aes(x = value)) +
 ```
 
 
-Boxplots:
-
 
 ```{r boxplot-data, echo = FALSE}
 
@@ -68,7 +66,7 @@ d_false4 <- rnorm(n = n, mean = 3) %>% as_tibble()
 
 ```
 
-```{r generate-boxplots, echo = FALSE}
+```{r histogramm-in-boxplot-optionen, echo = FALSE, results = "hide", fig.show = "hide", fig.asp = 0.35, dpi = 200}
 
 boxplot_df <- tibble(
   boxplot_data = list(d,
@@ -78,36 +76,36 @@ boxplot_df <- tibble(
                      d_false4),
   is_correct = c(T, F, F, F, F),
   id = c("d", "d_false1", "d_false2", "d_false3", "d_false4")) %>% 
-  sample_n(size = nrow(.)) %>%   # shuffle it
-  mutate(boxplot_id = glue("Boxplot {LETTERS[1:5]}"))
+  sample_n(size = nrow(.))   # shuffle it
 
 
 
-gg_boxplot <- function(data, title) {
+gg_boxplot <- function(data) {
   ggplot(data = data) +
     aes(x = value) +
-    geom_boxplot() +
-    ggtitle(glue("Diagramm {title}"))
+    geom_boxplot()
 }
 
 
-map2(.x = boxplot_df$boxplot_data,
-     .y = boxplot_df$boxplot_id,
-     .f = ~ gg_boxplot(.x, .y))
+for (b in boxplot_df$boxplot_data) print(gg_boxplot(b))
 
 ```
 
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-answerlist(boxplot_df$boxplot_id, markup = "markdown")
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:5, function(i) knitr::fig_chunk("histogramm-in-boxplot-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
 
 
 Solution
 ========
 
-Boxplot ``r boxplot_df$boxplot_id[boxplot_df$is_correct == TRUE]`` spiegelt das Histogramm am genauesten wider.
+Das Histogramm ist rechtsschief und beginnt bei null. Im passenden Boxplot liegt die Box daher am linken Rand, die Ausreißer liegen rechts, und die Werte der X-Achse stimmen mit denen des Histogramms überein.
 
 
 Aufgabenname: `histogramm-in-boxplot`
@@ -128,7 +126,7 @@ exname: histogramm-in-boxplot
 extype: schoice
 expoints: 1
 exsolution: `r exams::mchoice2string(boxplot_df$is_correct, single = TRUE)`
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

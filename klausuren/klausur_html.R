@@ -55,7 +55,7 @@ verarbeite <- function(pfad) {
   tryCatch({
     x <- suppressWarnings(exams::xexams(
       pfad, n = 1L, dir = tempfile("klausur_html_"),
-      driver = list(sweave = list(quiet = TRUE),
+      driver = list(sweave = list(quiet = TRUE, png = TRUE),
                     read = list(exshuffle = FALSE),
                     transform = trafo, write = NULL)
     ))[[1]][[1]]

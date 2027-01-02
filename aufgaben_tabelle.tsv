@@ -507,7 +507,7 @@ mariokart_desk-inf-mod	posts/mariokart_desk-inf-mod/index.qmd	string	nein	nein		
 maschinendesaster	posts/maschinendesaster/index.qmd	string	nein	nein		probability, R, num, exam24	keines		ja		
 max-corr1	posts/max-corr1/max-corr1.rmd	num	nein	nein		vis, 2023, num, paper	070-zusammenhaenge.qmd		ja		
 max-corr2	posts/max-corr2/max-corr2.rmd	num	nein	nein		vis, 2023, num, paper	070-zusammenhaenge.qmd		ja		
-md-vs-mw	posts/md-vs-mw/md-vs-mw.rmd	schoice	nein	ja	"R/exams, R-Code-Fehler (importiert): konnte Funktion ""viridis"" nicht finden"	paper, todo	050-zusammenfassen.qmd		nein	buggy (R/exams-Check)	
+md-vs-mw	posts/md-vs-mw/md-vs-mw.rmd	schoice	nein	nein		paper, todo	050-zusammenfassen.qmd		nein	früher buggy, Blog-Render noch nicht getestet	
 mean_na_standard	posts/mean_na_standard/mean_na_standard.rmd	schoice	nein	nein		R, schoice, quiz, paper	020-R.qmd		ja		
 median-berechnen	posts/median-berechnen/median-berechnen.rmd	num	ja	nein		paper, todo	050-zusammenfassen.qmd		ja		
 median_gerade_n	posts/median_gerade_n/median_gerade_n.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd		ja		
@@ -853,12 +853,12 @@ saratoga-cor1	posts/saratoga-cor1/saratoga-cor1.qmd	string	nein	nein		R, vis, ca
 saratoga-cor2	posts/saratoga-cor2/saratoga-cor2.qmd	string	nein	nein		R, vis, causal, eda	070-zusammenhaenge.qmd		ja		
 saturiertes-modell-schwaeche-schoice	posts/saturiertes-modell-schwaeche-schoice/saturiertes-modell-schwaeche-schoice.rmd	schoice	nein	nein		kausalinferenz, paper	keines		ja		
 scatter_ellipse	posts/scatter_ellipse/scatter_ellipse.rmd	schoice	nein	nein		vis, schoice, quiz, paper	040-verbildlichen.qmd		ja		
-scatterplot-art-korrelation	posts/scatterplot-art-korrelation/scatterplot-art-korrelation.rmd	schoice	nein	nein		paper, todo	070-zusammenhaenge.qmd		ja		
+scatterplot-art-korrelation	posts/scatterplot-art-korrelation/scatterplot-art-korrelation.rmd	schoice	ja	nein		paper, todo	070-zusammenhaenge.qmd		ja		
 scatterplot-de	posts/scatterplot-de/scatterplot-de.rmd	mchoice	ja	nein		paper, todo	070-zusammenhaenge.qmd		ja		
 schein_korr	posts/schein_korr/schein_korr.rmd	schoice	nein	nein		vis, schoice, quiz, paper, trivial	040-verbildlichen.qmd		ja		trivial
 scheinkorrelation_glatze	posts/scheinkorrelation_glatze/scheinkorrelation_glatze.rmd	schoice	nein	nein		association, schoice, quiz, paper, trivial	070-zusammenhaenge.qmd		ja		trivial
 schiefe-erkennen	posts/schiefe-erkennen/schiefe-erkennen.rmd	schoice	ja	nein		eda, distributions, schoice, paper	040-verbildlichen.qmd		ja		
-schiefe-erkennen2	posts/schiefe-erkennen2/schiefe-erkennen2.rmd	schoice	ja	ja	"R/exams, R-Code-Fehler (importiert): ℹ In index: 1. Caused by error in `glue()`: ! konnte Funktion ""glue"" nicht finden"	dyn, eda, lagemaße, paper	050-zusammenfassen.qmd		nein	buggy (R/exams-Check)	
+schiefe-erkennen2	posts/schiefe-erkennen2/schiefe-erkennen2.rmd	schoice	ja	nein		dyn, eda, lagemaße, paper	050-zusammenfassen.qmd		nein	früher buggy, Blog-Render noch nicht getestet	
 schiefe1	posts/schiefe1/schiefe1.rmd	schoice	ja	nein		schoice, eda, distributions, paper	040-verbildlichen.qmd	0400-Verteilungen.qmd	ja		
 schiefe1-b	posts/schiefe1-b/schiefe1-b.rmd	schoice	ja	nein		dyn, eda, lagemaße, distribution, paper	040-verbildlichen.qmd		ja		
 schiefe_interpolation	posts/schiefe_interpolation/schiefe_interpolation.rmd	schoice	nein	nein		eda, schoice, quiz, paper	050-zusammenfassen.qmd		ja		

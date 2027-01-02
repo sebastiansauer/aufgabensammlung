@@ -123,26 +123,26 @@ d <-
 
 
 
-```{r generate-histograms, echo = FALSE, message = FALSE, comment="", fig.width = 6, fig.asp = 0.7}
+```{r schiefe-erkennen2-optionen, echo = FALSE, message = FALSE, results = "hide", fig.show = "hide", dpi = 200}
 
-# all histograms in one figure, so that the PDF output stays within the page width
-d_hist <- 
-  d %>% 
-  select(plot_id, data) %>% 
-  unnest(data) %>% 
-  mutate(plot_id = paste("Diagramm", plot_id))
-
-ggplot(d_hist) +
-  aes(x = value) +
-  geom_histogram(bins = 30) +
-  facet_wrap(~ plot_id, scales = "free", ncol = 2)
+for (werte in d$data) {
+  print(
+    ggplot(tibble(value = werte[[1]])) +
+      aes(x = value) +
+      geom_histogram(bins = 30)
+  )
+}
 
 ```
 
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-exams::answerlist(d$plot_id, markup = "markdown")
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:4, function(i) knitr::fig_chunk("schiefe-erkennen2-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
 
 
@@ -151,7 +151,7 @@ exams::answerlist(d$plot_id, markup = "markdown")
 Solution
 ========
 
-Das Histogramm ``r d$plot_id[d$is_correct == TRUE]`` zeigt die Eigenschaft $`r sol`$ am deutlichsten.
+Der Mittelwert wird stärker als der Median in Richtung des langen Ausläufers gezogen: Bei einer linksschiefen Verteilung ist $MW < Md$, bei einer rechtsschiefen $MW > Md$.
 
 
 Aufgabenname: `schiefe-erkennen2`
@@ -159,7 +159,7 @@ Aufgabenname: `schiefe-erkennen2`
 
 
 ```{r solutionlist, echo = FALSE, results = "asis"}
-exams::answerlist(ifelse(d$is_correct, "Wahr", "Falsch"), markup = "markdown")
+exams::answerlist(ifelse(d$is_correct, "Wahr", "Falsch"), sprintf("MW = 0, Md = %.2f", d$med), markup = "markdown")
 ```
 
 
@@ -170,7 +170,7 @@ exname: schiefe-erkennen2
 extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(d$is_correct, single = TRUE)`
-exshuffle: false  
+exshuffle: TRUE
 categories:
 - dyn
 - eda

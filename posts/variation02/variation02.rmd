@@ -44,7 +44,7 @@ knitr::opts_chunk$set(fig.pos = 'H',
 Question
 ========
 
-In welchem Datensatz (x1-x4) gibt es am meisten Variation?
+In welchem Datensatz gibt es am meisten Variation?
 
 
 
@@ -63,91 +63,29 @@ groesse_df <-
 ```
 
 
-Datensatz A:
+```{r variation02-optionen, results = "hide", fig.show = "hide", fig.width = 5, dpi = 200}
+plot_abweichung <- function(x) {
+  tibble(id = seq_along(x), groesse = x) %>% 
+    mutate(groesse_mw = mean(groesse)) %>% 
+    mutate(abweichung = groesse - groesse_mw) %>% 
+    mutate(vorzeichen = factor(sign(abweichung))) %>% 
+    ggplot(aes(x = id)) +
+    geom_segment(aes(xend = id, y = groesse, yend = groesse_mw, color = vorzeichen)) +
+    geom_point(aes(x = id, y = groesse), color = "grey60", alpha = .7) +
+    geom_hline(aes(yintercept = groesse_mw)) +
+    labs(title = "Abweichung vom Mittelwert der Körpergröße")
+}
 
-```{r}
-groesse_df2 <-
-  groesse_df %>% 
-  mutate(groesse = x1) %>% 
-  mutate(groesse_mw = mean(groesse)) %>% 
-  mutate(abweichung = groesse - groesse_mw) %>% 
-  mutate(vorzeichen = factor(sign(abweichung)))
-
-groesse_df2 %>% 
-  ggplot(aes(x = id)) +
-  geom_segment(aes(xend = id, y = groesse, yend = groesse_mw, color = vorzeichen)) +
-  geom_point(aes(x = id, y = groesse), color = "grey60", alpha = .7) +
-  geom_hline(aes(yintercept = groesse_mw)) +
-  labs(title = "Abweichung vom Mittelwert der Körpergröße")
+for (v in c("x1", "x2", "x3", "x4")) print(plot_abweichung(groesse_df[[v]]))
 ```
 
-
-
-Datensatz B:
-
-```{r}
-groesse_df2 <-
-  groesse_df %>% 
-  mutate(groesse = x2) %>% 
-  mutate(groesse_mw = mean(groesse)) %>% 
-  mutate(abweichung = groesse - groesse_mw) %>% 
-  mutate(vorzeichen = factor(sign(abweichung)))
-
-groesse_df2 %>% 
-  ggplot(aes(x = id)) +
-  geom_segment(aes(xend = id, y = groesse, yend = groesse_mw, color = vorzeichen)) +
-  geom_point(aes(x = id, y = groesse), color = "grey60", alpha = .7) +
-  geom_hline(aes(yintercept = groesse_mw)) +
-  labs(title = "Abweichung vom Mittelwert der Körpergröße")
+```{r questionlist, echo = FALSE, results = "asis"}
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:4, function(i) knitr::fig_chunk("variation02-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3.5in}"), markup = "markdown")
 ```
-
-
-Datensatz C:
-
-```{r}
-groesse_df2 <-
-  groesse_df %>% 
-  mutate(groesse = x3) %>% 
-  mutate(groesse_mw = mean(groesse)) %>% 
-  mutate(abweichung = groesse - groesse_mw) %>% 
-  mutate(vorzeichen = factor(sign(abweichung)))
-
-groesse_df2 %>% 
-  ggplot(aes(x = id)) +
-  geom_segment(aes(xend = id, y = groesse, yend = groesse_mw, color = vorzeichen)) +
-  geom_point(aes(x = id, y = groesse), color = "grey60", alpha = .7) +
-  geom_hline(aes(yintercept = groesse_mw)) +
-  labs(title = "Abweichung vom Mittelwert der Körpergröße")
-```
-
-
-
-
-Datensatz D:
-
-```{r}
-groesse_df2 <-
-  groesse_df %>% 
-  mutate(groesse = x4) %>% 
-  mutate(groesse_mw = mean(groesse)) %>% 
-  mutate(abweichung = groesse - groesse_mw) %>% 
-  mutate(vorzeichen = factor(sign(abweichung)))
-
-groesse_df2 %>% 
-  ggplot(aes(x = id)) +
-  geom_segment(aes(xend = id, y = groesse, yend = groesse_mw, color = vorzeichen)) +
-  geom_point(aes(x = id, y = groesse), color = "grey60", alpha = .7) +
-  geom_hline(aes(yintercept = groesse_mw)) +
-  labs(title = "Abweichung vom Mittelwert der Körpergröße")
-```
-
-
-Answerlist
-----------
-* A
-* B
-* C
-* D
 
 
 Solution
@@ -156,12 +94,12 @@ Solution
 
 
 
-Datensatz C (x3) hat die größte Streuung. Beachten Sie die Skalierung der Y-Achsen.
+Entscheidend ist die Streuung um den Mittelwert. Beachten Sie die Skalierung der Y-Achsen: Die Abweichungen sind dort am größten, wo die Y-Achse den größten Bereich abdeckt.
 
-Hier ist die Streuung (SD) für die vier Datensätze (x1 bis x4):
+Hier ist die Streuung (SD) für die vier Datensätze, `x3` hat die größte:
 
 ```{r}
-groesse_df2 |> 
+groesse_df |> 
   summarise(across(x1:x4, sd))
 ```
 
@@ -174,10 +112,10 @@ Answerlist
 ----------
 
 
-* Falsch
-* Falsch
-* Wahr
-* Falsch
+* Falsch. Das ist `x1`.
+* Falsch. Das ist `x2`.
+* Wahr. Das ist `x3`.
+* Falsch. Das ist `x4`.
 
 
 
@@ -190,7 +128,7 @@ exname: variation02
 extype: schoice
 expoints: 1
 exsolution: 0010
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

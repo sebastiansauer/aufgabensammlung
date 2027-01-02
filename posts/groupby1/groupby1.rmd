@@ -53,59 +53,32 @@ mtcars %>%
 ```
 
 
-Vier Syntaxvarianten stehen zur Auswahl:
+Welche Syntax ist richtig?
 
-**A**
-```
-mtcars %>% 
-  select(1:2, hp) %>% 
-  group_by(cyl, mpg > 20) %>% 
-  summarise(ps_mw = round(mean(hp)),
-            ps_sd = round(sd(hp)))
-```
-
-
-
-**B**
-```
-mtcars %>% 
-  select(1:2, hp) %>% 
-  group_by(cyl, mpg > 20) %>% 
-  summarise(ps_mw = mean(hp)),
-            ps_sd = sd(hp)))
-```
-
-
-
-**C**
-```
-mtcars %>% 
-  select(1:2, hp) %>% 
-  group_by(cyl, schluckspecht = mpg > 20) %>% 
-  summarise(ps_mw = round(mean(hp)),
-            ps_sd = round(sd(hp)))
+```{r codes, include = FALSE}
+code <- function(gruppen, mw = "round(mean(hp))", sd = "round(sd(hp))") {
+  paste0("mtcars %>% \n  select(1:2, hp) %>% \n  group_by(", gruppen, ") %>% \n",
+         "  summarise(ps_mw = ", mw, ", ps_sd = ", sd, ")")
+}
+codes <- c(
+  code("cyl, mpg > 20"),
+  code("cyl, mpg > 20", "mean(hp)", "sd(hp)"),
+  code("cyl, schluckspecht = mpg > 20"),
+  code("cyl, schluckspecht = mpg")
+)
+# R/exams liest jede Option als eine Zeile, deshalb Zeilenumbrüche von Hand.
+pdf <- "pdf" %in% knitr::opts_chunk$get("dev")
+umbruch <- if (pdf) " \\newline " else "<br>"
+einzug <- if (pdf) "\\hspace*{1em}" else "&nbsp;&nbsp;"
+als_option <- function(x) {
+  z <- strsplit(x, "\n", fixed = TRUE)[[1]]
+  paste0(ifelse(startsWith(z, "  "), einzug, ""), "`", trimws(z), "`", collapse = umbruch)
+}
 ```
 
-
-**D**
+```{r questionlist, echo = FALSE, results = "asis"}
+exams::answerlist(vapply(codes, als_option, ""), markup = "markdown")
 ```
-mtcars %>% 
-  select(1:2, hp) %>% 
-  group_by(cyl, schluckspecht = mpg) %>% 
-  summarise(ps_mw = round(mean(hp)),
-            ps_sd = round(sd(hp)))
-```
-
-
-
-Answerlist
-----------
-* A
-* B
-* C
-* D
-
-
 
 
 Solution
@@ -128,10 +101,10 @@ Aufgabenname: `groupby1`
 Answerlist
 ----------
 
-* Falsch
-* Falsch
+* Falsch. Die Spalte heißt im Ergebnis `mpg > 20` statt `schluckspecht`.
+* Falsch. Die Spalte heißt `mpg > 20` statt `schluckspecht`, und die Kennwerte sind nicht gerundet.
 * Wahr
-* Falsch
+* Falsch. Gruppiert nach den Werten von `mpg`, statt sie mit 20 zu vergleichen.
 
 
 
@@ -143,4 +116,4 @@ exname: groupby1
 extype: schoice
 expoints: 1
 exsolution: 0010
-exshuffle: false
+exshuffle: TRUE

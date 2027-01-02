@@ -61,6 +61,13 @@ Every exercise names itself at the end of its solution with a line ``Aufgabennam
 
 `exsolution` must be a 0/1 string with as many digits as options, or inline R such as `` `r mchoice2string(x, single = TRUE)` ``. Normally it holds exactly one `1`. Exception: a pool exercise may mark several options `1` if `exshuffle` is a number (how many options to show); R/exams then draws exactly one correct option and `exshuffle − 1` incorrect ones per variant (examples: `ttest-aussagen`, `falsifik1`, `falsifik2`). Several `1`s with `exshuffle: TRUE`/`FALSE` are a bug. Every option not marked `1` must really be false, since any of them may be shown next to the drawn correct one. Beware: a YAML round trip turned values like `0100` into `64` (octal) or `00001` into `1`; that is why `ex*` fields no longer live in the YAML header.
 
+Options never just point to labelled content in the question ("Bild A", "Tabelle B", "Code C"): with `exshuffle: TRUE` that gives lists like "C, A, D, B". Put the image, plot, table, equation or code **into the option itself**, and put explanations into the solution's `Answerlist` (one per option) instead of referring to letters or positions in the solution text. R/exams reads each option as one line, so:
+
+- plots: draw them in a chunk with `fig.show = "hide"` labelled `<name>-optionen` (with the exercise name, since `sync_start_bayes.R` prefixes all other labels), then pass `![](<file>){width=3in}` to `answerlist()`, with the file from `knitr::fig_chunk(label, endung, i)` (example: `schiefe-erkennen`)
+- multi-line code: one backtick span per line, joined with `<br>` or, in PDF, `\newline` (example: `groupby1`)
+- tables: a one-line LaTeX `array` (example: `tidy1`); several equations: a one-line `aligned` (example: `modelldef`)
+- fixed data: use `withr::with_seed()`, not `set.seed()`, otherwise R/exams shuffles the options the same way every time
+
 Check an exercise with `exams::xexams(file, driver = list(sweave = list(quiet = TRUE), read = NULL))`.
 
 ## Exercise file structure (other types)

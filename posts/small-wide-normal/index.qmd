@@ -45,47 +45,27 @@ Question
 
 Die folgenden Posterior-Verteilungen unterscheiden sich nicht in ihrem Modus, aber in ihrer Sicherheit zur Schätzung des Modus. Welche der folgenden Posterior-Verteilungen ist die sicherste?
 
-**A**
-
-```{r}
-ggplot(data.frame(x = c(-4, 4)), aes(x = x)) +
-  stat_function(fun = dnorm)
+```{r small-wide-normal-optionen}
+#| results: hide
+#| fig-show: hide
+#| fig-width: 4
+#| fig-asp: 0.618
+#| dpi: 200
+for (s in c(1, 1.5, 0.5, 2.5)) {
+  print(
+    ggplot(data.frame(x = c(-4, 4)), aes(x = x)) +
+      stat_function(fun = dnorm, args = list(mean = 0, sd = s))
+  )
+}
 ```
 
-
-**B**
-
-```{r}
-ggplot(data.frame(x = c(-4, 4)), aes(x = x)) +
-  stat_function(fun = dnorm, args = list(mean = 0, sd = 1.5))
+```{r questionlist, echo = FALSE, results = "asis"}
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:4, function(i) knitr::fig_chunk("small-wide-normal-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
-
-
-**C**
-
-
-```{r}
-ggplot(data.frame(x = c(-4, 4)), aes(x = x)) +
-  stat_function(fun = dnorm, args = list(mean = 0, sd = 0.5))
-```
-
-
-**D**
-
-
-```{r}
-ggplot(data.frame(x = c(-4, 4)), aes(x = x)) +
-  stat_function(fun = dnorm, args = list(mean = 0, sd = 2.5))
-```
-
-
-Answerlist
-----------
-
-* A
-* B
-* C
-* D
 
 
 Solution
@@ -93,7 +73,7 @@ Solution
 
 
 
-**C**
+Je schmaler die Posterior-Verteilung, desto sicherer ist die Schätzung. Gesucht ist also die schmalste Verteilung (SD = 0.5).
 
 
 Aufgabenname: `small-wide-normal`
@@ -103,10 +83,10 @@ Aufgabenname: `small-wide-normal`
 Answerlist
 ----------
 
-* Falsch
-* Falsch
-* Richtig
-* Falsch
+* Falsch. SD = 1
+* Falsch. SD = 1.5
+* Richtig. SD = 0.5
+* Falsch. SD = 2.5
 
 
 Meta-information
@@ -115,4 +95,4 @@ exname: small-wide-normal
 extype: schoice
 expoints: 1
 exsolution: 0010
-exshuffle: FALSE
+exshuffle: TRUE

@@ -506,47 +506,24 @@ syntax_wrong <-
 syntax_chosen_df <-
   tibble(syntax_chosen = c(syntax1, syntax_wrong, "keine der genannten"),
          correct = c(T, F, F, F, F)) %>% 
-  sample_n(5) %>% 
-  mutate(nr = paste0("Syntax ", LETTERS[1:5]))
-```
-
-
-**Option A** 
-
-```{r}
-cat(syntax_chosen_df$syntax_chosen[1])
-```
-
-
-**Option B** 
-
-```{r}
-cat(syntax_chosen_df$syntax_chosen[2])
-```
-
-
-**Option C** 
-
-```{r}
-cat(syntax_chosen_df$syntax_chosen[3])
-```
-
-**Option D** 
-
-```{r}
-cat(syntax_chosen_df$syntax_chosen[4])
-```
-
-
-**Option E** 
-
-```{r}
-cat(syntax_chosen_df$syntax_chosen[5])
+  sample_n(5)
 ```
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-answerlist(syntax_chosen_df$nr, markup = "markdown")
+# Der Code steht direkt in den Antwortoptionen. So stimmt alles auch, wenn
+# R/exams die Optionen mischt. R/exams liest jede Option als eine Zeile,
+# deshalb Zeilenumbrüche von Hand.
+pdf <- "pdf" %in% knitr::opts_chunk$get("dev")
+umbruch <- if (pdf) " \\newline " else "<br>"
+einzug <- if (pdf) "\\hspace*{1em}" else "&nbsp;&nbsp;"
+als_option <- function(x) {
+  z <- strsplit(x, "\n", fixed = TRUE)[[1]]
+  z <- z[trimws(z) != ""]
+  if (length(z) == 1) return(x)
+  paste0(ifelse(startsWith(z, " "), einzug, ""), "`", trimws(z), "`", collapse = umbruch)
+}
+answerlist(vapply(syntax_chosen_df$syntax_chosen, als_option, ""), markup = "markdown")
 ```
 
 
@@ -554,7 +531,7 @@ Solution
 ========
 
 
-Die richtige Syntax lautet `r syntax_chosen_df$nr[syntax_chosen_df$correct == TRUE]`.
+Die richtige Syntax lautet:
 
 ```{r display-correct-option}
 cat(syntax_chosen_df$syntax_chosen[syntax_chosen_df$correct == TRUE])
@@ -589,7 +566,7 @@ exname: movie-sentiment1
 extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(syntax_chosen_df$correct, single = TRUE)`
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

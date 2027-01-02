@@ -23,20 +23,17 @@ library(exams)
 
 ```{r data generation, echo = FALSE, results = "hide"}
 # Random Data
-questions <- c("A", "B", "C", "D")
 n <- 40
 x <- runif(n, -5, 5)
-z <- sample(questions, 4)
 ya <- scale(sample(-5:5,1) + sample(c(-3,-2,-1,1,2,3),1) * x + rnorm(n))
 yb <- scale(sample(-5:5,1) + sample(c(-3,-2,-1,1,2,3),1) * x^2 + rnorm(n))
 yc <- scale(sample(-5:5,1) + sample(c(-3,-2,-1,1,2,3),1) * x^3 + rnorm(n))
 yd <- scale(1/(1+exp(sample(c(-1,1),1)*x))+ 0.025 *rnorm(n))
 
-data <- data.frame(x = rep(x,4), y = c(ya,yb,yc,yd), z = rep(z, each = n))
-
-
-solutions <- rep(FALSE, 4)
-solutions[which(z[1]==questions)] <- TRUE
+# Reihenfolge der Zusammenhänge in den Antwortoptionen; 1 = linear
+z <- sample(1:4)
+y_werte <- list(ya, yb, yc, yd)[z]
+solutions <- z == 1
 ```
 
 
@@ -44,14 +41,24 @@ solutions[which(z[1]==questions)] <- TRUE
 Question
 ========
 
-```{r show-histograms, echo = FALSE, results="hide", fig.height = 4, fig.width = 6, fig.cap = ""}
-gf_point(y~x|z, data = data)
+```{r linearitaet1a-optionen, echo = FALSE, results = "hide", fig.show = "hide", fig.height = 2.5, fig.width = 4, dpi = 200}
+for (y in y_werte) {
+  print(
+    gf_point(y ~ x, data = data.frame(x = x, y = as.numeric(y))) %>%
+      # gleiche Achsen in allen Optionen
+      gf_lims(y = range(unlist(y_werte)))
+  )
+}
 ```
 
 Bei welcher der Abbildungen ist eine Regression mit linearem Graph angemessen?
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-answerlist(questions, markup = "markdown")
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:4, function(i) knitr::fig_chunk("linearitaet1a-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
 
 
@@ -64,7 +71,9 @@ Aufgabenname: `linearitaet1a`
 
 
 ```{r solutionlist, echo = FALSE, results = "asis"}
-answerlist(ifelse(solutions, "Richtig", "Falsch"), markup = "markdown")
+answerlist(ifelse(solutions, "Richtig", "Falsch"),
+           c("Linearer Zusammenhang.", "Quadratischer Zusammenhang.", "Kubischer Zusammenhang.",
+             "S-förmiger (logistischer) Zusammenhang.")[z], markup = "markdown")
 ```
 
 
@@ -75,7 +84,7 @@ exname: linearitaet1a
 extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(solutions, single = TRUE)`
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

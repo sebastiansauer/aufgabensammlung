@@ -42,7 +42,7 @@ Question
 
 Streudiagramme (scatterplots) zeigen den Zusammenhang zweier numerischer Variablen auf; die Stärke des Zusammenhangs lässt sich per Augenschein abschätzen.
 
-Das folgende Diagramm zeigt lineare Zusammenhänge der Stärke Null, schwach, mittel, stark und perfekt. Außerdem sind gleichsinnige (positive) und gegensinnige (negative) Zusammenhänge dargestellt sowie der Null-Zusammenhang.
+Lineare Zusammenhänge können die Stärke Null, schwach, mittel, stark oder perfekt haben. Außerdem gibt es gleichsinnige (positive) und gegensinnige (negative) Zusammenhänge sowie den Null-Zusammenhang.
 
 
 ```{r}
@@ -72,14 +72,14 @@ kv_pair <- tibble::tribble(
 ## Leichte Anpassungen durch N. Markgraf
 # library(mosaic)
 library(mvtnorm) 
-set.seed(2009)
 
 correlation <- c(-0.999999, -0.90, -0.75, -0.30, 0.00, 0.30, 0.75, 0.90, 0.999999)
 eps <- 0.00001
 n_sim <- 100
 
 values <- NULL
-for (i in 1:length(correlation)) {
+# Fester Seed nur für die Daten, sonst mischt R/exams die Optionen immer gleich
+withr::with_seed(2009, for (i in 1:length(correlation)) {
     rho <- correlation[i]
     rs <- rho * sqrt(50)
     sigma <- matrix(c(5, rs, rs, 10), 2, 2) 
@@ -118,7 +118,7 @@ for (i in 1:length(correlation)) {
         mutate(cor_err = err) -> sim
     
     values <- bind_rows(values, sim)
-}
+})
 
 
 detach("package:mvtnorm", unload=TRUE)
@@ -161,29 +161,6 @@ corr_types_id <-
 
 
 
-```{r plot-diagram}
-
-ggplot(data = values2, mapping = aes(V1, V2)) +
-    geom_point() + 
-    # stat_ellipse(level=0.999, type="norm", color="darkgreen", linetype="dotted", alpha=0.25) +
-    # geom_lm(level=0.999) +
-    facet_wrap(~ key, 
-               ncol = 3)  +
-    labs(x = "", y = "") + 
-    # coord_fixed(ratio=25/40) + # (30-5)/(60-20)
-    theme(
-        axis.text.x = element_blank(),
-        axis.text.y = element_blank(),
-        axis.ticks = element_blank()
-    ) 
-#unique(values$correlation)
-#unique(values$reel_correlation)
-#unique(values$reel_correlation_2)
-#unique(values$cor_err)
-
-```
-
-
 Gesucht ist das Diagramm, das folgende Art von Zusammenhang zeigt:
 
 ```{r create-item-list}
@@ -204,17 +181,36 @@ items <-
 items %>% 
   filter(selected_id == TRUE) %>% 
   select(Staerke, Richtung) %>% 
-  kbl() %>% 
-  kable_classic(full_width = F, html_font = "Cambria")
+  knitr::kable(format = "pipe", col.names = c("Stärke", "Richtung"))
 
 ```
 
 
 
 
-```{r questionlist, results="asis"}
-exams::answerlist(items$key, 
-           markup = "markdown")
+```{r scatterplot-art-korrelation-optionen, results = "hide", fig.show = "hide", fig.width = 4, dpi = 200}
+for (k in items$key) {
+  print(
+    ggplot(data = filter(values2, key == k), mapping = aes(V1, V2)) +
+      geom_point() +
+      labs(x = "", y = "") +
+      # gleiche Achsen in allen Optionen
+      coord_cartesian(xlim = range(values2$V1), ylim = range(values2$V2)) +
+      theme(
+        axis.text.x = element_blank(),
+        axis.text.y = element_blank(),
+        axis.ticks = element_blank()
+      )
+  )
+}
+```
+
+```{r questionlist, echo = FALSE, results = "asis"}
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:5, function(i) knitr::fig_chunk("scatterplot-art-korrelation-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
 
 
@@ -227,7 +223,8 @@ Aufgabenname: `scatterplot-art-korrelation`
 
 
 ```{r, echo = FALSE, results = "asis"}
-exams::answerlist(ifelse(items$selected_id, "Richtig", "Falsch"), markup = "markdown")
+exams::answerlist(ifelse(items$selected_id, "Richtig", "Falsch"),
+                  paste0("Stärke: ", items$Staerke, ", Richtung: ", items$Richtung, " (r = ", items$value, ")"), markup = "markdown")
 ```
 
 
@@ -239,4 +236,4 @@ exname: scatterplot-art-korrelation
 extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(items$selected_id, single = TRUE)`
-exshuffle: false
+exshuffle: TRUE

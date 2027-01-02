@@ -12,6 +12,7 @@ execute:
 library(tidyverse)
 library(mosaic)
 library(gridExtra)
+library(viridis)
 ```
 
 
@@ -36,36 +37,37 @@ Für welche Abbildung gilt, dass der  Median kleiner ist als der (zugehörige) a
 
 Anders gesagt, gesucht ist $md < \bar{x}$
 
-```{r}
+```{r md-vs-mw-optionen, results = "hide", fig.show = "hide", fig.width = 4, dpi = 200}
 # Code by Karstne Lübke
 
-set.seed(1896)
-xsym <- rnorm(1000)
-xls <- 1 - rchisq(1000, 2)
-xrs <- rchisq(1000, 2)
+# Fester Seed nur für die Daten, sonst mischt R/exams die Optionen immer gleich
+withr::with_seed(1896, {
+  xsym <- rnorm(1000)
+  xls <- 1 - rchisq(1000, 2)
+  xrs <- rchisq(1000, 2)
+})
 
 hls <- gf_histogram( ~ xls, 
                      xlab = NULL, 
-                     title = "A", 
                      fill = viridis(1, alpha = 0.6), 
                      color = "darkgrey") %>% 
          gf_theme(axis.text.x = element_blank())
 
 hsym <- gf_histogram( ~ xsym, 
                       xlab = NULL, 
-                      title = "B", 
                       fill = viridis(1, alpha = 0.6), 
                       color = "darkgrey") %>% 
           gf_theme(axis.text.x = element_blank())
 
 hrs <- gf_histogram( ~ xrs, 
                      xlab = NULL, 
-                     title = "C", 
                      fill = viridis(1, alpha = 0.6), 
                      color = "darkgrey") %>% 
          gf_theme(axis.text.x = element_blank())
 
-grid.arrange(hls, hsym, hrs, nrow = 3)
+print(hls)
+print(hsym)
+print(hrs)
 ```
 
 
@@ -73,12 +75,14 @@ grid.arrange(hls, hsym, hrs, nrow = 3)
 
 
 
-Answerlist
-----------
-* A
-* B
-* C
-* keine Antwort möglich
+```{r questionlist, echo = FALSE, results = "asis"}
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:3, function(i) knitr::fig_chunk("md-vs-mw-optionen", endung, i), "")
+exams::answerlist(c(paste0("![](", bilder, "){width=3in}"), "keine Antwort möglich"),
+                  markup = "markdown")
+```
 
 
 
@@ -86,7 +90,7 @@ Solution
 ========
 
 Der Mittelwert ist i. d. R. in Richtung "des langen Endes" einer Verteilung 
-verschoben, daher **C**. 
+verschoben. Gesucht ist also die rechtsschiefe Verteilung.
 
 Faustregel:
 
@@ -101,7 +105,7 @@ Schwerpunkt der Beobachtungen besser als der arithmetische Mittelwert (rot).
 ```{r echo=FALSE, fig.align="center"}
 hls <- gf_histogram( ~ xls, 
                      xlab = NULL, 
-                     title = "A", 
+                     title = "linksschief", 
                      fill = viridis(1, alpha = 0.6), 
                      color = "darkgrey") %>% 
       gf_theme(axis.text.x = element_blank()) %>%
@@ -113,7 +117,7 @@ hls <- gf_histogram( ~ xls,
 
 hsym <- gf_histogram( ~ xsym, 
                       xlab = NULL, 
-                      title = "B", 
+                      title = "symmetrisch", 
                       fill = viridis(1, alpha = 0.6), 
                       color = "darkgrey") %>% 
         gf_theme(axis.text.x = element_blank()) %>%
@@ -125,7 +129,7 @@ hsym <- gf_histogram( ~ xsym,
 
 hrs <- gf_histogram( ~ xrs, 
                      xlab = NULL, 
-                     title = "C", 
+                     title = "rechtsschief", 
                      fill = viridis(1, alpha = 0.6), 
                      color = "darkgrey") %>%
        gf_theme(axis.text.x = element_blank()) %>%
@@ -149,9 +153,9 @@ Answerlist
 ----------
 
 
-* Falsch
-* Falsch
-* Wahr
+* Falsch. Linksschief, der Mittelwert ist kleiner als der Median.
+* Falsch. Symmetrisch, Mittelwert und Median sind etwa gleich.
+* Wahr. Rechtsschief, der Mittelwert ist größer als der Median.
 * Falsch
 
 
@@ -164,4 +168,5 @@ extype: schoice
 exsolution: 0010
 exname: md-vs-mw
 expoints: 1
+exshuffle: TRUE
 

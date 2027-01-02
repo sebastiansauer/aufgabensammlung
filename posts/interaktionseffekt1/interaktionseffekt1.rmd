@@ -171,8 +171,7 @@ d_five_options_with_sim_data <-
                       .f = sim_data)) %>% 
   mutate(interact_eff_sample = map_dbl(d_sim,
                                    get_interaction_sample)) %>% 
-  sample_n(size = nrow(.)) %>%  # shuffle it 
-  mutate(id = glue("Diagramm {LETTERS[1:nrow(.)]}"))
+  sample_n(size = nrow(.))  # shuffle it
 
 ```
 
@@ -181,27 +180,21 @@ d_five_options_with_sim_data <-
 
 
 
-```{r plot-scatter, echo = FALSE, comment = "", results = "hide", message = FALSE, fig.show='hold'}
+```{r interaktionseffekt1-optionen, echo = FALSE, message = FALSE, results = "hide", fig.show = "hide", dpi = 200}
 
-gg_scatter <- function(d_sim, id){
+gg_scatter <- function(d_sim){
   
   ggplot(data = d_sim) +
     aes(y = yi, x = x, color = factor(g), shape = factor(g)) +
     geom_point() +
     geom_smooth(method = "lm", se = FALSE) +
-    ggtitle(id) +
     labs(color = "Gruppe",
          shape = "Gruppe") +
     scale_x_continuous(limits = c(xmin, xmax)) +
     scale_y_continuous(limits = c(-500, + 500))
 }
 
-d_five_options_with_sim_data %>% 
-  select(d_sim, id) %>% 
-  pmap(gg_scatter)
-
-
-
+for (d_sim in d_five_options_with_sim_data$d_sim) print(gg_scatter(d_sim))
 
 ```
 
@@ -211,21 +204,20 @@ d_five_options_with_sim_data %>%
 Wählen Sie das Diagramm, in dem *kein* Interaktionseffekt (in der Population) vorhanden ist (bzw. wählen Sie das Diagramm, das dies am ehesten darstellt).
 
 
-Answerlist
-----------
-
-* Diagramm A
-* Diagramm B
-* Diagramm C
-* Diagramm D
-* Diagramm E
+```{r questionlist, echo = FALSE, results = "asis"}
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:5, function(i) knitr::fig_chunk("interaktionseffekt1-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
+```
 
 
 Solution
 ========
 
 
-Das Streudiagramm ``r d_five_options_with_sim_data$id[d_five_options_with_sim_data$is_correct == TRUE]`` zeigt *keinen* Interaktionseffekt.
+Ohne Interaktionseffekt ist die Steigung der Regressionsgeraden in beiden Gruppen (in der Population) gleich. Gesucht ist also das Diagramm, in dem die beiden Geraden (annähernd) parallel verlaufen.
 
 
 Aufgabenname: `interaktionseffekt1`
@@ -257,7 +249,7 @@ exname: interaktionseffekt1
 extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(d_five_options_with_sim_data$is_correct, single = TRUE)`
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

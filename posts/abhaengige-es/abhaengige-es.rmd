@@ -32,7 +32,7 @@ library(exams)
 Question
 ========
 
-Betrachten Sie die folgenden Diagramme, die jeweils die Kovariation zweier nominaler Variablen darstellen. 
+Betrachten Sie die Diagramme in den Antwortoptionen, die jeweils die Kovariation zweier nominaler Variablen darstellen. 
 
 Welches Diagramm lässt am ehesten auf stochastische Unabhängigkeit schließen?
 
@@ -43,7 +43,7 @@ Hinweise:
 - Orientieren Sie sich im Übrigen an den [allgemeinen Hinweisen des Datenwerks](https://sebastiansauer.github.io/datenwerk/Hinweise.html).
 
 
-```{r setup}
+```{r abhaengige-es-daten}
 library(teachertools)
 library(tidyverse)
 data("teaching_data")
@@ -66,7 +66,7 @@ all_vars_teaching_data_sample <-
 ```
 
 
-```{r plot-association, out.width="70%", fig.width=15}
+```{r abhaengige-es-optionen, results = "hide", fig.show = "hide", fig.width = 5, dpi = 200}
 p1 <- teachertools::plot_nominal_association(mtcars, 
                          var1 = "mpg", 
                          var2 = "disp",
@@ -93,7 +93,7 @@ plots_list <- list(very_strong = p1, medium = p2, weak = p3, zero = p4)
 plots_list <- sample(plots_list)
 named_plots_list <- names(plots_list)
 
-see::plots(plots_list, tags = "A", n_rows = 2)
+for (p in plots_list) print(p)
 ```
 
 
@@ -101,7 +101,6 @@ see::plots(plots_list, tags = "A", n_rows = 2)
 sol_df <-
   tibble(association = named_plots_list,
          correct_answer = ifelse(association == "zero", TRUE, FALSE),
-         id = c("A", "B", "C", "D"),
          explanation = glue::glue("Strength of association: {association}"))
 ```
 
@@ -111,7 +110,11 @@ Wenn die Assoziation null ist, kann man von stochastischer Unabhängigkeit ausge
 Die Assoziation ist dann null, wenn die bedingten Häufigkeiten einer Variablen in Bezug auf die zweite Variable (annähernd) gleich sind.
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-answerlist(sol_df$id, markup = "markdown")
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:4, function(i) knitr::fig_chunk("abhaengige-es-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
 
 Solution
@@ -130,7 +133,7 @@ Aufgabenname: `abhaengige-es`
 
 
 ```{r sollist, echo = FALSE, results = "asis"}
-answerlist(ifelse(sol_df$correct_answer, "Richtig", "Falsch"), sol_df$explanations, markup = "markdown")
+answerlist(ifelse(sol_df$correct_answer, "Richtig", "Falsch"), sol_df$explanation, markup = "markdown")
 ```
 
 
@@ -145,7 +148,7 @@ exname: abhaengige-es
 extype: schoice
 expoints: 1
 exsolution: `r sol`
-exshuffle: false
+exshuffle: TRUE
 categories:
 - probability
 

@@ -109,34 +109,33 @@ d <-
 
 
 
-```{r generate-histograms, echo = FALSE, message = FALSE, comment="", fig.width = 6, fig.asp = 0.7}
+```{r schiefe-erkennen-optionen, echo = FALSE, message = FALSE, results = "hide", fig.show = "hide", dpi = 200}
 
-# all histograms in one figure, so that the PDF output stays within the page width
-d_hist <-
-  d %>%
-  select(plot_id, data) %>%
-  unnest(data) %>%
-  mutate(plot_id = glue("Diagramm {plot_id}"))
-
-ggplot(d_hist) +
-  aes(x = value) +
-  geom_histogram(bins = 30) +
-  facet_wrap(~ plot_id, scales = "free", ncol = 3)
+for (werte in d$data) {
+  print(
+    ggplot(tibble(value = werte[[1]])) +
+      aes(x = value) +
+      geom_histogram(bins = 30)
+  )
+}
 
 ```
 
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-exams::answerlist(d$plot_id, markup = "markdown")
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:5, function(i) knitr::fig_chunk("schiefe-erkennen-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
 
 
 Solution
 ========
 
-Das Histogramm ``r d$plot_id[d$is_correct == TRUE]`` zeigt die Eigenschaft ``r sol`
-` am deutlichsten.
+Bei einer linksschiefen Verteilung läuft der lange Ausläufer nach links, bei einer rechtsschiefen nach rechts. Eine symmetrische Verteilung sieht links und rechts der Mitte (etwa) gleich aus.
 
 
 Aufgabenname: `schiefe-erkennen`
@@ -144,7 +143,7 @@ Aufgabenname: `schiefe-erkennen`
 
 
 ```{r solutionlist, echo = FALSE, results = "asis"}
-exams::answerlist(ifelse(d$is_correct, "Wahr", "Falsch"), markup = "markdown")
+exams::answerlist(ifelse(d$is_correct, "Wahr", "Falsch"), sprintf("Schiefe: %.2f", d$skew), markup = "markdown")
 ```
 
 
@@ -157,7 +156,7 @@ exname: schiefe-erkennen
 extype: schoice
 expoints: 1
 exsolution: `r exams::mchoice2string(d$is_correct, single = TRUE)`
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

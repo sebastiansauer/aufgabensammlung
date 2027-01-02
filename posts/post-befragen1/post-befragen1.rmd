@@ -53,61 +53,13 @@ Hinweise:
 - Es handelt sich um den Datensatz aus McElreath' Lehrbuch (Statistical Rethinking).
 
 
-**Code A**
-
-```{r eval = FALSE}
-post_tab_df %>% 
-  count(gross = a == 155) %>% 
-  mutate(prop = n / sum(n))
-```
-
-
-**Code B**
-
-```{r eval = FALSE}
-post_tab_df %>% 
-
-  count(gross = a > 155) %>% 
-  mutate(prop = n / sum(n))
-```
-
-
-**Code C**
-
-```{r eval = FALSE}
-post_tab_df %>% 
-  count(gross = a <= 155) %>% 
-  mutate(prop = n / sum(n))
-```
-
-
-
-**Code D**
-
-```{r eval = FALSE}
-post_tab_df %>% 
-  count(gross = a >= 155) %>% 
-  mutate(prop = n / sum(n))
-```
-
-
-
-**Code E**
-
-```{r eval = FALSE}
-post_tab_df %>% 
-  count(gross = a < 155) %>% 
-  mutate(prop = n / sum(n))
-```
-
-
 Answerlist
 ----------
-* Code A
-* Code B
-* Code C
-* Code D
-* Code E
+* `post_tab_df %>% count(gross = a == 155) %>% mutate(prop = n / sum(n))`
+* `post_tab_df %>% count(gross = a > 155) %>% mutate(prop = n / sum(n))`
+* `post_tab_df %>% count(gross = a <= 155) %>% mutate(prop = n / sum(n))`
+* `post_tab_df %>% count(gross = a >= 155) %>% mutate(prop = n / sum(n))`
+* `post_tab_df %>% count(gross = a < 155) %>% mutate(prop = n / sum(n))`
 
 
 Solution
@@ -124,11 +76,11 @@ Answerlist
 ----------
 
 
-* Falsch
-* Falsch
-* Falsch
-* Wahr
-* Falsch
+* Falsch. Zählt nur Stichproben mit genau 155 cm.
+* Falsch. Genau 155 cm zählt hier nicht mit, "mindestens" schließt diesen Wert aber ein.
+* Falsch. Das ist die Wahrscheinlichkeit für höchstens 155 cm.
+* Wahr. "Mindestens 155 cm" heißt `a >= 155`.
+* Falsch. Das ist die Wahrscheinlichkeit für weniger als 155 cm.
 
 
 
@@ -140,7 +92,7 @@ exname: post-befragen1
 extype: schoice
 expoints: 1
 exsolution: 00010
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

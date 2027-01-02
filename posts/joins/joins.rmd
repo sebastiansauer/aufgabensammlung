@@ -85,8 +85,9 @@ joins_df <-
     is_correct = c(T, F, F, F, F)
   ) %>% 
   sample_n(size = nrow(.)) %>% 
-  mutate(id2 = row_number(),
-         id3 = paste0("Diagramm ", LETTERS[id2]))
+  # Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+  # wenn R/exams die Optionen mischt.
+  mutate(bild = paste0("![](", join_file, "){width=3in}"))
 ```
 
 
@@ -112,48 +113,12 @@ knitr::include_graphics("join-setup2.png")
 ```
 
 
-**Betrachten Sie die folgenden Diagramme,**
-**sie stellen verschiedenen Arten von Joins dar.**
+**Die Diagramme in den Antwortoptionen stellen verschiedene Arten von Joins dar.**
 
 **Welches Diagramm zeigt einen `r join_correct`?**
 
-Diagramm A:
-
-```{r}
-knitr::include_graphics(joins_df$join_file[1])
-```
-
-Diagramm B:
-
-```{r}
-knitr::include_graphics(joins_df$join_file[2])
-```
-
-Diagramm C:
-
-```{r}
-knitr::include_graphics(joins_df$join_file[3])
-```
-
-Diagramm D:
-
-```{r}
-knitr::include_graphics(joins_df$join_file[4])
-```
-
-Diagramm E:
-
-```{r}
-knitr::include_graphics(joins_df$join_file[5])
-```
-
-
-
-Wählen Sie die korrekte Aussage aus!
-
-
 ```{r itemlist, results="asis"}
-answerlist(joins_df$id3, markup = "markdown")
+answerlist(joins_df$bild, markup = "markdown")
 ```
 
 
@@ -182,4 +147,4 @@ exname: joins
 extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(joins_df$is_correct, single = TRUE)`
-exshuffle: false
+exshuffle: TRUE

@@ -43,7 +43,7 @@ Question
 
 Das Konzept von "tidy" Daten ("Tidyformat") spielt in der Datenanalyse eine wichtige Rolle.
 
-Betrachten Sie die Tabellen im Folgenden.
+Betrachten Sie die Tabellen in den Antwortoptionen.
 Welche ist "tidy"?
 
 Hinweise:
@@ -321,47 +321,28 @@ tibbles_chosen <-
   mutate(id = row_number(), .before = type) %>% 
   filter(id == 1 | id %in% untidy_tibbles_chosen_nr) %>% 
   sample_n(size = 5) %>%  # Reihenfolge permutieren
-  mutate(id2 = paste0("Tabelle ", LETTERS[row_number()])) %>% 
   mutate(is_correct = ifelse(type == "tidy", TRUE, FALSE))
 ```
 
 
-Tabelle A:
-
-```{r}
-knitr::kable(tibbles_chosen$data[[1]], format = "pipe")
-```
-
-Tabelle B:
-
-```{r}
-knitr::kable(tibbles_chosen$data[[2]], format = "pipe")
-```
-
-Tabelle C:
-
-```{r}
-knitr::kable(tibbles_chosen$data[[3]], format = "pipe")
-```
-
-
-Tabelle D:
-
-```{r}
-knitr::kable(tibbles_chosen$data[[4]], format = "pipe")
-```
-
-
-
-Tabelle E:
-
-```{r}
-knitr::kable(tibbles_chosen$data[[5]], format = "pipe")
+```{r als-array}
+# Tabelle als einzeiliges LaTeX-Array: R/exams liest in der Antwortliste jede
+# Zeile als eigene Option, mehrzeilige Markdown-Tabellen gehen dort nicht.
+als_array <- function(d) {
+  zeile <- function(x) paste0("\\text{", x, "}", collapse = " & ")
+  # Ausrichtung oben und Abstände nur im PDF, die HTML-Umwandlung kennt sie nicht
+  pdf <- "pdf" %in% knitr::opts_chunk$get("dev")
+  zellen <- vapply(d, function(x) ifelse(is.na(x), "NA", as.character(x)), character(nrow(d)))
+  paste0("$\\begin{array}", if (pdf) "[t]", "{", strrep("r", ncol(d)), "} ",
+         zeile(names(d)), " \\\\ \\hline ", if (pdf) "\\rule{0pt}{2.6ex}",
+         paste(apply(zellen, 1, zeile), collapse = " \\\\ "),
+         if (pdf) " \\\\[1.5ex]", " \\end{array}$")
+}
 ```
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-answerlist(tibbles_chosen$id2, markup = "markdown")
+answerlist(vapply(tibbles_chosen$data, als_array, ""), markup = "markdown")
 ```
 
 
@@ -392,7 +373,7 @@ exname: tidy1
 extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(tibbles_chosen$is_correct, single = TRUE)`
-exshuffle: FALSE
+exshuffle: TRUE
 
 
 ---

@@ -21,7 +21,6 @@ library(exams)
 
 
 ```{r data generation, echo = FALSE, results = "hide"}
-questions <- c("A", "B", "C", "D")
 # Random Data
 mw <- sample(2*1:5,1)
 
@@ -64,8 +63,14 @@ solutions[richtig] <- TRUE
 Question
 ========
 
-```{r show-plot, echo = FALSE, results="hide", fig.height = 4, fig.width = 6, fig.cap = ""}
-gf_line(Dichte ~ x | name, data = verteilungen)
+```{r verteilungen1-optionen, echo = FALSE, results = "hide", fig.show = "hide", fig.height = 2.5, fig.width = 4, dpi = 200}
+for (n in c("A", "B", "C", "D")) {
+  print(
+    gf_line(Dichte ~ x, data = verteilungen[verteilungen$name == n, ]) %>%
+      # gleiche Achsen in allen Optionen
+      gf_lims(y = c(0, max(verteilungen$Dichte)))
+  )
+}
 ```
 
 
@@ -74,7 +79,11 @@ Welche der Abbildungen zeigt eine Normalverteilung mit $$\mu=`r mwt`$$ und $$\si
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-answerlist(questions, markup = "markdown")
+# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
+# wenn R/exams die Optionen mischt.
+endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
+bilder <- vapply(1:4, function(i) knitr::fig_chunk("verteilungen1-optionen", endung, i), "")
+exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
 ```
 
 
@@ -88,12 +97,14 @@ Aufgabenname: `verteilungen1`
 
 
 ```{r solutionlist, echo = FALSE, results = "asis"}
-answerlist(ifelse(solutions, "Richtig", "Falsch"), markup = "markdown")
+answerlist(ifelse(solutions, "Richtig", "Falsch"),
+           paste0("$\\mu = ", c(mwa, mwb, mwc, mwd), "$, $\\sigma = ", c(sda, sdb, sdc, sdd), "$"), markup = "markdown")
 ```
 
 Meta-information
 ================
 extype: schoice
 expoints: 1
+exshuffle: TRUE
 exsolution: `r exams::mchoice2string(solutions, single = TRUE)`
 exname: verteilungen1
