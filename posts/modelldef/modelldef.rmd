@@ -51,7 +51,7 @@ m1 <- stan_glm(y ~ x1, data = d)
 
 
 
-Welches der folgenden *Modelldefinitionen* passt am besten zum obigen R-Befehl (zur Berechnung des Modells `m1`)?
+Welche der folgenden *Modelldefinitionen* passt am besten zum obigen R-Befehl (zur Berechnung des Modells `m1`)?
 
 
 
@@ -76,14 +76,16 @@ def_correct <- c(
 
 
 ```{r}
-# Modelldefinition als einzeilige Formel: R/exams liest in der Antwortliste
-# jede Zeile als eigene Option.
-print_model_def <- function(mod_def) {
-  # mod_def is expected to be a 8 element string where to adjacent elements are LHS and RHS of one equation
+# Modelldefinition als einzeiliges LaTeX-Array: Sie steht direkt in der
+# Antwortoption (R/exams liest jede Option als eine Zeile) und bleibt so auch
+# beim Mischen der Optionen richtig zugeordnet.
+# mod_def: 8 Elemente, je zwei aufeinanderfolgende sind linke und rechte Seite
+als_option <- function(mod_def) {
+  zeilen <- paste0(mod_def[c(1, 3, 5, 7)], mod_def[c(2, 4, 6, 8)])
+  # Ausrichtung oben und Abstand nur im PDF, die HTML-Umwandlung kennt sie nicht
   pdf <- "pdf" %in% knitr::opts_chunk$get("dev")
-  gleichungen <- paste0(mod_def[c(1, 3, 5, 7)], "&", mod_def[c(2, 4, 6, 8)])
-  paste0("$\\begin{aligned}", if (pdf) "[t]", " ", paste(gleichungen, collapse = " \\\\ "),
-         if (pdf) " \\\\[1ex]", " \\end{aligned}$")
+  paste0("$\\begin{array}", if (pdf) "[t]", "{l} ", paste(zeilen, collapse = " \\\\ "),
+         if (pdf) " \\\\[1.5ex]", " \\end{array}$")
 }
 ```
 
@@ -173,7 +175,7 @@ sol_df <-
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-answerlist(vapply(sol_df$mod_def, print_model_def, ""), markup = "markdown")
+answerlist(map_chr(sol_df$mod_def, als_option), markup = "markdown")
 ```
 
 
@@ -205,6 +207,6 @@ Meta-information
 exname: modelldef
 extype: schoice
 exsolution: `r sol`
-exshuffle: TRUE
+exshuffle: false
 expoints: 1
 

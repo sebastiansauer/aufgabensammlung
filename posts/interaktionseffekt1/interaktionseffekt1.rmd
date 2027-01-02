@@ -180,7 +180,7 @@ d_five_options_with_sim_data <-
 
 
 
-```{r interaktionseffekt1-optionen, echo = FALSE, message = FALSE, results = "hide", fig.show = "hide", dpi = 200}
+```{r plot-scatter, echo = FALSE, comment = "", results = "hide", message = FALSE, fig.width = 4, fig.asp = 0.55, fig.show = 'hide'}
 
 gg_scatter <- function(d_sim){
   
@@ -194,7 +194,10 @@ gg_scatter <- function(d_sim){
     scale_y_continuous(limits = c(-500, + 500))
 }
 
-for (d_sim in d_five_options_with_sim_data$d_sim) print(gg_scatter(d_sim))
+walk(d_five_options_with_sim_data$d_sim, ~ print(gg_scatter(.x)))
+
+
+
 
 ```
 
@@ -205,11 +208,19 @@ Wählen Sie das Diagramm, in dem *kein* Interaktionseffekt (in der Population) v
 
 
 ```{r questionlist, echo = FALSE, results = "asis"}
-# Die Diagramme stehen direkt in den Antwortoptionen. So stimmt alles auch,
-# wenn R/exams die Optionen mischt.
-endung <- sub(".*_", "", knitr::opts_chunk$get("dev")[1])  # png oder pdf
-bilder <- vapply(1:5, function(i) knitr::fig_chunk("interaktionseffekt1-optionen", endung, i), "")
-exams::answerlist(paste0("![](", bilder, "){width=3in}"), markup = "markdown")
+# Jedes Diagramm steht direkt in seiner Antwortoption, damit die Zuordnung auch
+# beim Mischen der Optionen stimmt. Im PDF steht der Buchstabe der Option oben
+# neben dem Diagramm, nicht unten.
+bild_option <- function(datei) {
+  if ("pdf" %in% knitr::opts_chunk$get("dev")) {
+    paste0("\\raisebox{\\dimexpr-\\height+1.5ex\\relax}{\\includegraphics[width=7cm]{", datei, "}}")
+  } else {
+    paste0("![](", datei, ")")
+  }
+}
+
+dateien <- knitr::fig_chunk("plot-scatter", knitr::opts_chunk$get("dev")[1], number = 1:5)
+exams::answerlist(bild_option(dateien), markup = "markdown")
 ```
 
 
@@ -217,30 +228,16 @@ Solution
 ========
 
 
-Ohne Interaktionseffekt ist die Steigung der Regressionsgeraden in beiden Gruppen (in der Population) gleich. Gesucht ist also das Diagramm, in dem die beiden Geraden (annähernd) parallel verlaufen.
+Ohne Interaktionseffekt verlaufen die Regressionsgeraden der beiden Gruppen (etwa) parallel. Das trifft nur auf das richtige Diagramm zu; in den übrigen unterscheiden sich die Steigungen deutlich.
 
 
 Aufgabenname: `interaktionseffekt1`
 
 
 
-```{r solutionlabels, include = FALSE}
-sol_lab <- ifelse(d_five_options_with_sim_data$is_correct, "Wahr", "Falsch")
+```{r solutionlist, echo = FALSE, results = "asis"}
+exams::answerlist(ifelse(d_five_options_with_sim_data$is_correct, "Wahr", "Falsch"), markup = "markdown")
 ```
-
-Answerlist
-----------
-
-* `r sol_lab[1]`
-* `r sol_lab[2]`
-* `r sol_lab[3]`
-* `r sol_lab[4]`
-* `r sol_lab[5]`
-
-
-
-
-
 
 
 Meta-information
@@ -249,7 +246,7 @@ exname: interaktionseffekt1
 extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(d_five_options_with_sim_data$is_correct, single = TRUE)`
-exshuffle: TRUE
+exshuffle: FALSE
 
 
 ---
