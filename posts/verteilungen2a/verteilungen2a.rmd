@@ -47,7 +47,7 @@ Question
 Die Abbildung zeigt die Dichte einer Normalverteilung.
 Welche Parameterwerte hat diese Normalverteilung?
 
-```{r show-plot, echo = FALSE, results="hide", fig.height = 4, fig.width = 6, fig.cap = ""}
+```{r show-plot, echo = FALSE, results="hide", fig.height = 3.4, fig.width = 6, fig.cap = ""}
 gf_line(Dichte ~ x) +
   scale_y_continuous(breaks = NULL)
 ```
