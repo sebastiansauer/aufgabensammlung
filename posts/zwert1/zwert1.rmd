@@ -58,4 +58,4 @@ extype: schoice
 expoints: 1
 exsolution: `r exams::mchoice2string(solutions, single = TRUE)`
 exname: zwert1
-exshuffle: 4
+exshuffle: 5

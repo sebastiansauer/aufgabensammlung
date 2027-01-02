@@ -23,7 +23,7 @@ mw <- sample(c(-1,1),1) * mw
 x <- seq(mw-3*sa, mw+3*sa, length = 1000)
 Dichte <- dnorm(x, mean = mw, sd = sa)
 
-questions <- character(7)
+questions <- character(8)
 questions[1] <- paste("$\\mu=$", mw, ", $\\sigma=$", sa)
 questions[2] <- paste("$\\mu=$", -mw, ", $\\sigma=$", sa)
 questions[3] <- paste("$\\mu=$", sa, ", $\\sigma=$", mw)
@@ -33,8 +33,11 @@ questions[6] <- paste("$\\mu=$", mw, ", $\\sigma=$", -sa)
 questions[7] <- paste("$\\mu=$", mw, ", $\\sigma=$", mw)
 
 
-solutions <- rep(FALSE, 7)
-solutions[1] <- TRUE
+questions[8] <- paste("$\\mu=$", 0, ", $\\sigma=$", 2)
+
+# Fünf Optionen: die richtige, immer mu = 0 und sigma = 2, dazu drei der übrigen
+questions <- questions[c(1, 8, sample(2:7, 3))]
+solutions <- c(TRUE, rep(FALSE, 4))
 ```
 
 
@@ -74,4 +77,4 @@ extype: schoice
 expoints: 1
 exsolution: `r mchoice2string(solutions, single = TRUE)`
 exname: verteilungen2a
-exshuffle: 4
+exshuffle: TRUE
