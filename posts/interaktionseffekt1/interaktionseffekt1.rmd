@@ -180,7 +180,7 @@ d_five_options_with_sim_data <-
 
 
 
-```{r plot-scatter, echo = FALSE, comment = "", results = "hide", message = FALSE, fig.width = 4, fig.asp = 0.55, fig.show = 'hide'}
+```{r interaktionseffekt1-plot-scatter, echo = FALSE, comment = "", results = "hide", message = FALSE, fig.width = 4, fig.asp = 0.55, fig.show = 'hide'}
 
 gg_scatter <- function(d_sim){
   
@@ -219,7 +219,7 @@ bild_option <- function(datei) {
   }
 }
 
-dateien <- knitr::fig_chunk("plot-scatter", knitr::opts_chunk$get("dev")[1], number = 1:5)
+dateien <- knitr::fig_chunk("interaktionseffekt1-plot-scatter", knitr::opts_chunk$get("dev")[1], number = 1:5)
 exams::answerlist(bild_option(dateien), markup = "markdown")
 ```
 
